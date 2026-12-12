@@ -1,4 +1,4 @@
-159237
+159248
 a	 po:conjunction
 á	 po:interjection
 Á	 po:interjection
@@ -2952,6 +2952,8 @@ antineutrón
 antinómia/U po:noun is:feminine
 antinomický/YN po:adjective
 antinukleón
+Antiochia/U
+Antiochia/U po:noun is:feminine
 antioxidácia/U po:noun is:feminine
 antioxidant
 antioxidantmi
@@ -14067,18 +14069,25 @@ dávkovaný/YN po:adjective
 dávkovať/WN po:verb
 dávkovo
 dávkový/Y po:adjective
+davmi
 dávnominulý/YN po:adjective
 dávnovek/B po:noun is:masculine
 dávnovekosť/K po:noun is:feminine
 dávnoveký/YN po:adjective
 dávny/YN po:adjective
+davoch
+davom
 Davos
 Davose
 davoský/YN po:adjective
 Davosom
 Davosu
+davov
 davovo
+davový/YN
 davový/YN po:adjective
+davu
+davy
 daxlík
 dazy/J po:noun is:masculine
 dážď/J po:noun is:masculine
@@ -21999,7 +22008,9 @@ efendi
 eferentný/YN po:adjective
 efervescencia
 Efez/B po:noun is:masculine
-Efezanom
+Efezan/C po:noun is:masculine
+Efezania st:Efezan po:noun is:masculine is:plural is:nominative
+Efezanka/zZ po:noun is:feminine
 efezký/Y po:adjective
 EFI
 eficiencia
@@ -34951,9 +34962,11 @@ chriašteľoch
 chriašteľom
 chriašteľov
 chriašteľovi
-chrip
-chripieť/RN po:verb
-chripieť/XN po:verb
+chrip	 st:chripieť is:2nd_person is:singular is:imperative
+chripel	 st:chripieť is:3rd_person is:singular
+chripenie/V po:noun is:neuter
+chripiaci/YN po:adjective
+chripieť/RXN po:verb
 chrípka/zZ po:noun is:feminine
 chrípkový/YN po:adjective
 chripľavo/N po:adverb
@@ -41414,7 +41427,8 @@ kazuár/C po:noun is:masculine
 kazuárov/Y po:adjective
 kazuistika/zZ po:noun is:feminine
 kazula
-Každe
+každá	po:pronoun is:feminine
+každé	po:pronoun is:neuter
 každodenne	 po:adverb
 každodennosť/K po:noun is:feminine
 každodenný/YN po:adjective
@@ -41424,7 +41438,7 @@ každoročne	 po:adverb
 každoročný/YN po:adjective
 každučičký/YN po:adjective
 každučký/YN po:adjective
-každý/YN po:adjective
+každý	po:pronoun is:masculine
 kB	 po:acronym st:kilobajt
 KB	 po:acronym st:kilobajt
 kb	 po:acronym st:kilobit
@@ -51116,7 +51130,7 @@ litorál
 litosféra
 litoskop
 litotes/B po:noun is:masculine
-litotómia
+litotómia/U po:noun is:feminine
 litotrypsia
 litotryptor
 litov
@@ -51206,7 +51220,7 @@ lobárny/YN po:adjective
 lobbizmus/B po:noun is:masculine
 lobby
 Lobe
-lobektómia
+lobektómia/U po:noun is:feminine
 lobélia
 lobelín
 lobelka/zZ po:noun is:feminine
@@ -51216,7 +51230,7 @@ lobistický/YN po:adjective
 lobistov/Y po:adjective
 lobizmus/B po:noun is:masculine
 loboda
-lobotómia
+lobotómia/U po:noun is:feminine
 Lobov
 lobovanie/VN po:noun is:neuter
 lobovaný/YN po:adjective
@@ -51971,7 +51985,7 @@ lumachela
 lumbago
 lumbalgia
 lumbálny/YN po:adjective
-lumbotómia
+lumbotómia/U po:noun is:feminine
 lumen
 lúmen/B po:noun is:masculine
 lumík
@@ -54283,7 +54297,7 @@ mastodýnia
 mastonómia/U po:noun is:feminine
 mastopatia
 mastoptóza
-mastotómia
+mastotómia/U po:noun is:feminine
 masťový/YN po:adjective
 Mastra
 mastri
@@ -54577,7 +54591,7 @@ max
 Maxell
 maxi
 maxila
-maxilotómia
+maxilotómia/U po:noun is:feminine
 Maxim
 maxím
 maximalista/H po:noun is:masculine
@@ -56245,7 +56259,7 @@ mikrosomia
 mikrospánok
 mikrospínač
 mikrospória
-mikrostómia
+mikrostómia/U po:noun is:feminine
 mikrosvet/B po:noun is:masculine
 mikroštruktúra
 mikroštruktúre
@@ -57887,8 +57901,7 @@ monochromatickosť/K po:noun is:feminine
 monochromaticky
 monochromatický/YN po:adjective
 monochromatopsia
-monochrómia
-monochrómie
+monochrómia/U po:noun is:feminine
 monokarpia
 monokel/J po:noun is:masculine
 monokiny/Q
@@ -58709,7 +58722,7 @@ mstím
 mstíme
 mstiť
 MsÚ
-MSv
+mSv	 po:acronym st:milisievert
 MsZ
 MŠ	 po:acronym
 MŠK	 po:acronym
@@ -59181,7 +59194,7 @@ mydlovnička/zZ po:noun is:feminine
 mydlový/YN po:adjective
 mydriatikum
 mydriáza
-myektómia
+myektómia/U po:noun is:feminine
 myelencafalón
 myelín
 myelitída
@@ -59247,7 +59260,7 @@ myopické
 myorexa
 myospazmus/B po:noun is:masculine
 myostimulátor/B po:noun is:masculine
-myotómia
+myotómia/U po:noun is:feminine
 myotónia
 myóza
 myozín
@@ -59264,7 +59277,7 @@ myriada/zZ po:noun is:feminine
 myriádam
 myringitída
 myringoskopia
-myringotómia
+myringotómia/U po:noun is:feminine
 myriofilum
 myrmekogamia
 myrmekochória
@@ -62931,6 +62944,7 @@ navíjačka/zZ po:noun is:feminine
 navíjačovi
 navíjadlo/M po:noun is:neuter
 navijak/B po:noun is:masculine
+navijakom
 navíjanie/V po:noun is:neuter
 navíjaný/YN po:adjective
 navijáreň
@@ -64015,7 +64029,7 @@ nefrajerčime
 nefrajerčite
 nefralgia
 nefrč
-nefrektómia
+nefrektómia/U po:noun is:feminine
 nefrfotajúc
 nefrídia
 nefrídium
@@ -68131,7 +68145,7 @@ neurotický/Y po:adjective
 neurotička/zZ po:noun is:feminine
 neurotik/C po:noun is:masculine
 neurotikov/Y po:adjective
-neurotómia
+neurotómia/U po:noun is:feminine
 neurotoxín
 neurovaskulárny/Y po:adjective
 neuroveda/zZ po:noun is:feminine
@@ -71301,7 +71315,7 @@ nymfický/YN po:adjective
 nymfitída
 nymfománia
 nymfomanka/zZ po:noun is:feminine
-nymfotómia
+nymfotómia/U po:noun is:feminine
 nymphaeum
 nystagmus/B po:noun is:masculine
 ó
@@ -71528,8 +71542,7 @@ obesený/YN po:adjective
 obesiť/EN po:verb
 obeť/D po:noun is:feminine
 obeta/zZ po:noun is:feminine
-obetavci
-obetavcov
+obetavec/C
 obetavo/N po:adverb
 obetavosť/K po:noun is:feminine
 obetavý/YN po:adjective
@@ -77156,7 +77169,7 @@ ony	 po:pronoun is:3rd_person is:feminine is:plural
 ony	 po:pronoun is:3rd_person is:neuter is:plural
 oných
 onychalgia
-onychektómia
+onychektómia/U po:noun is:feminine
 onychia
 onychofágia
 onychomykóza
@@ -78102,7 +78115,7 @@ orchestrión/B po:noun is:masculine
 orchestrový/YN po:adjective
 orchialgia
 orchidea/zZ po:noun is:feminine
-orchidektómia
+orchidektómia/U po:noun is:feminine
 orchideovo
 orchideový/YN po:adjective
 orchis
@@ -79046,7 +79059,7 @@ osteoblast
 osteoblastóm
 osteocyt
 osteodýnia
-osteoektómia
+osteoektómia/U po:noun is:feminine
 osteofibróm
 osteofyt
 osteogenéza
@@ -79061,7 +79074,7 @@ osteoperiostitída
 osteoporóza/zZ po:noun is:feminine
 osteosarkóm
 osteosyntéza
-osteotómia
+osteotómia/U po:noun is:feminine
 ostéria
 ostina
 ostinato
@@ -79852,7 +79865,7 @@ ovanúť/RN po:verb
 ovar
 ovaria
 ovariálny/YN po:adjective
-ovariektómia
+ovariektómia/U po:noun is:feminine
 ovariola
 ovaritída
 ovárium
@@ -81041,7 +81054,7 @@ Pánková/Y po:adjective
 Pankrác/c po:noun is:masculine
 Pankrácov/Y po:adjective
 pankreas/B po:noun is:masculine
-pankreasektómia
+pankreasektómia/U po:noun is:feminine
 pankreatický/YN po:adjective
 pankreatín
 pankreatitída
@@ -83161,7 +83174,7 @@ pelucidita
 pelucídny/YN po:adjective
 pelucitída
 pelvi/J po:noun is:masculine
-pelvilitotómia
+pelvilitotómia/U po:noun is:feminine
 pelvis
 pemfigus
 pemz
@@ -83302,7 +83315,7 @@ penzum/M po:noun is:neuter
 Penzy
 peón
 pepermint
-peperómia
+peperómia/U po:noun is:feminine
 pepita
 pepito
 pepitový/YN po:adjective
@@ -85047,7 +85060,7 @@ plazmagén
 plazmalema
 plazmatický/YN po:adjective
 plazmatológia
-plazmatómia
+plazmatómia/U po:noun is:feminine
 plazmid
 plazmín
 plazmoblast
@@ -85252,7 +85265,7 @@ pleurodýnia
 pleuropneumónia
 pleuropulmonálny/YN po:adjective
 pleuroskopia
-pleurotómia
+pleurotómia/U po:noun is:feminine
 pleustón
 pleva/zZ po:noun is:feminine
 pleveľ
@@ -85668,7 +85681,7 @@ pneumológia
 pneumónia/U po:noun is:feminine
 pneumonitída
 pneumorágia
-pneumotómia
+pneumotómia/U po:noun is:feminine
 pneumotorax
 pniak/B po:noun is:masculine
 pníček/B po:noun is:masculine
@@ -89194,8 +89207,7 @@ polyhistorov/Y po:adjective
 polyhybrid
 polyhydróza
 polychlórovaný/YN po:adjective
-polychrómia
-polychrómie
+polychrómia/U po:noun is:feminine
 polychrómovaný/YN po:adjective
 polychronický/YN po:adjective
 polyká
@@ -100833,7 +100845,7 @@ Prokopov/Y po:adjective
 prokreačný/YN po:adjective
 proktalgia
 proktektázia
-proktektómia
+proktektómia/U po:noun is:feminine
 proktitída
 proktodýnia
 proktológia
@@ -101100,7 +101112,7 @@ prosta
 prostáčikov
 prostata/zZ po:noun is:feminine
 prostatalgia
-prostatektómia
+prostatektómia/U po:noun is:feminine
 prostatik
 prostatitída
 prostatodýnia
@@ -102063,7 +102075,7 @@ Ptrukša
 Ptrukše
 Ptrukši
 ptyalín
-ptyalitotómia
+ptyalitotómia/U po:noun is:feminine
 ptyalizmus/B po:noun is:masculine
 ptyalolit
 ptyalolitiáza
@@ -102193,7 +102205,7 @@ pulmo
 pulmolit
 pulmonálny/YN po:adjective
 pulmonalstenóza
-pulmonektómia
+pulmonektómia/U po:noun is:feminine
 pulmotor
 pulóver/J po:noun is:masculine
 pulóvrik/B po:noun is:masculine
@@ -102478,7 +102490,7 @@ PVP	 po:acronym
 pyartróza
 pyelitída
 pyelitis
-pyelolitotómia
+pyelolitotómia/U po:noun is:feminine
 pyelonefritída
 pyeloskopia
 pyémia/U po:noun is:feminine
@@ -102498,7 +102510,7 @@ pyletrombóza
 pylón/B po:noun is:masculine
 pylónový/YN po:adjective
 pylor
-pylorektómia
+pylorektómia/U po:noun is:feminine
 pylorostenóza
 pyometra
 pyonefritída
@@ -102758,7 +102770,7 @@ Radbuzy
 radca/H po:noun is:masculine
 radcovský/YN po:adjective
 radej
-radektómia
+radektómia/U po:noun is:feminine
 radene
 radenie/V po:noun is:neuter
 radený/YN po:adjective
@@ -102794,7 +102806,7 @@ radikálnosť/K po:noun is:feminine
 radikálny/YN po:adjective
 radikálov/Y po:adjective
 radikálový/YN po:adjective
-radikotómia
+radikotómia/U po:noun is:feminine
 radikula
 Radim
 Radima
@@ -104313,7 +104325,7 @@ rektalgia
 rektálny/YN po:adjective
 rektangulárny/YN po:adjective
 rektascenzia
-rektektómia
+rektektómia/U po:noun is:feminine
 rektifikácia/U po:noun is:feminine
 rektifikovanie/VN po:noun is:neuter
 rektifikovaný/YN po:adjective
@@ -113213,7 +113225,7 @@ sklepený/YN po:adjective
 skléra
 sklereida
 sklerektáza
-sklerektómia
+sklerektómia/U po:noun is:feminine
 sklerenchým
 skleritída
 sklero/J po:noun is:masculine
@@ -115468,12 +115480,9 @@ sólistka/zZ po:noun is:feminine
 sólistov/Y po:adjective
 soliť/EN po:verb
 solitárny/YN po:adjective
-solitér
+solitér/b po:noun is:masculine
 solitéra
 solitérny/YN po:adjective
-solitérom
-solitérov
-solitéry
 solivar/B po:noun is:masculine
 solmizácia/U po:noun is:feminine
 solmizačný/YN po:adjective
@@ -115688,7 +115697,7 @@ sorpčný/YN po:adjective
 sorta/zZ po:noun is:feminine
 sortiment/B po:noun is:masculine
 sortimentácia/U po:noun is:feminine
-sortimentačných
+sortimentačný/YN po:adjective
 sortimentár/C po:noun is:masculine
 sortimentárka/zZ po:noun is:feminine
 sortimentárov/Y po:adjective
@@ -116050,16 +116059,15 @@ spektakulárny/YN po:adjective
 spektakulózny/YN po:adjective
 spektier
 spektrálny/YN po:adjective
-spektrofotometria
+spektrofotometria/U po:noun is:feminine
 spektrofotometrické
 spektrograf
 spektrografia
 spektrochémia/U po:noun is:feminine
 spektrometer/J po:noun is:masculine
-spektrometrie
-spektrometriu
+spektrometria/U po:noun is:feminine
 spektroskop
-spektroskopia
+spektroskopia/U po:noun is:feminine
 spektrum/M po:noun is:neuter
 spekulum/M po:noun is:neuter
 speleológ/c po:noun is:masculine
@@ -116091,7 +116099,7 @@ spermatocyt
 spermatofor
 spermatogenéza
 spermatozid
-spermatúria
+spermatúria/U po:noun is:feminine
 spermia/U po:noun is:feminine
 spermiogenéza
 spermiový/YN po:adjective
@@ -116229,7 +116237,7 @@ spínačkový/YN po:adjective
 spínačový/YN po:adjective
 spínadlo/M po:noun is:neuter
 spínajúci
-spinalgia
+spinalgia/U po:noun is:feminine
 spinálny/YN po:adjective
 spínanie/V po:noun is:neuter
 spínaný/YN po:adjective
@@ -116265,7 +116273,7 @@ spiritus
 Spiritus
 spiro/J po:noun is:masculine
 spirograf
-spirografia
+spirografia/U po:noun is:feminine
 spirogram
 spirochéta
 spis/B po:noun is:masculine
@@ -116388,7 +116396,7 @@ splavový/YN po:adjective
 splavujúci
 spleen/B po:noun is:masculine
 splendídny/YN po:adjective
-splenektómia
+splenektómia/U po:noun is:feminine
 splenický/YN po:adjective
 splenomegália
 splesnený/YN po:adjective
@@ -118617,7 +118625,7 @@ Sterna
 sternbergit
 sternitída
 Sternom
-sternotómia
+sternotómia/U po:noun is:feminine
 Sternu
 sternum
 steroid
@@ -122037,7 +122045,7 @@ symlinky
 sympaťáčka/zZ po:noun is:feminine
 sympaťák/C po:noun is:masculine
 sympaťákov/Y po:adjective
-sympatektómia
+sympatektómia/U po:noun is:feminine
 sympatetický/YN po:adjective
 sympatia/U po:noun is:feminine
 sympatickosť/K po:noun is:feminine
@@ -122091,7 +122099,7 @@ syndikus/B po:noun is:masculine
 syndróm/B po:noun is:masculine
 syndrómový/YN po:adjective
 synechia
-synechotómia
+synechotómia/U po:noun is:feminine
 synekdoch
 synekdocha/zZ po:noun is:feminine
 synekdochicky
@@ -126753,7 +126761,7 @@ tafetu
 tafety
 taffia
 taflovanie/VN po:noun is:neuter
-tafonómia
+tafonómia/U po:noun is:feminine
 tafrinóza
 tafrogenéza
 taft/B po:noun is:masculine
@@ -127796,7 +127804,7 @@ telenovela/zZ po:noun is:feminine
 teleobjektív/B po:noun is:masculine
 teleobjektíve
 teleológia
-teleonómia
+teleonómia/U po:noun is:feminine
 telepatia/U po:noun is:feminine
 telepaticky
 telepatický/YN po:adjective
@@ -127994,7 +128002,7 @@ tendovanie/VN po:noun is:neuter
 tendovať/WN po:verb
 tendrový/YN po:adjective
 tenebrizmus/B po:noun is:masculine
-tenektómia
+tenektómia/U po:noun is:feminine
 tenerifa
 tenezmus/B po:noun is:masculine
 tenge
@@ -128026,7 +128034,7 @@ tenorov/Y po:adjective
 tenorový/YN po:adjective
 tenoru
 tenory
-tenotómia
+tenotómia/U po:noun is:feminine
 tenší/PF po:adjective
 tent
 tentam
@@ -129594,7 +129602,7 @@ tonúť/RN po:verb
 tonúť/WN po:verb
 tonzil
 tonzila
-tonzilektómia
+tonzilektómia/U po:noun is:feminine
 tonzilitída
 tonzilomykóza
 tonzúr
@@ -129703,7 +129711,7 @@ torakomeióza
 torakoplastika/zZ po:noun is:feminine
 torakoschíza
 torakostenóza
-torakotómia
+torakotómia/U po:noun is:feminine
 torax
 Toraxom
 torba/zZ po:noun is:feminine
@@ -129978,7 +129986,7 @@ trachealgia
 tracheálny/YN po:adjective
 tracheitída
 tracheitis
-tracheloktómia
+tracheloktómia/U po:noun is:feminine
 tracheloplastika/zZ po:noun is:feminine
 trachelorafia
 tracheobronchiálny/YN po:adjective
@@ -129988,7 +129996,7 @@ tracheoskop
 tracheoskopia
 tracheospazmus/B po:noun is:masculine
 tracheostenóza
-tracheotómia
+tracheotómia/U po:noun is:feminine
 tracheový/YN po:adjective
 trachodon
 trachóm/B po:noun is:masculine
@@ -130034,7 +130042,7 @@ traktorista/H po:noun is:masculine
 traktoristka/zZ po:noun is:feminine
 traktoristov/Y po:adjective
 traktorový/YN po:adjective
-traktotómia
+traktotómia/U po:noun is:feminine
 traktovať/WN po:verb
 traktúra
 traky/Q
@@ -130216,7 +130224,7 @@ transurán
 transverzála
 transverzálny/YN po:adjective
 transverzály
-transverzostómia
+transverzostómia/U po:noun is:feminine
 transvestit
 transvestita/H po:noun is:masculine
 transvestitizmus/B po:noun is:masculine
@@ -131014,7 +131022,7 @@ triptyk
 tripus
 triréma
 trisacharid
-trisómia
+trisómia/U po:noun is:feminine
 triste
 tristí
 tristne
@@ -131267,7 +131275,7 @@ triviálnosť/K po:noun is:feminine
 triviálny/YN po:adjective
 trivium
 trízeň
-trizómia
+trizómia/U po:noun is:feminine
 trkať/EN po:verb
 trknúť/WN po:verb
 trkot/B po:noun is:masculine
@@ -131341,7 +131349,7 @@ trofocyt
 trofofyl
 trofochromatín
 trofomorfóza
-trofonómia
+trofonómia/U po:noun is:feminine
 trofopatis
 trofoplast
 trofoplazma
@@ -131564,7 +131572,7 @@ trom
 troma
 trombami
 trombe
-trombektómia
+trombektómia/U po:noun is:feminine
 trombikulóza
 trombín
 tromboangitída
@@ -131928,7 +131936,7 @@ tu	 po:pronoun
 tuan
 túb
 tuba/zZ po:noun is:feminine
-tubektómia
+tubektómia/U po:noun is:feminine
 tubekulózny
 tuber
 tubera/z po:noun is:feminine
@@ -132575,7 +132583,7 @@ tympania
 tympanofónia
 tympanon
 tympanoplastika/zZ po:noun is:feminine
-tympanotómia
+tympanotómia/U po:noun is:feminine
 tympanový/YN po:adjective
 týmto
 týmus/B po:noun is:masculine
@@ -132639,7 +132647,7 @@ týravý/YN po:adjective
 tyreogénny/YN po:adjective
 tyreoglobulín
 tyreoidea
-tyreoidektómia
+tyreoidektómia/U po:noun is:feminine
 tyreoiditída
 tyreoiditis
 tyreológia
@@ -134996,7 +135004,7 @@ uretán
 ureter
 ureterolitiáza
 ureterostenóza
-ureterotómia
+ureterotómia/U po:noun is:feminine
 uretikum
 uretra
 uretritída
@@ -135040,7 +135048,7 @@ urobený/YN po:adjective
 urobilín
 urobilinúria
 urobiť/EN po:verb
-urocystektómia
+urocystektómia/U po:noun is:feminine
 úročenie/V po:noun is:neuter
 úročený/YN po:adjective
 úročiť/EN po:verb
@@ -135770,7 +135778,7 @@ uterinný/YN po:adjective
 uterizmus/B po:noun is:masculine
 uteropexia
 uterosalpingografia
-uterotómia
+uterotómia/U po:noun is:feminine
 uterotonikum
 uterus
 útes/B po:noun is:masculine
@@ -136645,7 +136653,7 @@ vagónik/B po:noun is:masculine
 vagónka/zZ po:noun is:feminine
 vagónovať/WN po:verb
 vagónový/YN po:adjective
-vagotómia
+vagotómia/U po:noun is:feminine
 vagotónia
 vagus
 Vagus
@@ -141480,7 +141488,7 @@ vulkanológ/c po:noun is:masculine
 vulkanológia/U po:noun is:feminine
 vulnerabilný/YN po:adjective
 vulva
-vulvektómia
+vulvektómia/U po:noun is:feminine
 vulvitída
 vulvovaginitída
 VUML	 po:acronym
@@ -147061,7 +147069,7 @@ xantodermia
 xantofor
 xantofylit
 xantochromatický/YN po:adjective
-xantochrómia
+xantochrómia/U po:noun is:feminine
 xantóm
 xantomatóza
 xantopsia
@@ -147104,7 +147112,7 @@ xerocheilia
 xerokópia/U po:noun is:feminine
 xeróm
 xeromorfizmus/B po:noun is:masculine
-xerostómia
+xerostómia/U po:noun is:feminine
 xerotermný/YN po:adjective
 xerotický/YN po:adjective
 xerox/B po:noun is:masculine
@@ -147181,7 +147189,7 @@ xylolit/B po:noun is:masculine
 xylolitmi
 xylolitový/Y po:adjective
 xylológia
-xylotómia
+xylotómia/U po:noun is:feminine
 xylóza/zZ po:noun is:feminine
 xylózový/Y po:adjective
 xylylbromid
@@ -155895,7 +155903,7 @@ zootechnik/C po:noun is:masculine
 zootechnika/zZ po:noun is:feminine
 zootechnikov/Y po:adjective
 zooterapia
-zootómia
+zootómia/U po:noun is:feminine
 zootoxín
 zootropný/YN po:adjective
 zopakovanie/VN po:noun is:neuter
