@@ -38364,7 +38364,7 @@ Jávania
 Jávanka/zZ po:noun is:feminine
 Jávankina
 Jávanmi
-Javascript/B po:noun is:masculine
+JavaScript/B po:noun is:masculine
 javeru
 javiaci
 javiacim
@@ -39391,6 +39391,7 @@ k	 po:preposition is:dative
 ka
 ká
 KA	 po:acronym
+kA	 po:acronym st:kiloampér
 Kaaba
 kába
 Kabál
@@ -41424,8 +41425,10 @@ každoročný/YN po:adjective
 každučičký/YN po:adjective
 každučký/YN po:adjective
 každý/YN po:adjective
-Kb
-KB	 po:acronym
+kB	 po:acronym st:kilobajt
+KB	 po:acronym st:kilobajt
+kb	 po:acronym st:kilobit
+Kb	 po:acronym st:kilobit
 KBr
 KBS	 po:acronym
 kcal
@@ -42614,7 +42617,7 @@ kmotrovia
 kmotrovský/YN po:adjective
 kmotrovstvo/M po:noun is:neuter
 kmottrovstvo/M po:noun is:neuter
-KN	 po:acronym
+kN	 po:acronym st:kilonewton
 knajpovanie/VN po:noun is:neuter
 knaster
 kňaz/C po:noun is:masculine
@@ -115010,7 +115013,7 @@ Smýkala
 smykovanie/VN po:noun is:neuter
 smykovať/WN po:verb
 Smyrna/z po:noun is:feminine
-SN	 po:acronym
+Sn	 po:acronym st:cín
 snáď	 po:particle
 snaha/zZ po:noun is:feminine
 snách
@@ -146983,7 +146986,7 @@ westcoast
 western/B po:noun is:masculine
 westernový/YN po:adjective
 Westminsterský/YN po:adjective
-Whatsapp/B po:noun is:masculine
+WhatsApp/B po:noun is:masculine
 whigovia
 whippet
 whiskey

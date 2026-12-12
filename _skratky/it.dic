@@ -1,4 +1,12 @@
 1000
+Kb	 po:acronym st:kilobit
+kb	 po:acronym st:kilobit
+KB	 po:acronym st:kilobajt
+kB	 po:acronym st:kilobajt
+mSv	 po:acronym st:milisievert
+kN	 po:acronym st:kilonewton
+kA	 po:acronym st:kiloampér
+Sn	 po:acronym st:cín
 GPG	 po:acronym
 GPL	 po:acronym
 GPRS	 po:acronym
