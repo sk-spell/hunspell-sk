@@ -1739,6 +1739,7 @@ alkalicelulózy
 alkalickosť/K po:noun is:feminine
 alkalicky
 alkalický/YN po:adjective
+Bojnice/Q po:noun is:feminine
 alkálie/Q po:noun is:feminine
 alkalimetria
 alkalita/zZ po:noun is:feminine
@@ -157796,7 +157797,8 @@ zvolávateľka/zZ po:noun is:feminine
 zvolávateľov/Y po:adjective
 zvolebnievať/XN po:verb
 Zvolen/B po:noun is:masculine
-Zvolenčania
+Zvolena	po:noun st:Zvolen is:genitive is:singular
+Zvolenčan/c po:noun is:masculine
 zvolenie/V po:noun is:neuter
 zvolenskoslatinskej
 zvolenský/YN po:adjective
