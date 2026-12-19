@@ -1,4 +1,4 @@
-159248
+159258
 a	 po:conjunction
 á	 po:interjection
 Á	 po:interjection
@@ -41430,16 +41430,26 @@ kazuistika/zZ po:noun is:feminine
 kazula
 každá	po:pronoun is:feminine
 každé	po:pronoun is:neuter
+každého	po:pronoun st:každý
+každej	po:pronoun st:každý
+každému	po:pronoun st:každý
+každí	po:pronoun st:každý
 každodenne	 po:adverb
 každodennosť/K po:noun is:feminine
 každodenný/YN po:adjective
+každom	po:pronoun st:každý
 každomesačného
 každopádne/YN po:adjective
 každoročne	 po:adverb
 každoročný/YN po:adjective
+každou	po:pronoun st:každý
+každú	po:pronoun st:každý
 každučičký/YN po:adjective
 každučký/YN po:adjective
 každý	po:pronoun is:masculine
+každých	po:pronoun st:každý
+každým	po:pronoun st:každý
+každými	po:pronoun st:každý
 kB	 po:acronym st:kilobajt
 KB	 po:acronym st:kilobajt
 kb	 po:acronym st:kilobit
