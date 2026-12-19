@@ -1406,7 +1406,7 @@ akvalung
 akvamarín/B po:noun is:masculine
 akvamarínový/YN po:adjective
 akvanautika/zZ po:noun is:feminine
-akvapark
+akvapark/B po:noun is:masculine
 akvaplán
 akvaplaning
 akvarel/B po:noun is:masculine
@@ -2109,7 +2109,7 @@ Ameta
 ametropia
 ametyst/B po:noun is:masculine
 ametystový/YN po:adjective
-amfetamín
+amfetamín/B po:noun is:masculine
 amfíbia/U po:noun is:feminine
 amfibický/YN po:adjective
 amfibiont
@@ -2741,7 +2741,7 @@ anonymovia
 anopsia
 anorák
 anoretikum
-anorexia
+anorexia/U po:noun is:feminine
 anorg
 anorganický/YN po:adjective
 anorganika/zZ po:noun is:feminine
@@ -4206,7 +4206,7 @@ atmosférach
 atmosféram
 atmosférický/YN po:adjective
 atmosferílie
-atol
+atol/B po:noun is:masculine
 Atol
 atole
 atoloch
@@ -8731,7 +8731,7 @@ bozkanie/V po:noun is:neuter
 bozkať/EN po:verb
 bozkávanie/V po:noun is:neuter
 bozkávať/XN po:verb
-bozón
+bozón/B po:noun is:masculine
 Božčice
 bože
 božedaj
@@ -14834,7 +14834,7 @@ Demänovské
 Demänovskej
 Demänovských
 demekológia
-demencia
+demencia/U po:noun is:feminine
 dementi
 dementný/YN po:adjective
 dementovanie/VN po:noun is:neuter
@@ -33998,7 +33998,7 @@ chamtivo/N po:adverb
 chamtivosť/K po:noun is:feminine
 chamtivý/YN po:adjective
 chán/C po:noun is:masculine
-chanát
+chanát/B po:noun is:masculine
 Chanava
 Chanave
 chanel
@@ -35741,7 +35741,7 @@ ikonografia/U po:noun is:feminine
 ikonografický/YN po:adjective
 ikonoklazmus/B po:noun is:masculine
 ikonoskop
-ikonostas
+ikonostas/B po:noun is:masculine
 ikonostasy
 ikonový/Y po:adjective
 ikozaéder
@@ -39748,7 +39748,7 @@ kalcitový/YN po:adjective
 kalcium/M po:noun is:neuter
 kalciúria
 kalcivírus
-kaldera
+kaldera/zZ po:noun is:feminine
 kalderit
 Kaledónia
 Kaledónie
@@ -52287,7 +52287,7 @@ lymfangión
 lymfangoitída
 lymfatický/YN po:adjective
 lymfoblastóm
-lymfocyt
+lymfocyt/B po:noun is:masculine
 lymfocytopénia
 lymfocytóza
 lymfogranulóm
@@ -52661,7 +52661,7 @@ magnetometria
 magnetón/B po:noun is:masculine
 magnetooptika/zZ po:noun is:feminine
 magnetopáskový/YN po:adjective
-magnetosféra
+magnetosféra/zZ po:noun is:feminine
 magnetoskop/B po:noun is:masculine
 magnetostatika/zZ po:noun is:feminine
 magnetostrikcia
@@ -52689,7 +52689,7 @@ magnificencia/U po:noun is:feminine
 magnifico
 magnitogorské
 Magnitogorský/YN po:adjective
-magnitúda
+magnitúda/zZ po:noun is:feminine
 magnólia/U po:noun is:feminine
 Magnus
 mago/M po:noun is:neuter
@@ -68258,7 +68258,7 @@ neutrálnosť/K po:noun is:feminine
 neutrálny/Y po:adjective
 neutrálovi
 neutrete
-neutríno
+neutríno/M po:noun is:neuter
 neutrón/B po:noun is:masculine
 neutrónovo
 neutrónový/Y po:adjective
@@ -82194,7 +82194,7 @@ patofóbia
 patofyziológ/c po:noun is:masculine
 patofyziológia
 patofyziológiou
-patogén
+patogén/B po:noun is:masculine
 patogenetického
 patogenéza
 patogenéze
@@ -83725,7 +83725,7 @@ perverzita/zZ po:noun is:feminine
 perverzne/N po:adverb
 perverznosť/K po:noun is:feminine
 perverzný/YN po:adjective
-pervitín
+pervitín/B po:noun is:masculine
 perz
 perzeidy/Q po:noun is:feminine
 perzekúcia/U po:noun is:feminine
@@ -126690,7 +126690,7 @@ tabernákulum/M po:noun is:neuter
 tabes
 tabla/zZ po:noun is:feminine
 tableau
-tablet
+tablet/B po:noun is:masculine
 tableta/zZ po:noun is:feminine
 tabletka/zZ po:noun is:feminine
 tabletovací
@@ -127497,7 +127497,7 @@ taxikárov/Y po:adjective
 taxikársky/YN po:adjective
 taxislužba/zZ po:noun is:feminine
 taxislužieb	 st:taxislužieb is:plural is:genitive is:feminine po:noun
-taxón
+taxón/B po:noun is:masculine
 taxonómia/U po:noun is:feminine
 taxonomický/Y po:adjective
 taxovať/WN po:verb
@@ -132895,7 +132895,7 @@ učarúvať/XN po:verb
 účastníčka/zZ po:noun is:feminine
 účastník/C po:noun is:masculine
 účastníkov/Y po:adjective
-účastniť
+účastniť/EN po:verb
 účastnosť/K po:noun is:feminine
 účastný/YN po:adjective
 učastovať/WN po:verb
@@ -138628,7 +138628,7 @@ videokamera/zZ po:noun is:feminine
 videokamier
 videokazeta/zZ po:noun is:feminine
 videoklip/B po:noun is:masculine
-videokonferencia
+videokonferencia/U po:noun is:feminine
 videomagnetofón/B po:noun is:masculine
 videonahrávač/J po:noun is:masculine
 videonahrávka/zZ po:noun is:feminine
