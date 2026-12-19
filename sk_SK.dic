@@ -1,4 +1,4 @@
-159248
+159273
 a	 po:conjunction
 á	 po:interjection
 Á	 po:interjection
@@ -1406,7 +1406,7 @@ akvalung
 akvamarín/B po:noun is:masculine
 akvamarínový/YN po:adjective
 akvanautika/zZ po:noun is:feminine
-akvapark
+akvapark/B po:noun is:masculine
 akvaplán
 akvaplaning
 akvarel/B po:noun is:masculine
@@ -2109,7 +2109,7 @@ Ameta
 ametropia
 ametyst/B po:noun is:masculine
 ametystový/YN po:adjective
-amfetamín
+amfetamín/B po:noun is:masculine
 amfíbia/U po:noun is:feminine
 amfibický/YN po:adjective
 amfibiont
@@ -2741,7 +2741,7 @@ anonymovia
 anopsia
 anorák
 anoretikum
-anorexia
+anorexia/U po:noun is:feminine
 anorg
 anorganický/YN po:adjective
 anorganika/zZ po:noun is:feminine
@@ -4206,7 +4206,7 @@ atmosférach
 atmosféram
 atmosférický/YN po:adjective
 atmosferílie
-atol
+atol/B po:noun is:masculine
 Atol
 atole
 atoloch
@@ -8731,7 +8731,7 @@ bozkanie/V po:noun is:neuter
 bozkať/EN po:verb
 bozkávanie/V po:noun is:neuter
 bozkávať/XN po:verb
-bozón
+bozón/B po:noun is:masculine
 Božčice
 bože
 božedaj
@@ -11236,6 +11236,7 @@ cintľavo
 cintľavosť/K po:noun is:feminine
 cintľavý/YN po:adjective
 cintorín/B po:noun is:masculine
+cintorína
 cintorínový/YN po:adjective
 cintorínsky/Y po:adjective
 cinzán
@@ -14833,7 +14834,7 @@ Demänovské
 Demänovskej
 Demänovských
 demekológia
-demencia
+demencia/U po:noun is:feminine
 dementi
 dementný/YN po:adjective
 dementovanie/VN po:noun is:neuter
@@ -30082,7 +30083,7 @@ Hellas
 Hellove
 helm
 helma/zZ po:noun is:feminine
-helmica
+helmica/U po:noun is:feminine
 helmička/zZ po:noun is:feminine
 helmint
 helmintológ/c po:noun is:masculine
@@ -33997,7 +33998,7 @@ chamtivo/N po:adverb
 chamtivosť/K po:noun is:feminine
 chamtivý/YN po:adjective
 chán/C po:noun is:masculine
-chanát
+chanát/B po:noun is:masculine
 Chanava
 Chanave
 chanel
@@ -35740,7 +35741,7 @@ ikonografia/U po:noun is:feminine
 ikonografický/YN po:adjective
 ikonoklazmus/B po:noun is:masculine
 ikonoskop
-ikonostas
+ikonostas/B po:noun is:masculine
 ikonostasy
 ikonový/Y po:adjective
 ikozaéder
@@ -38387,6 +38388,9 @@ javisko/M po:noun is:neuter
 javiskovo
 javiskový/YN po:adjective
 javiť/EN po:verb
+javmi
+javoch
+javom
 javor/B po:noun is:masculine
 Javorček/c po:noun is:masculine
 javorčie/V po:noun is:neuter
@@ -38405,8 +38409,11 @@ Javorníky
 javorový/YN po:adjective
 Javorsky
 Javorský/YN po:adjective
+javov
 javový/YN po:adjective
 jávsky/YN po:adjective
+javu
+javy
 jáw
 jawa
 jawách
@@ -39741,7 +39748,7 @@ kalcitový/YN po:adjective
 kalcium/M po:noun is:neuter
 kalciúria
 kalcivírus
-kaldera
+kaldera/zZ po:noun is:feminine
 kalderit
 Kaledónia
 Kaledónie
@@ -39900,6 +39907,7 @@ kalória/U po:noun is:feminine
 kalorickosť/K po:noun is:feminine
 kaloricky/N po:adverb
 kalorický/YN po:adjective
+kalorimeter/J po:noun is:masculine
 kalorimetria/U po:noun is:feminine
 kalorimetrický/YN po:adjective
 kalorimetrov
@@ -41430,16 +41438,26 @@ kazuistika/zZ po:noun is:feminine
 kazula
 každá	po:pronoun is:feminine
 každé	po:pronoun is:neuter
+každého	po:pronoun st:každý
+každej	po:pronoun st:každý
+každému	po:pronoun st:každý
+každí	po:pronoun st:každý
 každodenne	 po:adverb
 každodennosť/K po:noun is:feminine
 každodenný/YN po:adjective
+každom	po:pronoun st:každý
 každomesačného
 každopádne/YN po:adjective
 každoročne	 po:adverb
 každoročný/YN po:adjective
+každou	po:pronoun st:každý
+každú	po:pronoun st:každý
 každučičký/YN po:adjective
 každučký/YN po:adjective
 každý	po:pronoun is:masculine
+každých	po:pronoun st:každý
+každým	po:pronoun st:každý
+každými	po:pronoun st:každý
 kB	 po:acronym st:kilobajt
 KB	 po:acronym st:kilobajt
 kb	 po:acronym st:kilobit
@@ -52269,7 +52287,7 @@ lymfangión
 lymfangoitída
 lymfatický/YN po:adjective
 lymfoblastóm
-lymfocyt
+lymfocyt/B po:noun is:masculine
 lymfocytopénia
 lymfocytóza
 lymfogranulóm
@@ -52643,7 +52661,7 @@ magnetometria
 magnetón/B po:noun is:masculine
 magnetooptika/zZ po:noun is:feminine
 magnetopáskový/YN po:adjective
-magnetosféra
+magnetosféra/zZ po:noun is:feminine
 magnetoskop/B po:noun is:masculine
 magnetostatika/zZ po:noun is:feminine
 magnetostrikcia
@@ -52671,7 +52689,7 @@ magnificencia/U po:noun is:feminine
 magnifico
 magnitogorské
 Magnitogorský/YN po:adjective
-magnitúda
+magnitúda/zZ po:noun is:feminine
 magnólia/U po:noun is:feminine
 Magnus
 mago/M po:noun is:neuter
@@ -62561,6 +62579,9 @@ našliapaný/YN po:adjective
 našliapať
 našliapnuť/WN po:verb
 našliapnutý/YN po:adjective
+nášmu
+našom
+našou
 našponovať/WN po:verb
 našpor
 našporiť/EN po:verb
@@ -68237,7 +68258,7 @@ neutrálnosť/K po:noun is:feminine
 neutrálny/Y po:adjective
 neutrálovi
 neutrete
-neutríno
+neutríno/M po:noun is:neuter
 neutrón/B po:noun is:masculine
 neutrónovo
 neutrónový/Y po:adjective
@@ -80079,6 +80100,7 @@ oxygenácia/U po:noun is:feminine
 oxygenium
 oxygénium
 oxygenoterapia
+oxymeter/J po:noun is:masculine
 oxymóron
 oxymoron/B po:noun is:masculine
 oxyoron
@@ -82172,7 +82194,7 @@ patofóbia
 patofyziológ/c po:noun is:masculine
 patofyziológia
 patofyziológiou
-patogén
+patogén/B po:noun is:masculine
 patogenetického
 patogenéza
 patogenéze
@@ -83703,7 +83725,7 @@ perverzita/zZ po:noun is:feminine
 perverzne/N po:adverb
 perverznosť/K po:noun is:feminine
 perverzný/YN po:adjective
-pervitín
+pervitín/B po:noun is:masculine
 perz
 perzeidy/Q po:noun is:feminine
 perzekúcia/U po:noun is:feminine
@@ -99453,6 +99475,7 @@ prinavrátiť/XN po:verb
 princ/c po:noun is:masculine
 princes/B po:noun is:masculine
 princesový/YN po:adjective
+princezien
 princezná/K po:noun is:feminine
 princeznička/zZ po:noun is:feminine
 princíp/B po:noun is:masculine
@@ -121506,6 +121529,7 @@ Svederníku
 svedkovej
 svedkovho
 svedkovi
+svedkovia
 svedkyňa/U po:noun is:feminine
 svedočné
 svedočného
@@ -126666,7 +126690,7 @@ tabernákulum/M po:noun is:neuter
 tabes
 tabla/zZ po:noun is:feminine
 tableau
-tablet
+tablet/B po:noun is:masculine
 tableta/zZ po:noun is:feminine
 tabletka/zZ po:noun is:feminine
 tabletovací
@@ -127473,7 +127497,7 @@ taxikárov/Y po:adjective
 taxikársky/YN po:adjective
 taxislužba/zZ po:noun is:feminine
 taxislužieb	 st:taxislužieb is:plural is:genitive is:feminine po:noun
-taxón
+taxón/B po:noun is:masculine
 taxonómia/U po:noun is:feminine
 taxonomický/Y po:adjective
 taxovať/WN po:verb
@@ -127977,6 +128001,7 @@ temulencia
 Temža/U po:noun is:feminine
 Temží
 temžský/YN po:adjective
+ten	po:pronoun is:masculine
 tén
 tenacita
 tenalgia
@@ -132870,7 +132895,7 @@ učarúvať/XN po:verb
 účastníčka/zZ po:noun is:feminine
 účastník/C po:noun is:masculine
 účastníkov/Y po:adjective
-účastniť
+účastniť/EN po:verb
 účastnosť/K po:noun is:feminine
 účastný/YN po:adjective
 učastovať/WN po:verb
@@ -138603,7 +138628,7 @@ videokamera/zZ po:noun is:feminine
 videokamier
 videokazeta/zZ po:noun is:feminine
 videoklip/B po:noun is:masculine
-videokonferencia
+videokonferencia/U po:noun is:feminine
 videomagnetofón/B po:noun is:masculine
 videonahrávač/J po:noun is:masculine
 videonahrávka/zZ po:noun is:feminine
