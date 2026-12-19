@@ -1,4 +1,4 @@
-159258
+159273
 a	 po:conjunction
 á	 po:interjection
 Á	 po:interjection
@@ -11236,6 +11236,7 @@ cintľavo
 cintľavosť/K po:noun is:feminine
 cintľavý/YN po:adjective
 cintorín/B po:noun is:masculine
+cintorína
 cintorínový/YN po:adjective
 cintorínsky/Y po:adjective
 cinzán
@@ -30082,7 +30083,7 @@ Hellas
 Hellove
 helm
 helma/zZ po:noun is:feminine
-helmica
+helmica/U po:noun is:feminine
 helmička/zZ po:noun is:feminine
 helmint
 helmintológ/c po:noun is:masculine
@@ -38387,6 +38388,9 @@ javisko/M po:noun is:neuter
 javiskovo
 javiskový/YN po:adjective
 javiť/EN po:verb
+javmi
+javoch
+javom
 javor/B po:noun is:masculine
 Javorček/c po:noun is:masculine
 javorčie/V po:noun is:neuter
@@ -38405,8 +38409,11 @@ Javorníky
 javorový/YN po:adjective
 Javorsky
 Javorský/YN po:adjective
+javov
 javový/YN po:adjective
 jávsky/YN po:adjective
+javu
+javy
 jáw
 jawa
 jawách
@@ -39900,6 +39907,7 @@ kalória/U po:noun is:feminine
 kalorickosť/K po:noun is:feminine
 kaloricky/N po:adverb
 kalorický/YN po:adjective
+kalorimeter/J po:noun is:masculine
 kalorimetria/U po:noun is:feminine
 kalorimetrický/YN po:adjective
 kalorimetrov
@@ -62571,6 +62579,9 @@ našliapaný/YN po:adjective
 našliapať
 našliapnuť/WN po:verb
 našliapnutý/YN po:adjective
+nášmu
+našom
+našou
 našponovať/WN po:verb
 našpor
 našporiť/EN po:verb
@@ -80089,6 +80100,7 @@ oxygenácia/U po:noun is:feminine
 oxygenium
 oxygénium
 oxygenoterapia
+oxymeter/J po:noun is:masculine
 oxymóron
 oxymoron/B po:noun is:masculine
 oxyoron
@@ -99463,6 +99475,7 @@ prinavrátiť/XN po:verb
 princ/c po:noun is:masculine
 princes/B po:noun is:masculine
 princesový/YN po:adjective
+princezien
 princezná/K po:noun is:feminine
 princeznička/zZ po:noun is:feminine
 princíp/B po:noun is:masculine
@@ -121516,6 +121529,7 @@ Svederníku
 svedkovej
 svedkovho
 svedkovi
+svedkovia
 svedkyňa/U po:noun is:feminine
 svedočné
 svedočného
@@ -127987,6 +128001,7 @@ temulencia
 Temža/U po:noun is:feminine
 Temží
 temžský/YN po:adjective
+ten	po:pronoun is:masculine
 tén
 tenacita
 tenalgia
