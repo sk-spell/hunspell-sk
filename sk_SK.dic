@@ -17558,7 +17558,7 @@ dofialova
 dofinancovať/WN po:verb
 dofoťte
 dofrasa
-dofrčať
+dofrčať/RN po:verb
 dofúkať/XN po:verb
 doga/zZ po:noun is:feminine
 dogabať
@@ -60892,7 +60892,7 @@ nakopenie/V po:noun is:neuter
 nakopený/Y po:adjective
 nakopírovať/WN po:verb
 nakopiť/EN po:verb
-nakopnúť
+nakopnúť/WN po:verb
 nakopol
 nakosiť/EN po:verb
 nakotiť/EN po:verb
@@ -62533,7 +62533,7 @@ nasviedčať/XN po:verb
 nasvietenie/V po:noun is:neuter
 nasvietený/YN po:adjective
 Nasvietili
-nasvietiť
+nasvietiť/XN po:verb
 nasycovač/J po:noun is:masculine
 nasycovanie/VN po:noun is:neuter
 nasycovať/WN po:verb
@@ -62777,7 +62777,7 @@ natrené
 natrénovanie/VN po:noun is:neuter
 natrénovaný/YN po:adjective
 natrénovať/WN po:verb
-natrepať
+natrepať/TN po:verb
 natretie
 natretý/YN po:adjective
 natrhať/EN po:verb
@@ -75012,7 +75012,7 @@ odspi
 odspieval
 odspievanie/V po:noun is:neuter
 odspievaný/YN po:adjective
-odspievať
+odspievať/XN po:verb
 odspime
 odspite
 odspodku
@@ -75198,7 +75198,7 @@ odškrtávali
 odškrtávaním
 odškrtávať
 odškrtne
-odškrtnúť
+odškrtnúť/WN po:verb
 Odšktrnúť
 odšmariť
 odšmikol
@@ -95736,7 +95736,7 @@ preklepávať/XN po:verb
 preklepla
 preklepli
 prekleplo
-preklepnúť
+preklepnúť/WN po:verb
 prekliať/XN po:verb
 prekliatec
 prekliatí
@@ -99895,7 +99895,7 @@ príručný/YN po:adjective
 prirútia
 prirútil
 prirútili
-prirútiť
+prirútiť/XN po:verb
 prirýchliť/XN po:verb
 prirýchľovať/WN po:verb
 prirýchly/YN po:adjective
@@ -132236,7 +132236,7 @@ tupec/C po:noun is:masculine
 tupené
 tupenie/V po:noun is:neuter
 Tupi
-tupieť
+tupieť/XN po:verb
 tupievať/XN po:verb
 tupírovať/WN po:verb
 tupiť/EN po:verb
@@ -133415,7 +133415,7 @@ uhoreli
 uhorený/YN po:adjective
 uhorí
 úhorí/I po:adjective
-uhorieť
+uhorieť/RN po:verb
 úhoriť/EN po:verb
 uhorka/zZ po:noun is:feminine
 Uhorka/zZ po:noun is:feminine
@@ -134223,7 +134223,7 @@ umierneniu
 umiernenosť/K po:noun is:feminine
 umiernený/YN po:adjective
 umiernia
-umierniť
+umierniť/XN po:verb
 umierňovanie/VN po:noun is:neuter
 umierňovať/WN po:verb
 umiesený/YN po:adjective
@@ -141696,7 +141696,7 @@ vybľakúvať/XN po:verb
 vybláznenie/V po:noun is:neuter
 vyblázni
 vybláznil
-vyblázniť
+vyblázniť/XN po:verb
 vyblednúť/WN po:verb
 vyblednutý/YN po:adjective
 vybliaknuť
@@ -141806,7 +141806,7 @@ výbušnosť/K po:noun is:feminine
 výbušný/YN po:adjective
 vybúvať/XN po:verb
 vybuvinkať/EN po:verb
-vycapiť
+vycapiť/EN po:verb
 vycedenia
 vycedený/YN po:adjective
 vycediť/EN po:verb
@@ -142802,7 +142802,7 @@ vyjavovať/WN po:verb
 výjazd/B po:noun is:masculine
 vyjazdenie/V po:noun is:neuter
 vyjazdený/YN po:adjective
-vyjazdiť
+vyjazdiť/EN po:verb
 výjazdný/YN po:adjective
 výjazdový/YN po:adjective
 vyjdene
@@ -144030,7 +144030,7 @@ výpek/B po:noun is:masculine
 vypekanie/V po:noun is:neuter
 vypekať/EN po:verb
 vypeľhať/EN po:verb
-vypeniť
+vypeniť/EN po:verb
 vyperený/YN po:adjective
 vyperiť
 výpestok/O po:noun is:masculine
@@ -145400,7 +145400,7 @@ vysypáva
 vysypávajú
 vysypávania
 vysypávaný/YN po:adjective
-vysypávať
+vysypávať/XN po:verb
 výsypka/zZ po:noun is:feminine
 výsypok
 vysypú
@@ -145563,7 +145563,7 @@ vyšľapovať/WN po:verb
 vyšliapaný/YN po:adjective
 vyšliapať/TN po:verb
 vyšliapavala
-vyšliapnuť
+vyšliapnuť/WN po:verb
 vyšlý/YN po:adjective
 vyšmareniu
 vyšmaria
@@ -145864,7 +145864,7 @@ vytrieďovanie/VN po:noun is:neuter
 vytrieďovať/WN po:verb
 vytrieskali
 vytrieskanie/VN po:noun is:neutervytrieskaniu
-vytrieskať
+vytrieskať/XN po:verb
 vytriešťať/XN po:verb
 vytrieť/XN po:verb
 vytriezvenie/V po:noun is:neuter
@@ -147460,7 +147460,7 @@ zabieľ
 zabielený/YN po:adjective
 zabielia
 zabielili
-zabieliť
+zabieliť/XN po:verb
 zabijacký/YN po:adjective
 zabíjač
 zabíjači
@@ -156314,7 +156314,7 @@ zosuvu	 st:zosuv po:noun is:masculine is:dative is:singular
 zosuvu	 st:zosuv po:noun is:masculine is:genitive is:singular
 zosužovať/WN po:verb
 zosvetlenie/V po:noun is:neuter
-zosvetliť
+zosvetliť/EN po:verb
 zosvetšti
 zosvetštime
 zosvetštiť/EN po:verb
