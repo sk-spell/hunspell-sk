@@ -1739,7 +1739,6 @@ alkalicelulózy
 alkalickosť/K po:noun is:feminine
 alkalicky
 alkalický/YN po:adjective
-Bojnice/Q po:noun is:feminine
 alkálie/Q po:noun is:feminine
 alkalimetria
 alkalita/zZ po:noun is:feminine
@@ -3695,7 +3694,7 @@ armovací/I po:adjective
 armovanie/VN po:noun is:neuter
 armovaný/YN po:adjective
 armovať/WN po:verb
-Armstrong
+Armstrong/c po:noun is:masculine
 Army
 arnika/zZ po:noun is:feminine
 arnikový/YN po:adjective
@@ -5518,7 +5517,7 @@ banícky/Y po:adjective
 baníctvach
 baníctvam
 baníctvo/M po:noun is:neuter
-Banič
+Banič/c po:noun is:masculine
 baníčiť/XN po:verb
 baniek
 baník/C po:noun is:masculine
@@ -6059,6 +6058,7 @@ bazilišok
 bazírovanie/VN po:noun is:neuter
 bazírovať/WN po:verb
 bazofília
+Bazovský
 bazový/Y po:adjective
 bázový/Y po:adjective
 bažant/B po:noun is:masculine
@@ -6424,7 +6424,9 @@ benjamínka/zZ po:noun is:feminine
 Benjamínkom
 benjamínov/Y po:adjective
 Benjamínov/Y po:adjective
+Benka/H po:noun is:masculine
 benkovský/YN po:adjective
+Beňová/Y po:noun is:feminine
 Beňovský/YN po:adjective
 bentá
 bentonit
@@ -6483,6 +6485,7 @@ bernardínovi
 Bernardov/Y po:adjective
 Bernardu
 Berno
+Bernolák/c po:noun is:masculine
 Bernolákova
 bernolákovcov/Y po:adjective
 bernolákovčín
@@ -8085,6 +8088,7 @@ bodec/J po:noun is:masculine
 bodega
 Bodega
 Boden
+Bodenek/c po:noun is:masculine
 bódhi
 bódhisattva
 Bodík
@@ -8314,6 +8318,7 @@ bojlera
 bojleri
 Bojná
 Bojnej
+Bojnice/Q po:noun is:feminine
 bojnický/YN po:adjective
 Bojničiek
 Bojničkách
@@ -8688,6 +8693,7 @@ Botka
 botky
 botrytída
 Botswana/z po:noun is:feminine
+Botto/c po:noun is:masculine
 Bottova
 Bottove
 Bottovo
@@ -9646,6 +9652,7 @@ buď	 po:conjunction
 buď/N st:byť po:verb is:2nd_person is:imperative
 búda/zZ po:noun is:feminine
 búdach
+Budaj/c po:noun is:masculine
 búdam
 Budapešť/K po:noun is:feminine
 Budapešťan/c po:noun is:masculine
@@ -11012,6 +11019,7 @@ cibriť/XN po:verb
 cibuľa/U po:noun is:feminine
 cibuliarov
 cibuľka/zZ po:noun is:feminine
+Cibulková/Y po:noun is:feminine
 cibuľkový/Y po:adjective
 cibuľnatý/YN po:adjective
 cibuľovite
@@ -18034,6 +18042,7 @@ doletieť/RN po:verb
 doletovať/WN po:verb
 doletový/Y po:adjective
 doleuvedený/Y po:adjective
+Doležal/c po:noun is:masculine
 Doležalova
 doliahla
 doliať/XN po:verb
@@ -20786,6 +20795,7 @@ dure
 durée
 durený/YN po:adjective
 durch
+Ďurica/H po:noun is:masculine
 durič
 Ďuríček/c po:noun is:masculine
 durievať/XN po:verb
@@ -24489,6 +24499,7 @@ falšovateľ/c po:noun is:masculine
 falšovateľka/zZ po:noun is:feminine
 falšovateľov/Y po:adjective
 falšovateľský/YN po:adjective
+Faltániová/Y po:noun is:feminine
 Falun
 falus/B po:noun is:masculine
 Falz
@@ -24532,6 +24543,7 @@ fandi
 fandime
 fandiť/EN po:verb
 fandite
+Fándly
 fanerofyt/B po:noun is:masculine
 fanfár
 fanfára/zZ po:noun is:feminine
@@ -24650,6 +24662,7 @@ farizejov/Y po:adjective
 farizejsky/N po:adverb
 farizejský/YN po:adjective
 farizejstvo/M po:noun is:neuter
+Farkasová/Y po:noun is:feminine
 farm
 farma/zZ po:noun is:feminine
 farmaceut/C po:noun is:masculine
@@ -24900,6 +24913,7 @@ felčiarsky/Y po:adjective
 felčiarstvach
 felčiarstvam
 felčiarstvo/M po:noun is:neuter
+Feldek/c po:noun is:masculine
 feldkurát
 felém
 Felícia
@@ -25265,6 +25279,7 @@ figľovať/WN po:verb
 figovník/B po:noun is:masculine
 figovníkový/Y po:adjective
 figový/Y po:adjective
+Figuli
 figúr
 figúra/zZ po:noun is:feminine
 figurácia/U po:noun is:feminine
@@ -27094,6 +27109,7 @@ Gabončan/c po:noun is:masculine
 Gabončanka/zZ po:noun is:feminine
 Gabončanov/Y po:adjective
 gabonský/YN po:adjective
+Gáborík/c po:noun is:masculine
 Gaboročan/c po:noun is:masculine
 Gaboročanka/zZ po:noun is:feminine
 Gaboročanov/Y po:adjective
@@ -27133,7 +27149,7 @@ gag/B po:noun is:masculine
 gágá
 gagačka/zZ po:noun is:feminine
 gáganie/V po:noun is:neuter
-Gagarin
+Gagarin/c po:noun is:masculine
 gágať/XN po:verb
 gagmi
 gagoch
@@ -28745,6 +28761,7 @@ Grenadínam
 Grenadíny/Q
 grenadír
 grenadský/YN po:adjective
+Grendel/c po:noun is:masculine
 Grenobľan/c po:noun is:masculine
 Grenobľanov/Y po:adjective
 Grenoble	 po:noun is:masculine is:nominative
@@ -30000,6 +30017,7 @@ hegemónia/U po:noun is:feminine
 hegemónnosť/K po:noun is:feminine
 hegemónny/YN po:adjective
 hegemónov/Y po:adjective
+Heger/c po:noun is:masculine
 hegľovať/WN po:verb
 hegnúť/WN po:verb
 hegnutie/V po:noun is:neuter
@@ -31604,6 +31622,7 @@ holistický/YN po:adjective
 Holiša
 holiť/EN po:verb
 holizmus/B po:noun is:masculine
+Hollý
 Hollywood/B po:noun is:masculine
 Hollywoodské
 hollywoodskú
@@ -33268,7 +33287,7 @@ hupnúť/WN po:verb
 hups
 hupy
 hurá
-Hurbanov
+Hurban/c po:noun is:masculine
 Hurbanova
 Hurbanove
 Hurbanovo
@@ -33297,6 +33316,7 @@ husací/I po:adjective
 husacina/zZ po:noun is:feminine
 husacinec/J po:noun is:masculine
 husacinka/zZ po:noun is:feminine
+Husák/c po:noun is:masculine
 husár/C po:noun is:masculine
 Husárik
 Husárika
@@ -33443,8 +33463,7 @@ hviezdnatý/YN po:adjective
 hviezdny/YN po:adjective
 hviezdokopa/zZ po:noun is:feminine
 hviezdokôp
-Hviezdoslava
-Hviezdoslavov
+Hviezdoslav/c po:noun is:masculine
 Hviezdoslavova
 Hviezdoslavove
 Hviezdoslavovom
@@ -38988,6 +39007,7 @@ Jihlava/zZ po:noun is:feminine
 jihlavský/Y po:adjective
 Jihlavský/YN po:adjective
 jich
+Jilemnický
 jimboit
 jin
 Jitka/zZ po:noun is:feminine
@@ -39345,6 +39365,7 @@ juristický/YN po:adjective
 juristika/zZ po:noun is:feminine
 juristov/Y po:adjective
 Jurka
+Jurkovič/c po:noun is:masculine
 Jurku
 Juro
 Jurom
@@ -41440,6 +41461,7 @@ každoročný/YN po:adjective
 každučičký/YN po:adjective
 každučký/YN po:adjective
 každý	po:pronoun is:masculine
+Kažimír/c po:noun is:masculine
 kB	 po:acronym st:kilobajt
 KB	 po:acronym st:kilobajt
 kb	 po:acronym st:kilobit
@@ -41559,6 +41581,7 @@ kelvin/B po:noun is:masculine
 kelyfit
 kemalizmus/B po:noun is:masculine
 kemp/B po:noun is:masculine
+Kempelen/c po:noun is:masculine
 kemping/L po:noun is:masculine
 kempingový/Y po:adjective
 kempingu
@@ -42648,6 +42671,7 @@ kňažka/zZ po:noun is:feminine
 kňažkin
 kňažkinho
 kňažkino
+Kňažko/c po:noun is:masculine
 kňažná/Y po:adjective
 kňažnách
 kňažnám
@@ -45912,6 +45936,7 @@ krájaný/YN po:adjective
 krájať/XN po:verb
 krajč
 krajček/B po:noun is:masculine
+Krajčí
 krajčír/C po:noun is:masculine
 krajčírka/zZ po:noun is:feminine
 krajčírov/Y po:adjective
@@ -45949,6 +45974,7 @@ krajkovane
 krajkový/YN po:adjective
 krajne
 krajneší/IF po:adjective
+Krajniak/c po:noun is:masculine
 krajnica/U po:noun is:feminine
 krajnicový/YN po:adjective
 krajnosť/K po:noun is:feminine
@@ -46055,7 +46081,7 @@ krásavcov/Y po:adjective
 krásavec/C po:noun is:masculine
 krásavica/U po:noun is:feminine
 kráska/zZ po:noun is:feminine
-Kraskov
+Krasko/c po:noun is:masculine
 Kraskova
 Kraskovo
 kraslica/U po:noun is:feminine
@@ -46200,6 +46226,7 @@ krčmárka/zZ po:noun is:feminine
 krčmárov/Y po:adjective
 Krčmárová/Y po:adjective
 krčmársky/YN po:adjective
+Krčméry
 krčmička/zZ po:noun is:feminine
 krčmový/YN po:adjective
 krčný/YN po:adjective
@@ -48878,6 +48905,7 @@ laička/zZ po:noun is:feminine
 laik/C po:noun is:masculine
 laikov/Y po:adjective
 lajblík/B po:noun is:masculine
+Lajčák/c po:noun is:masculine
 lájd
 lajda/zZ po:noun is:feminine
 lajdáckosť/K po:noun is:feminine
@@ -50858,6 +50886,7 @@ linotyp/J po:noun is:masculine
 linotypia
 linotypy
 lint
+Lintner/c po:noun is:masculine
 Linux/B po:noun is:masculine
 linuxovské
 linuxový/YN po:adjective
@@ -51945,6 +51974,7 @@ Lujza/zZ po:noun is:feminine
 lúk
 luk/B po:noun is:masculine
 lúka/zZ po:noun is:feminine
+Lukáč/c po:noun is:masculine
 Lukách
 lúkach
 Lukám
@@ -53522,7 +53552,7 @@ mandátorovi
 mandátovo
 mandátový/YN po:adjective
 mandeľ/J po:noun is:masculine
-Mandela
+Mandela/H po:noun is:masculine
 mandelinka/zZ po:noun is:feminine
 mandibula
 mandľa/U po:noun is:feminine
@@ -54537,6 +54567,7 @@ Matúš/c po:noun is:masculine
 Matušíková/Y po:adjective
 matušíkovské
 Matušíkových
+Matuška/H po:noun is:masculine
 Matúškova
 Matúšková/Y po:adjective
 Matúškovo
@@ -56107,6 +56138,7 @@ mihahá
 mihahať
 mihajúci/YN po:adjective
 Mihál/c po:noun is:masculine
+Mihalíková/Y po:noun is:feminine
 mihalnica/U po:noun is:feminine
 Mihálov/Y po:adjective
 mihanie/V po:noun is:neuter
@@ -56288,6 +56320,7 @@ Mikuláš/c po:noun is:masculine
 Mikulášov/Y po:adjective
 Mikulášová/Y po:adjective
 mikulášsky/YN po:adjective
+Mikulec/c po:noun is:masculine
 mikulka/zZ po:noun is:feminine
 mikulkový/YN po:adjective
 Mikulov
@@ -56559,6 +56592,7 @@ mimózový/YN po:adjective
 mimus/B po:noun is:masculine
 min
 mína/zZ po:noun is:feminine
+Mináč/c po:noun is:masculine
 Minami
 míňané
 míňanie/V po:noun is:neuter
@@ -57760,6 +57794,7 @@ Molinu
 molitan/B po:noun is:masculine
 molitanový/YN po:adjective
 moll
+Molnár/c po:noun is:masculine
 mólo/M po:noun is:neuter
 Moloch/B po:noun is:masculine
 moloch/L po:noun is:masculine
@@ -58392,6 +58427,7 @@ mouliné
 MOV	 po:acronym
 movitosť/K po:noun is:feminine
 movitý/YN po:adjective
+Moyzes/c po:noun is:masculine
 mozaika/zZ po:noun is:feminine
 mozaikovite
 mozaikovito
@@ -58991,6 +59027,7 @@ murárstvach
 murárstvam
 murárstvo/M po:noun is:neuter
 murckať
+Murgaš/c po:noun is:masculine
 múrik/B po:noun is:masculine
 Murin
 murín/B po:noun is:masculine
@@ -59703,7 +59740,7 @@ načúvať/XN po:verb
 náčuve
 nad	 po:preposition is:accusative
 nad	 po:preposition is:instrumental
-Naďa
+Naď/c po:noun is:masculine
 naďabiť/EN po:verb
 nadácia/U po:noun is:feminine
 nadačný/YN po:adjective
@@ -80611,7 +80648,7 @@ Paladium
 paládium/M po:noun is:neuter
 palaistra
 palamída
-Palárikov
+Palárik/c po:noun is:masculine
 Palárikova
 Palárikove
 Palárikovo
@@ -83033,6 +83070,7 @@ pechoriť/EN po:verb
 pechorte
 pechota/zZ po:noun is:feminine
 pechotný/YN po:adjective
+Peiger/c po:noun is:masculine
 pej
 peja
 pejami
@@ -83058,6 +83096,7 @@ pekárčina
 pekáreň/D po:noun is:feminine
 pekárensky
 pekárenský/YN po:adjective
+Pekarík/c po:noun is:masculine
 pekárka/zZ po:noun is:feminine
 pekárnička/zZ po:noun is:feminine
 pekárov/Y po:adjective
@@ -83890,6 +83929,7 @@ petting
 petúnia
 petúnie
 petúnka/zZ po:noun is:feminine
+Petzval/c po:noun is:masculine
 pevcov/Y po:adjective
 pevec/C po:noun is:masculine
 pevecký/YN po:adjective
@@ -100806,6 +100846,7 @@ prohibitívnu
 prohibitívny
 prohibitívnych
 prohibitívnym
+Procházka/H po:noun is:masculine
 Prochot
 projekcia/U po:noun is:feminine
 projekčne
@@ -103623,6 +103664,7 @@ Ráztočne
 Ráztočno
 ráztoka/zZ po:noun is:feminine
 razúra
+Rázus/c po:noun is:masculine
 rázvor
 rázvorom
 rázvoru
@@ -108956,6 +108998,7 @@ Rudove
 Rudovo
 Rudý/YN po:adjective
 rudých
+Rúfus/c po:noun is:masculine
 rugbista/H po:noun is:masculine
 rugbistov/Y po:adjective
 rugby
@@ -114121,13 +114164,10 @@ Sládkova
 Sládková/Y po:adjective
 Sládkovi
 sládkovia
-Sládkovičova
-Sládkovičove
-Sládkovičovo
-Sládkovičovom
+Sládkovič/c po:noun is:masculine
+Sládkovičov/Y po:adjective
 sládkovičovský/Y po:adjective
 Sládkovičovský/YN po:adjective
-Sládkovičovu
 Sládkovo
 sladkovodný/YN po:adjective
 Sládkovu
@@ -120723,6 +120763,7 @@ suchárstvo/M po:noun is:neuter
 sucho/N po:adverb
 suchohorskí
 suchomilný/YN po:adjective
+Suchoň/c po:noun is:masculine
 suchopár/C po:noun is:masculine
 suchopáre
 suchopárne/YN po:adjective
@@ -120871,6 +120912,7 @@ sulfonamidy
 sulfónan
 sulfónový/YN po:adjective
 sulfur
+Sulík/c po:noun is:masculine
 Sulín
 Sulíne
 sulínskej
@@ -121788,6 +121830,7 @@ svitavský/Y po:adjective
 Svitavský/YN po:adjective
 Svitavu
 Svitavy
+Svitko/c po:noun is:masculine
 Svitková/Y po:adjective
 Svitkove
 svitmi
@@ -122389,7 +122432,7 @@ SZTK	 po:acronym
 Šacu
 šafár/C po:noun is:masculine
 šafárenie/V po:noun is:neuter
-Šafárikov
+Šafárik/c po:noun is:masculine
 Šafárikova
 Šafárikove
 Šafárikovo
@@ -123523,6 +123566,7 @@ SZTK	 po:acronym
 šiltovka/zZ po:noun is:feminine
 šiltovkový/YN po:adjective
 šiltový/YN po:adjective
+Šimečka/H po:noun is:masculine
 šimeľ/J po:noun is:masculine
 šimfovať/WN po:verb
 šimľa
@@ -124134,6 +124178,7 @@ SZTK	 po:acronym
 škúlievať/XN po:verb
 škúliť/XN po:verb
 škultét
+Škultéty
 škumáty
 škúmp
 škumpa/zZ po:noun is:feminine
@@ -125104,6 +125149,7 @@ SZTK	 po:acronym
 Štefa
 Štefán
 Štefan/c po:noun is:masculine
+Štefanec/c po:noun is:masculine
 Štefánia/U po:noun is:feminine
 Štefánik/c po:noun is:masculine
 Štefánka/zZ po:noun is:feminine
@@ -125648,6 +125694,7 @@ SZTK	 po:acronym
 štúplušký/YN po:adjective
 šťúplušký/YN po:adjective
 šťúply/YN po:adjective
+Štúr/c po:noun is:masculine
 šťúr/C po:noun is:masculine
 štúrať/XN po:verb
 šťúrať/XN po:verb
@@ -125664,7 +125711,6 @@ SZTK	 po:acronym
 šturmovanie/VN po:noun is:neuter
 šturmovať/WN po:verb
 šturmovčina/zZ po:noun is:feminine
-Štúrov
 šťúrov/Y po:adjective
 Štúrova
 štúrovcov/Y po:adjective
@@ -125675,7 +125721,6 @@ SZTK	 po:acronym
 štúrovčinami
 Štúrove
 štúrovec/C po:noun is:masculine
-Štúrovi
 Štúrovo
 Štúrovom
 štúrovsky
@@ -127362,6 +127407,7 @@ Tašuľa
 tat
 ťať/TN po:verb
 tata/H po:noun is:masculine
+Tatar/c po:noun is:masculine
 Tatár/C po:noun is:masculine
 tatárčina
 Tatarka/H po:noun is:masculine
@@ -128939,9 +128985,9 @@ timoroso
 Timotej/c po:noun is:masculine
 Timotejov/Y po:adjective
 tímový/YN po:adjective
+Timrava/zZ po:noun is:feminine
 Timravinej
 Timravinu
-Timravy
 tinama
 tinea/zZ po:noun is:feminine
 tínedžer/C po:noun is:masculine
@@ -129045,6 +129091,7 @@ tisko
 tisku
 tiský/YN po:adjective
 tisnúť/WN po:verb
+Tiso/c po:noun is:masculine
 tisovca
 Tisovce
 Tisovci
@@ -136810,6 +136857,7 @@ Valdemara
 valdhorna
 valec/C po:noun is:masculine
 valedikcia
+Válek/c po:noun is:masculine
 valencia/U po:noun is:feminine
 Valencia/U po:noun is:feminine
 Valencijčan/c po:noun is:masculine
@@ -139543,6 +139591,7 @@ vlhnúci
 vlhnúť/WN po:verb
 vlhnutia
 vlhnutím
+Vlhová/Y po:noun is:feminine
 vlhší/PF po:adjective
 vliať/XN po:verb
 vliecť/RN po:verb
@@ -153425,7 +153474,7 @@ zeolitov
 zeolitu
 zeolity
 zepelin
-Zeppelin
+Zeppelin/c po:noun is:masculine
 zerav
 zero
 zestetizovať/WN po:verb
@@ -157023,6 +157072,7 @@ ZSFZ	 po:acronym
 ZSNP	 po:acronym
 ZSS	 po:acronym
 ZSSR	 po:acronym
+Zsuzsová/Y po:noun is:feminine
 ZŠ	 po:acronym
 ztierať
 ztotožnil
