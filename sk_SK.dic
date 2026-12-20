@@ -1,4 +1,4 @@
-159248
+159312
 a	 po:conjunction
 á	 po:interjection
 Á	 po:interjection
@@ -35707,6 +35707,7 @@ ihú
 ihuhú
 ich	 po:pronoun is:3rd_person is:plural is:accusative
 ich	 po:pronoun is:3rd_person is:plural is:genitive
+ich	 po:pronoun is:3rd_person is:possessive
 ichni
 ichnofosília
 ichnogram
@@ -38819,6 +38820,7 @@ jeepy
 jeho	 po:pronoun is:3rd_person is:masculine is:accusative
 jeho	 po:pronoun is:3rd_person is:masculine is:genitive
 jeho	 po:pronoun is:3rd_person is:neuter is:genitive
+jeho	 po:pronoun is:3rd_person is:possessive
 Jehova/H po:noun is:masculine
 jehovista/H po:noun is:masculine
 jehovistický/YN po:adjective
@@ -38828,6 +38830,7 @@ Jehovov/Y po:adjective
 jéj
 jej	 po:pronoun is:3rd_person is:feminine is:dative
 jej	 po:pronoun is:3rd_person is:feminine is:genitive
+jej	 po:pronoun is:3rd_person is:possessive
 jejunitída
 jejunum
 jel
@@ -63330,7 +63333,9 @@ nažraný/YN po:adjective
 nažrať/RN po:verb
 nažratý/YN po:adjective
 Ndrangheta
+ne	 po:pronoun is:3rd_person is:plural is:feminine is:accusative
 ne	 po:pronoun is:3rd_person is:plural is:feminine is:dative
+ne	 po:pronoun is:3rd_person is:plural is:neuter is:accusative
 ne	 po:pronoun is:3rd_person is:plural is:neuter is:dative
 neabsorbujúci
 neadekvátnosť/K po:noun is:feminine
@@ -64183,7 +64188,9 @@ nehnula
 nehnuli
 nehnulo
 nehnute
+neho	 po:pronoun is:3rd_person is:masculine is:accusative
 neho	 po:pronoun is:3rd_person is:masculine is:genitive
+neho	 po:pronoun is:3rd_person is:neuter is:accusative
 neho	 po:pronoun is:3rd_person is:neuter is:genitive
 nehoda/zZ po:noun is:feminine
 nehoden
@@ -110756,7 +110763,7 @@ seáns
 seansa/zZ po:noun is:feminine
 SEATO	 po:acronym
 SEB	 po:acronym
-seba
+seba	 po:pronoun is:accusative
 sebabičovanie/VN po:noun is:neuter
 sebacity
 sebadisciplína/zZ po:noun is:feminine
@@ -110853,7 +110860,7 @@ sebazničenie/V po:noun is:neuter
 sebazničujúci
 sebazodpovedne
 sebcov/Y po:adjective
-sebe
+sebe	 po:pronoun is:dative
 sebec/C po:noun is:masculine
 sebeckosť/K po:noun is:feminine
 sebecky/N po:adverb
@@ -121855,7 +121862,7 @@ svojbytne/YN po:adjective
 svojbytnosť/K po:noun is:feminine
 svojbytný/YN po:adjective
 svoje/N
-svojej
+svojej	 po:pronoun is:genitive
 svojeť/D po:noun is:feminine
 svojhlavec
 svojhlavo/N po:adverb
@@ -121873,7 +121880,7 @@ svojiť
 svojmocný/YN po:adjective
 svojmu
 svojo
-svojom
+svojom	 po:pronoun is:locative
 svojou
 svojpomoc/K po:noun is:feminine
 svojpomocne/YN po:adjective
@@ -127739,7 +127746,7 @@ teint
 teizmus/B po:noun is:masculine
 tej
 Teja
-tejto
+tejto	 po:pronoun is:genitive
 tejže
 tekajúce
 tekaný/YN po:adjective
@@ -129470,7 +129477,7 @@ Togčan/c po:noun is:masculine
 Togčanov/Y po:adjective
 Togo/M po:noun is:neuter
 togský/YN po:adjective
-toho
+toho	 po:pronoun is:genitive
 tohoročne
 tohoročný/YN po:adjective
 tohoto
@@ -129561,7 +129568,7 @@ toluén/B po:noun is:masculine
 toluénový/YN po:adjective
 toluol/B po:noun is:masculine
 toluolový/YN po:adjective
-tom
+tom	 po:pronoun is:locative
 tomahavk/B po:noun is:masculine
 tomahawk
 Tomanová/Y po:noun is:feminine
@@ -129595,10 +129602,10 @@ tomogram
 tomsenolit
 Tomský/YN po:adjective
 tomsonit
-tomto
+tomto	 po:pronoun is:locative
 tomu	 po:pronoun st:ten is:dative is:singular
 tomus/B po:noun is:masculine
-tomuto
+tomuto	 po:pronoun is:dative
 tomuže
 tomže
 ton
@@ -132594,8 +132601,8 @@ tyfóm
 Týfu
 týfus/B po:noun is:masculine
 týfusový/YN po:adjective
-tých
-týchto
+tých	 po:pronoun is:genitive
+týchto	 po:pronoun is:genitive
 týchže
 tykadlo/M po:noun is:neuter
 tykajúcej
@@ -141295,23 +141302,28 @@ všetečníkov/Y po:adjective
 všetečniť
 všetečnosť/K po:noun is:feminine
 všetečný/YN po:adjective
-všetého
-všetému
-všetkého
-všetkej
-všetkému
+všetkého po:pronoun is:genitive is:masculine
+všetkého po:pronoun is:genitive is:neuter
+všetkej po:pronoun is:dative is:feminine
+všetkej po:pronoun is:genitive is:feminine
+všetkej po:pronoun is:locative is:feminine
+všetkému po:pronoun is:dative is:masculine
+všetkému po:pronoun is:dative is:neuter
 všetko/M po:noun is:neuter
-všetkou
-všetky
-všetkých
-všetkým
-všetkými
-všetok
-všetučkého
-všetučkému
+všetkou po:pronoun is:instrumental is:feminine
+všetky po:pronoun is:accusative is:feminine
+všetky po:pronoun is:accusative is:plural is:feminine
+všetky po:pronoun is:accusative is:plural is:neuter
+všetky po:pronoun is:nominative is:plural is:feminine
+všetky po:pronoun is:nominative is:plural is:neuter
+všetkých	 po:pronoun is:genitive
+všetkým po:pronoun is:dative is:masculine
+všetkým po:pronoun is:dative is:neuter
+všetkým po:pronoun is:instrumental is:plural
+všetkými po:pronoun is:instrumental is:plural
+všetok po:pronoun is:nominative is:masculine
 všetučko/N po:adverb
-všetučkom
-všetučkým
+všetučký/Y po:adjective
 všeumelcov/Y po:adjective
 všeumelec/C po:noun is:masculine
 všeužitočnosť/K po:noun is:feminine
