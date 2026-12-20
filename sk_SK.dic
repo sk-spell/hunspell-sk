@@ -1,4 +1,4 @@
-159321
+159328
 a	 po:conjunction
 á	 po:interjection
 Á	 po:interjection
@@ -5409,7 +5409,7 @@ balneo
 balneografia
 balneológ/c po:noun is:masculine
 balneológia/U po:noun is:feminine
-Balneologicky
+balneologicky	 po:adverb
 balneologický/YN po:adjective
 balneotechnika/zZ po:noun is:feminine
 balneotechnikov
@@ -5417,7 +5417,7 @@ balneoterapeutický/YN po:adjective
 balneoterapia/U po:noun is:feminine
 balným
 Baloň
-balón/B po:noun is:masculine
+balón/L po:noun is:masculine
 baloniak/B po:noun is:masculine
 balónik/B po:noun is:masculine
 balonistika/zZ po:noun is:feminine
@@ -5777,16 +5777,14 @@ barokový/YN po:adjective
 barometer/J po:noun is:masculine
 barometria
 barometrický/YN po:adjective
-barón/B po:noun is:masculine
-barones
+barón/C po:noun is:masculine
+barones	 st:baronesa po:noun is:feminine is:genitive is:plural
 baronesa/zZ po:noun is:feminine
-baronet
+baronet	 st:baronetka po:noun is:feminine is:genitive is:plural
 baronetka/zZ po:noun is:feminine
-baróni
 barónka/zZ po:noun is:feminine
 barónkin/Y po:adjective
 barónovej
-barónovi
 barónsky/YN po:adjective
 baroreceptor
 barotraum
@@ -43627,7 +43625,7 @@ komika/zZ po:noun is:feminine
 komikov/Y po:adjective
 komiks/B po:noun is:masculine
 komiliton
-komín/B po:noun is:masculine
+komín/L po:noun is:masculine
 kominár/C po:noun is:masculine
 kominárik/C po:noun is:masculine
 kominárikov/Y po:adjective
@@ -48936,8 +48934,10 @@ lajntuch
 lajster/J po:noun is:masculine
 lajstier
 lajstro/M po:noun is:neuter
-lajtmotív/B po:noun is:masculine
+lajtmotív/L po:noun is:masculine  # TODO: singular - genitive, dative
 lajtmotíve
+lajtmotívu	 st:lajtmotív po:noun is:masculine is:dative is:singular
+lajtmotívu	 st:lajtmotív po:noun is:masculine is:genitive is:singular
 lajtnant
 lak/B po:noun is:masculine
 ľak/B po:noun is:masculine
@@ -49752,8 +49752,10 @@ Leina
 Leine
 leiomyón
 leitaci/Y po:adjective
-leitmotív/B po:noun is:masculine
+leitmotív/L po:noun is:masculine  # TODO: singular - genitive, dative
 leitmotíve
+leitmotívu	 st:leitmotív po:noun is:masculine is:dative is:singular
+leitmotívu	 st:leitmotív po:noun is:masculine is:genitive is:singular
 lej
 leja/U po:noun is:feminine
 lejací
@@ -58347,7 +58349,7 @@ Motešických
 motet
 moteto
 motilita
-motív/J po:noun is:masculine
+motív/L po:noun is:masculine  # TODO: singular - genitive, dative
 motivácia/U po:noun is:feminine
 motivačne	 po:adverb
 motivačno
@@ -58357,6 +58359,8 @@ motivický/YN po:adjective
 motivovanie/VN po:noun is:neuter
 motivovaný/YN po:adjective
 motivovať/WN po:verb
+motívu	 st:motív po:noun is:masculine is:dative is:singular
+motívu	 st:motív po:noun is:masculine is:genitive is:singular
 motívy	 st:motív po:noun is:plural is:genitive
 motkanie/V po:noun is:neuter
 motkať/EN po:verb
@@ -91772,7 +91776,7 @@ posúrenie/V po:noun is:neuter
 posúriť/XN po:verb
 posúšik/B po:noun is:masculine
 posušiť/EN po:verb
-posuv/B po:noun is:masculine
+posuv/L po:noun is:masculine  # TODO: singular - genitive, dative
 posúvací/I po:adjective
 posúvač/J po:noun is:masculine
 posúvadlá
@@ -91788,6 +91792,8 @@ posuvne
 posuvník/B po:noun is:masculine
 posúvnuť
 posuvný/YN po:adjective
+posuvu	 st:posuv po:noun is:masculine is:dative is:singular
+posuvu	 st:posuv po:noun is:masculine is:genitive is:singular
 posväcovanie/VN po:noun is:neuter
 posväcovaný/YN po:adjective
 posväcovať/WN po:verb
@@ -156280,7 +156286,6 @@ zosúkať/XN po:verb
 zosúkavací/I po:adjective
 zosúkavaný/YN po:adjective
 zosúkavať/XN po:verb
-zosul
 zosúladenie/V po:noun is:neuter
 zosúladený/YN po:adjective
 zosúladiť/EN po:verb
@@ -156300,12 +156305,14 @@ zosušovať/WN po:verb
 zosuť
 zosutie/V po:noun is:neuter
 zosutiť
-zosuv/B po:noun is:masculine
+zosuv/L po:noun is:masculine  # TODO: singular - genitive and dative
 zosúvaním
 zosúvať/XN po:verb
 zosuve
 zosuvný/YN po:adjective
 zosuvový/YN po:adjective
+zosuvu	 st:zosuv po:noun is:masculine is:dative is:singular
+zosuvu	 st:zosuv po:noun is:masculine is:genitive is:singular
 zosužovať/WN po:verb
 zosvetlenie/V po:noun is:neuter
 zosvetliť
