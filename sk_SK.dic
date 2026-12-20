@@ -1,4 +1,4 @@
-159312
+159321
 a	 po:conjunction
 á	 po:interjection
 Á	 po:interjection
@@ -11229,9 +11229,7 @@ cinkať/EN po:verb
 cinknúť/WN po:verb
 cinknutie/V po:noun is:neuter
 cinkotá
-Cinobaňa
-Cinobane
-Cinobani
+Cinobaňa/U po:noun is:feminine
 cinobanský/YN po:adjective
 cinóber
 cínovanie/VN po:noun is:neuter
@@ -11244,6 +11242,7 @@ cintľavo
 cintľavosť/K po:noun is:feminine
 cintľavý/YN po:adjective
 cintorín/B po:noun is:masculine
+cintorína	 st:cintorín po:noun is:masculine is:genitive is:singular
 cintorínový/YN po:adjective
 cintorínsky/Y po:adjective
 cinzán
@@ -14095,7 +14094,7 @@ davov
 davovo
 davový/YN
 davový/YN po:adjective
-davu
+davu	 st:dav po:noun is:masculine is:dative is:singular
 davy
 daxlík
 dazy/J po:noun is:masculine
@@ -30100,7 +30099,7 @@ Hellas
 Hellove
 helm
 helma/zZ po:noun is:feminine
-helmica
+helmica/U po:noun is:feminine
 helmička/zZ po:noun is:feminine
 helmint
 helmintológ/c po:noun is:masculine
@@ -38425,8 +38424,11 @@ Javorníky
 javorový/YN po:adjective
 Javorsky
 Javorský/YN po:adjective
+javov	 st:jav po:noun is:masculine is:genitive is:plural
 javový/YN po:adjective
 jávsky/YN po:adjective
+javu	 st:jav po:noun is:masculine is:dative is:singular
+javy	 st:jav po:noun is:masculine is:nominative is:plural
 jáw
 jawa
 jawách
@@ -38451,7 +38453,6 @@ jazdiaci/YN po:adjective
 jazdiareň/D po:noun is:feminine
 jazdievať/XN po:verb
 jazdime
-Jazdime
 jazdiť/EN po:verb
 jazdite
 jazdkyňa/U po:noun is:feminine
@@ -38467,7 +38468,7 @@ jazmín/B po:noun is:masculine
 jazmínový/YN po:adjective
 jazva/zZ po:noun is:feminine
 jazvcov/Y po:adjective
-jazvec/CL po:noun is:masculine
+jazvec
 jazveca
 jazvece
 jazvecmi
@@ -39924,9 +39925,9 @@ kalória/U po:noun is:feminine
 kalorickosť/K po:noun is:feminine
 kaloricky/N po:adverb
 kalorický/YN po:adjective
+kalorimeter/J po:noun is:masculine
 kalorimetria/U po:noun is:feminine
 kalorimetrický/YN po:adjective
-kalorimetrov
 kaloritropizmus/B po:noun is:masculine
 Kaloša
 kalotypia
@@ -62601,6 +62602,9 @@ našliapaný/YN po:adjective
 našliapať
 našliapnuť/WN po:verb
 našliapnutý/YN po:adjective
+nášmu	 po:pronoun is:dative is:masculine is:neuter is:singular
+našom	 po:pronoun is:locative is:masculine is:neuter is:singular
+našou	 po:pronoun is:instrumental is:feminine is:singular
 našponovať/WN po:verb
 našpor
 našporiť/EN po:verb
@@ -80123,6 +80127,7 @@ oxygenácia/U po:noun is:feminine
 oxygenium
 oxygénium
 oxygenoterapia
+oxymeter/J po:noun is:masculine
 oxymóron
 oxymoron/B po:noun is:masculine
 oxyoron
@@ -99500,6 +99505,7 @@ prinavrátiť/XN po:verb
 princ/c po:noun is:masculine
 princes/B po:noun is:masculine
 princesový/YN po:adjective
+princezien	 st:princezná po:noun is:feminine is:genitive is:plural
 princezná/K po:noun is:feminine
 princeznička/zZ po:noun is:feminine
 princíp/B po:noun is:masculine
@@ -121555,6 +121561,7 @@ Svederníku
 svedkovej
 svedkovho
 svedkovi
+svedkovia	st:svedok po:noun is:masculine is:nominative is:plural
 svedkyňa/U po:noun is:feminine
 svedočné
 svedočného
@@ -128031,6 +128038,7 @@ Temža/U po:noun is:feminine
 Temží
 temžský/YN po:adjective
 tén
+ten	 po:pronoun is:nominative is:masculine is:singular
 tenacita
 tenalgia
 tenardit
@@ -140203,6 +140211,7 @@ voľno/M po:noun is:neuter
 voľnobeh/B po:noun is:masculine
 voľnobežný/YN po:adjective
 voľnočasový/Y po:adjective
+voľnomyslienkársky/YN po:adjective
 voľnomyšlienkar/C po:noun is:masculine
 voľnomyšlienkarka/zZ po:noun is:feminine
 voľnomyšlienkarov/Y po:adjective
