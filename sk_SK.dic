@@ -1,4 +1,4 @@
-159338
+159341
 a	 po:conjunction
 á	 po:interjection
 Á	 po:interjection
@@ -38404,6 +38404,9 @@ javisko/M po:noun is:neuter
 javiskovo
 javiskový/YN po:adjective
 javiť/EN po:verb
+javmi	 st:jav po:noun is:masculine
+javoch	 st:jav po:noun is:masculine
+javom	 st:jav po:noun is:masculine
 javor/B po:noun is:masculine
 Javorček/c po:noun is:masculine
 javorčie/V po:noun is:neuter
