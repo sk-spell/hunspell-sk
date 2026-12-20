@@ -4104,7 +4104,7 @@ atak/B po:noun is:masculine
 atakovanie/VN po:noun is:neuter
 atakovaný/YN po:adjective
 atakovať/WN po:verb
-ataku po:noun st:atak is:genitive is:singular
+ataku	 st:atak po:noun is:genitive is:singular
 ataman/C po:noun is:masculine
 atamanov/Y po:adjective
 atamanský/YN po:adjective
@@ -22019,7 +22019,7 @@ eferentný/YN po:adjective
 efervescencia
 Efez/B po:noun is:masculine
 Efezan/C po:noun is:masculine
-Efezania st:Efezan po:noun is:masculine is:plural is:nominative
+Efezania	 st:Efezan po:noun is:masculine is:plural is:nominative
 Efezanka/zZ po:noun is:feminine
 efezký/Y po:adjective
 EFI
@@ -33944,7 +33944,7 @@ chalanísk
 chalanisko/M po:noun is:masculine
 chalaniskov/Y po:adjective
 chalanov/Y po:adjective
-chalansky po:adverb
+chalansky	 po:adverb
 chalanský/YN po:adjective
 chalát/B po:noun is:masculine
 chalátik/B po:noun is:masculine
@@ -33965,9 +33965,9 @@ chalkolit
 chalkopyrit/B po:noun is:masculine
 chalkozín
 challenger
-chalúh po:noun is:feminine st:chaluha is:genitive is:plural
+chalúh	 st:chaluha po:noun is:feminine is:genitive is:plural
 chaluha/zZ po:noun is:feminine
-chalúp po:noun is:feminine st:chalupa is:genitive is:plural
+chalúp	 st:chalupa po:noun is:feminine is:genitive is:plural
 chalupa/zZ po:noun is:feminine
 chalupár/C po:noun is:masculine
 chalupárčenie/V po:noun is:neuter
@@ -38504,7 +38504,7 @@ jazykovedec/C po:noun is:masculine
 jazykovedkyňa/U po:noun is:feminine
 jazykovedný/YN po:adjective
 jazykovitý/YN po:adjective
-jazykovo po:adverb
+jazykovo	 po:adverb
 jazykový/YN po:adjective
 jazylka/zZ po:noun is:feminine
 jazylkový/YN po:adjective
@@ -42605,7 +42605,7 @@ kmášu
 kmášuc
 kmeň/J po:noun is:masculine
 kmeňotvorný/YN po:adjective
-kmeňovo po:adverb
+kmeňovo	 po:adverb
 kmeňový/YN po:adjective
 kment/B po:noun is:masculine
 Kmentová/Y po:adjective
@@ -44096,7 +44096,7 @@ konduktometria/U po:noun is:feminine
 konduktor/C po:noun is:masculine
 kondyl/b po:noun is:masculine
 kondylóm/B po:noun is:masculine
-kone po:noun is:masculine st:kôň is:nominative is:plural
+kone	 st:kôň po:noun is:masculine is:nominative is:plural
 konečne	 po:adverb
 konečne	 po:particle
 konečník/B po:noun is:masculine
@@ -44145,7 +44145,7 @@ konfínium/M po:noun is:neuter
 konfirmácia/U po:noun is:feminine
 konfirmačný/YN po:adjective
 konfirmand/C po:noun is:masculine
-konfirmandiek po:noun is:feminine st:konfirmandka is:genitive is:plural
+konfirmandiek	 st:konfirmandka po:noun is:feminine is:genitive is:plural
 konfirmandka/zZ po:noun is:feminine
 konfirmandov/Y po:adjective
 konfirmovaný/YN po:adjective
@@ -44215,8 +44215,8 @@ kongruentnosť/K po:noun is:feminine
 kongruentný/YN po:adjective
 koncha/zZ po:noun is:feminine
 konchológia/U po:noun is:feminine
-koní po:noun is:masculine st:kôň is:genitive is:plural
-koni po:noun is:masculine st:kôň is:locative is:singular
+koní	 st:kôň po:noun is:masculine is:genitive is:plural
+koni	 st:kôň po:noun is:masculine is:locative is:singular
 koni/J po:noun is:masculine
 koniar/C po:noun is:masculine
 koniareň/D po:noun is:feminine
@@ -44395,7 +44395,7 @@ konšpirátor/C po:noun is:masculine
 konšpirovanie/VN po:noun is:neuter
 konšpirovať/WN po:verb
 konštalácia/U po:noun is:feminine
-konštánt po:noun is:feminine st:konštanta is:genitive is:plural
+konštánt	 st:konštanta po:noun is:feminine is:genitive is:plural
 konštanta/zZ po:noun is:feminine
 Konštantín/c po:noun is:masculine
 Konštantínov/Y po:adjective
@@ -58357,7 +58357,7 @@ motivický/YN po:adjective
 motivovanie/VN po:noun is:neuter
 motivovaný/YN po:adjective
 motivovať/WN po:verb
-motívy   po:noun st:motív is:plural is:genitive
+motívy	 st:motív po:noun is:plural is:genitive
 motkanie/V po:noun is:neuter
 motkať/EN po:verb
 motocross
@@ -141311,26 +141311,26 @@ všetečníkov/Y po:adjective
 všetečniť
 všetečnosť/K po:noun is:feminine
 všetečný/YN po:adjective
-všetkého po:pronoun is:genitive is:masculine
-všetkého po:pronoun is:genitive is:neuter
-všetkej po:pronoun is:dative is:feminine
-všetkej po:pronoun is:genitive is:feminine
-všetkej po:pronoun is:locative is:feminine
-všetkému po:pronoun is:dative is:masculine
-všetkému po:pronoun is:dative is:neuter
+všetkého	 po:pronoun is:genitive is:masculine
+všetkého	 po:pronoun is:genitive is:neuter
+všetkej	 po:pronoun is:dative is:feminine
+všetkej	 po:pronoun is:genitive is:feminine
+všetkej	 po:pronoun is:locative is:feminine
+všetkému	 po:pronoun is:dative is:masculine
+všetkému	 po:pronoun is:dative is:neuter
 všetko/M po:noun is:neuter
-všetkou po:pronoun is:instrumental is:feminine
-všetky po:pronoun is:accusative is:feminine
-všetky po:pronoun is:accusative is:plural is:feminine
-všetky po:pronoun is:accusative is:plural is:neuter
-všetky po:pronoun is:nominative is:plural is:feminine
-všetky po:pronoun is:nominative is:plural is:neuter
+všetkou	 po:pronoun is:instrumental is:feminine
+všetky	 po:pronoun is:accusative is:feminine
+všetky	 po:pronoun is:accusative is:plural is:feminine
+všetky	 po:pronoun is:accusative is:plural is:neuter
+všetky	 po:pronoun is:nominative is:plural is:feminine
+všetky	 po:pronoun is:nominative is:plural is:neuter
 všetkých	 po:pronoun is:genitive
-všetkým po:pronoun is:dative is:masculine
-všetkým po:pronoun is:dative is:neuter
-všetkým po:pronoun is:instrumental is:plural
-všetkými po:pronoun is:instrumental is:plural
-všetok po:pronoun is:nominative is:masculine
+všetkým	 po:pronoun is:dative is:masculine
+všetkým	 po:pronoun is:dative is:neuter
+všetkým	 po:pronoun is:instrumental is:plural
+všetkými	 po:pronoun is:instrumental is:plural
+všetok	 po:pronoun is:nominative is:masculine
 všetučko/N po:adverb
 všetučký/Y po:adjective
 všeumelcov/Y po:adjective
