@@ -40270,7 +40270,7 @@ kanoniera
 kanonierka/zZ po:noun is:feminine
 kanonierov/Y po:adjective
 kanoniersky
-kanonik/B po:noun is:masculine
+kanonik/C po:noun is:masculine is:animate
 kanónik/B po:noun is:masculine
 kanonikovi
 kanonizácia/U po:noun is:feminine
@@ -48331,7 +48331,7 @@ kvintet
 Kvintet
 kvinteto/M po:noun is:neuter
 kvintilión/B po:noun is:masculine
-kvisling/B po:noun is:masculine
+kvisling/c po:noun is:masculine is:animate
 kvit
 kvitancia/U po:noun is:feminine
 kvitnúca
@@ -140243,7 +140243,7 @@ voltampér/J po:noun is:masculine
 voltampérmi
 voltampéry
 voltážou
-voltižér/B po:noun is:masculine
+voltižér/C po:noun is:masculine is:animate
 voltižérka/zZ po:noun is:feminine
 voltižérsky/YN po:adjective
 voltmeter/J po:noun is:masculine
@@ -141555,7 +141555,7 @@ vulkanický/YN po:adjective
 vulkanit/B po:noun is:masculine
 vulkanizácia/U po:noun is:feminine
 vulkanizačný/YN po:adjective
-vulkanizér/B po:noun is:masculine
+vulkanizér/C po:noun is:masculine is:animate
 vulkanizmus/B po:noun is:masculine
 vulkanizovanie/VN po:noun is:neuter
 vulkanizovaný/YN po:adjective
