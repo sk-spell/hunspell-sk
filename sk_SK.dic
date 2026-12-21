@@ -61051,7 +61051,7 @@ nalepovať/WN po:verb
 nálepy
 naleštený/YN po:adjective
 naleštil
-naleštiť
+naleštiť/EN po:verb
 naleť
 nálet/B po:noun is:masculine
 naletieť/RN po:verb
@@ -62244,7 +62244,7 @@ nasivo
 naskáče
 naskákala
 naskákalo
-naskákať
+naskákať/WN po:verb
 naskakovanie/VN po:noun is:neuter
 naskakovať/WN po:verb
 naskenovaný/YN po:adjective
@@ -88078,7 +88078,7 @@ pokarhanie/V po:noun is:neuter
 pokarhaný/YN po:adjective
 pokarhať/EN po:verb
 pokasať
-pokašlať
+pokašlať/TN po:verb
 pokašlávanie/V po:noun is:neuter
 pokašlávať/XN po:verb
 pokašle
@@ -89982,7 +89982,7 @@ poodmetať
 poodmŕzať
 poodnášal
 poodnášali
-poodnášať
+poodnášať/XN po:verb
 poodnímať
 poodoberať
 poodopínať
@@ -95294,7 +95294,7 @@ preferovanie/VN po:noun is:neuter
 preferovaný/YN po:adjective
 preferovať/WN po:verb
 Prefetovaný/YN po:adjective
-prefičať
+prefičať/RN po:verb
 prefíkancov/Y po:adjective
 prefíkane
 prefíkanec/C po:noun is:masculine
@@ -95475,7 +95475,7 @@ prehra/zZ po:noun is:feminine
 prehrabať/TN po:verb
 prehrabávanie/V po:noun is:neuter
 prehrabávať/XN po:verb
-prehrabnúť
+prehrabnúť/WN po:verb
 prehrabovať/WN po:verb
 prehrabúvať/XN po:verb
 prehradenie/V po:noun is:neuter
@@ -97680,7 +97680,7 @@ pretŕčať/XN po:verb
 pretrénovane
 pretrénovanosť/K po:noun is:feminine
 pretrénovaný/YN po:adjective
-pretrepať
+pretrepať/TN po:verb
 pretrepávanie/V po:noun is:neuter
 pretretí
 pretrhané
@@ -98025,7 +98025,7 @@ prevtelil
 prevtelili
 prevtelilo
 prevtelíme
-prevteliť
+prevteliť/EN po:verb
 prevteľovanie/VN po:noun is:neuter
 prevteľuje
 prevýchov
@@ -98203,7 +98203,7 @@ prežiaria
 prežiaril
 prežiarila
 prežiarili
-prežiariť
+prežiariť/XN po:verb
 prežiaruje
 prežieranie/V po:noun is:neuter
 prežierať/XN po:verb
@@ -98983,7 +98983,7 @@ prihrievaných
 prihrievať/XN po:verb
 prihrknúť
 prihrkotať
-prihrmieť
+prihrmieť/RN po:verb
 prihrmotať
 prihrmotiť
 prihŕňať/XN po:verb
@@ -100573,7 +100573,7 @@ privstal
 privstala
 Privstali
 privstane
-privstať
+privstať/WN po:verb
 privtel
 Privtelením
 privteliť
@@ -107582,7 +107582,7 @@ rozoznávané
 rozoznávanie/V po:noun is:neuter
 rozoznávať/XN po:verb
 rozozneli
-rozoznieť
+rozoznieť/XN po:verb
 rozozvuč
 rozozvučanie/V po:noun is:neuter
 rozozvučať/RN po:verb
@@ -108189,7 +108189,7 @@ rozstreľ
 rozstrelená
 rozstrelenia
 rozstrelili
-rozstreliť
+rozstreliť/EN po:verb
 rozstreľovanie/VN po:noun is:neuter
 rozstreľovať/WN po:verb
 rozstretá
@@ -134558,7 +134558,7 @@ unudenosť/K po:noun is:feminine
 unudený/YN po:adjective
 unudí
 unudíme
-unudiť
+unudiť/EN po:verb
 unuvácia/U po:noun is:feminine
 unúvanie/V po:noun is:neuter
 unúvať/XN po:verb
@@ -135164,7 +135164,7 @@ urológov/Y po:adjective
 uroloický/YN po:adjective
 uroň
 uroní
-uroniť
+uroniť/EN po:verb
 uropatia
 urotropín
 úroveň/D po:noun is:feminine
@@ -144996,7 +144996,7 @@ vysmievanie/V po:noun is:neuter
 vysmievaný/YN po:adjective
 vysmievať/XN po:verb
 vysmoliť/EN po:verb
-vysmrkať
+vysmrkať/EN po:verb
 vysnený/YN po:adjective
 vysnívaný/YN po:adjective
 vysnívať/XN po:verb
@@ -145580,7 +145580,7 @@ vyšliapnuť/WN po:verb
 vyšlý/YN po:adjective
 vyšmareniu
 vyšmaria
-vyšmariť
+vyšmariť/EN po:verb
 vyšmatlaný/YN po:adjective
 vyšmyknúť/WN po:verb
 vyšmykovanie/VN po:noun is:neuter
@@ -150478,7 +150478,7 @@ zapotácaj
 zapotácal
 zapotácam
 zapotácanie/VN po:noun is:neuterzapotácaš
-zapotácať
+zapotácať/XN po:verb
 zapotácate
 zapotenie/V po:noun is:neuter
 zapotiť/EN po:verb
@@ -151523,7 +151523,7 @@ zaštepovať/WN po:verb
 zaštiepiť
 zaštiknúť/WN po:verb
 zaštikovať/WN po:verb
-zaštípať
+zaštípať/TN po:verb
 zaštipnúť/WN po:verb
 zaštipovať/WN po:verb
 záštita/zZ po:noun is:feminine
@@ -152666,7 +152666,7 @@ zbláznený/Y po:adjective
 zbláznie
 zblaznieť/XN po:verb
 zblázniť/XN po:verb
-zblbnúť
+zblbnúť/WN po:verb
 zblbnutý/YN po:adjective
 zblbol
 zblč
