@@ -72008,7 +72008,7 @@ oblažujúca
 oblažujúce
 oblažujúcou
 oblažujúcu
-oblbnúť
+oblbnúť/WN po:verb
 oblbol
 oble
 oblečene
@@ -89951,7 +89951,7 @@ poodhalil
 poodhalila
 poodhalili
 poodhalilo
-poodhaliť
+poodhaliť/EN po:verb
 poodhaľovať/WN po:verb
 poodháňať
 poodhlasovať/WN po:verb
@@ -90125,7 +90125,7 @@ pootočí
 pootočila
 pootočili
 pootočilo
-pootočiť
+pootočiť/EN po:verb
 pootriasať
 pootvárané
 pootvárať/XN po:verb
@@ -90138,7 +90138,7 @@ pootvorila
 pootvorili
 pootvorilo
 pootvoríme
-pootvoriť
+pootvoriť/EN po:verb
 pootvorte
 poovoniavať
 poovystierať
@@ -92584,7 +92584,7 @@ povďačnosť/K po:noun is:feminine
 povďačný/YN po:adjective
 povďak
 povdzudzujúci
-povečerať
+povečerať/TN po:verb
 poveď
 povedačka/zZ po:noun is:feminine
 povedaj
@@ -93025,7 +93025,7 @@ poza
 póza/zZ po:noun is:feminine
 pozabaľovaný/YN po:adjective
 pozabaľovať/WN po:verb
-pozabávať
+pozabávať/XN po:verb
 pozabíjaný/YN po:adjective
 pozabíjať/XN po:verb
 pozabúdať/XN po:verb
@@ -93183,7 +93183,7 @@ pozdržanie
 pozdržaním
 pozdržaniu
 pozdržaný/Y po:adjective
-pozdržať
+pozdržať/RN po:verb
 pozdrží
 pozdržia
 pozdvíhať/XN po:verb
@@ -94593,7 +94593,7 @@ predhodila
 predhodili
 predhodilo
 predhodíme
-predhodiť
+predhodiť/EN po:verb
 predhoniť/EN po:verb
 predhorávať
 predhorie/V po:noun is:neuter
@@ -95315,7 +95315,7 @@ preformovaný/YN po:adjective
 preformovať/WN po:verb
 preformulovanie/VN po:noun is:neuter
 Prefotím
-prefotiť
+prefotiť/EN po:verb
 prefrč
 prefrčať/RN po:verb
 prefrknúť
@@ -97373,7 +97373,7 @@ presvietením
 presvietených
 presvietenými
 presvietiť/XN po:verb
-presvišťať
+presvišťať/RN po:verb
 presvitajúca
 presvitajúce
 presvitať/EN po:verb
@@ -97867,7 +97867,7 @@ preveľ
 preveľa
 prevelice
 preveliká
-preveliť
+preveliť/EN po:verb
 preveľký/YN po:adjective
 preveľmi
 prevencia/U po:noun is:feminine
@@ -98485,7 +98485,7 @@ pričniť
 pričom
 pričuchli
 pričuchnú
-pričuchnúť
+pričuchnúť/WN po:verb
 pričuchnutie/V po:noun is:neuter
 pričuchol
 pričupené
@@ -112310,7 +112310,7 @@ schrúmať/XTN po:verb
 schrumkať/EN po:verb
 schrúmme
 schrúmte
-schrupnúť
+schrupnúť/WN po:verb
 schudnúť/WN po:verb
 schudnutie/V po:noun is:neuter
 schudnutý/YN po:adjective
@@ -133904,7 +133904,7 @@ ukrývač/C po:noun is:masculine
 ukrývanie/V po:noun is:neuter
 ukrývaný/YN po:adjective
 ukrývať/XN po:verb
-ukuchtiť
+ukuchtiť/EN po:verb
 ukulele
 ukusovať/WN po:verb
 ukuť/WN po:verb
@@ -134258,7 +134258,7 @@ umiesťovanie/VN po:noun is:neuter
 umiesťovať/WN po:verb
 umknúť
 UML	 po:acronym
-umlátiť
+umlátiť/XN po:verb
 umlaut
 umlč
 umlčanie/V po:noun is:neuter
@@ -141534,7 +141534,7 @@ vtokový/YN po:adjective
 vtoku
 vtoky
 vtom
-vtrepať
+vtrepať/TN po:verb
 vtrháva
 vtrhnúť/WN po:verb
 vtrhnutie/V po:noun is:neuter
@@ -141608,7 +141608,7 @@ vybabrú
 vybabrúc
 vybáčať/XN po:verb
 vybadať/EN po:verb
-vybafnúť
+vybafnúť/WN po:verb
 vybagrovanie/VN po:noun is:neuter
 vybagrovaný/YN po:adjective
 vybagrovať/WN po:verb
@@ -145386,7 +145386,7 @@ vysvetľujúci/Y po:adjective
 vysviacať/XN po:verb
 vysviacka/zZ po:noun is:feminine
 vysvietený/YN po:adjective
-vysvietiť
+vysvietiť/XN po:verb
 vysviniť
 vysvitajúce
 vysvitať/EN po:verb
@@ -146501,7 +146501,7 @@ vyzvite
 vyzvonenie/V po:noun is:neuter
 vyzvonila
 vyzvonili
-vyzvoniť
+vyzvoniť/EN po:verb
 výzvový/YN po:adjective
 vyzvŕtať/XN po:verb
 vyzývací/I po:adjective
@@ -156156,7 +156156,7 @@ zosníma
 zosnímajú
 zosnímanie/VN po:noun is:neuter
 zosnímaný/YN po:adjective
-zosnímať
+zosnímať/XN po:verb
 zosnovanie/VN po:noun is:neuter
 zosnovaný/YN po:adjective
 zosnovať/WN po:verb
