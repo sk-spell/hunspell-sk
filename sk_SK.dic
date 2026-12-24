@@ -1,4 +1,4 @@
-159341
+159326
 a	 po:conjunction
 á	 po:interjection
 Á	 po:interjection
@@ -2843,6 +2843,7 @@ antidemokraticky
 antidemokratický/YN po:adjective
 antidemokratizmus/B po:noun is:masculine
 antidepresívny/YN po:adjective
+antidepresívum/M po:noun is:neuter
 antidetonačný/YN po:adjective
 antidetonátormi
 antidetonátory
@@ -4206,9 +4207,7 @@ atmosféram
 atmosférický/YN po:adjective
 atmosferílie
 atol/B po:noun is:masculine
-Atol
 atole
-atoloch
 atóm/B po:noun is:masculine
 atomária/U po:noun is:feminine
 atomárny/Y po:adjective
@@ -6690,6 +6689,7 @@ bezfarebne	 po:adverb
 bezfarebnosť/K po:noun is:feminine
 bezfarebný/YN po:adjective
 bezforemný/YN po:adjective
+bezgólový/YN po:adjective
 bezhlasne	 po:adverb
 bezhlasný/YN po:adjective
 bezhlasý/YN po:adjective
@@ -6816,6 +6816,7 @@ bezpečnostný/YN po:adjective
 bezpečný/YN po:adjective
 bezperspektívnosť/K po:noun is:feminine
 bezperspektívny/YN po:adjective
+bezpilotný/YN po:adjective
 bezplánovitým
 bezplánovitými
 bezplatne	 po:adverb
@@ -7884,6 +7885,8 @@ blnkotať
 bloc
 bloček/B po:noun is:masculine
 blog/B po:noun is:masculine
+bloger/C po:noun is:masculine
+blogerka/zZ po:noun is:feminine
 blok/B po:noun is:masculine
 blokácia/U po:noun is:feminine
 blokačný/YN po:adjective
@@ -9098,6 +9101,7 @@ bretónsky/Y po:adjective
 breve
 breviár/J po:noun is:masculine
 breviármi
+brexit/B po:noun is:masculine
 breza/zZ po:noun is:feminine
 Brezanoch
 Brezany
@@ -12050,6 +12054,7 @@ cyklostylovaný/YN po:adjective
 cyklostylovať/WN po:verb
 cyklostylový/YN po:adjective
 cyklotol
+cyklotrasa/zZ po:noun is:feminine
 cyklotrial
 cyklotró
 cyklotrón/B po:noun is:masculine
@@ -12435,6 +12440,7 @@ CZV	 po:acronym
 Čebovskej
 čeče
 Čečehov
+čečenský/YN po:adjective
 čečín
 čečina/z po:noun is:feminine
 čečinách
@@ -13899,6 +13905,7 @@ dar/B po:noun is:masculine
 Dara
 darca/H po:noun is:masculine
 darcov/Y po:adjective
+darcovský/YN po:adjective
 darcovstvo/M po:noun is:neuter
 darček/B po:noun is:masculine
 darčekový/Y po:adjective
@@ -14229,6 +14236,7 @@ debutantov/Y po:adjective
 debutantský/YN po:adjective
 debutmi
 debutovať/WN po:verb
+debutový/YN po:adjective
 debužírovať/WN po:verb
 dec
 decelerácia/U po:noun is:feminine
@@ -15851,6 +15859,8 @@ deväťtonovom
 deväťtýždňového
 dévedečiek
 dévedečko/M po:noun is:neuter
+developer/C po:noun is:masculine
+developerský/YN po:adjective
 deverbatívny
 deverbatívum/M po:noun is:neuter
 deveťdesiat
@@ -16933,6 +16943,7 @@ diverzantský/YN po:adjective
 diverzia/U po:noun is:feminine
 diverzifikácia/U po:noun is:feminine
 diverzifikačný/Y po:adjective
+diverzifikovať/WN po:verb
 diverzita/zZ po:noun is:feminine
 diverzný/YN po:adjective
 Diviacky/YN po:adjective
@@ -17004,6 +17015,7 @@ dizajnérsky/Y po:adjective
 dizajnérstvach
 dizajnérstvam
 dizajnérstvo/M po:noun is:neuter
+dizajnový/YN po:adjective
 dizertácia/U po:noun is:feminine
 dizertačný/YN po:adjective
 DJ	 po:acronym
@@ -17555,6 +17567,7 @@ dofarbovanie/VN po:noun is:neuter
 dofariť/EN po:verb
 dofariť/XN po:verb
 dofialova
+dofinancovanie/VN po:noun is:neuter
 dofinancovať/WN po:verb
 dofoťte
 dofrasa
@@ -17607,7 +17620,9 @@ dohášať/XN po:verb
 dohla
 dohlaď
 dohľad/B po:noun is:masculine
-dohľadanie/VN po:noun is:neuterdohladí
+dohľadanie/VN po:noun is:neuter
+dohľadať/EN po:verb
+dohladí
 dohľadne
 dohľadnosť/K po:noun is:feminine
 dohľadný/YN po:adjective
@@ -17755,6 +17770,8 @@ dojatie/V po:noun is:neuter
 dojato/N po:adverb
 dojatosť/K po:noun is:feminine
 dojatý/YN po:adjective
+dojazd/B po:noun is:masculine
+dojazdami	 st:dojazd po:noun is:masculine is:locative is:singular is:second_form
 dojča/A po:noun is:neuter
 dojčenec
 dojčenie/V po:noun is:neuter
@@ -18618,18 +18635,17 @@ dopredajový/Y po:adjective
 dopredaný/YN po:adjective
 dopredku
 dopredu
-doprevádzanie/VN po:noun is:neuterdoprevádzaný/YN po:adjective
+doprevádzanie/VN po:noun is:neuter
+doprevádzaný/YN po:adjective
 doprevádzať/N po:adverb
 doprevádzať/XN po:verb
 dopriadací
 dopriadacie
 dopriadacích
-dopriadanie/VN po:noun is:neuterdopriať/XN po:verb
-dopriata
-dopriati
+dopriadanie/VN po:noun is:neuter
+dopriať/XN po:verb
 dopriatí
-dopriatu
-dopriaty
+dopriaty/YN po:adjective
 dopriavanie/V po:noun is:neuter
 dopriavať/XN po:verb
 doprosiť/EN po:verb
@@ -21853,6 +21869,7 @@ džicu
 džigitovka/zZ po:noun is:feminine
 džigolo
 džihád/B po:noun is:masculine
+džihádista/H po:noun is:masculine
 džin/c po:noun is:masculine
 džine
 džingel
@@ -21917,6 +21934,7 @@ earl
 eben/B po:noun is:masculine
 ebenovník/B po:noun is:masculine
 ebenový/Y po:adjective
+ebola/zZ po:noun is:feminine
 ebonit/B po:noun is:masculine
 ebonitmi
 ebonitový/YN po:adjective
@@ -23009,8 +23027,7 @@ EPA	 po:acronym
 epakta
 epanastrof
 epanastrofa/zZ po:noun is:feminine
-eparchiou
-eparchiu
+eparchia/U po:noun is:feminine
 epeda/zZ po:noun is:feminine
 ependým
 epentetický/YN po:adjective
@@ -23626,6 +23643,7 @@ eukalyptol
 eukalyptový/Y po:adjective
 eukalyptu
 eukalyptus/L po:noun is:masculine
+eukaryotický/YN po:adjective
 euklas
 Euklides/c po:noun is:masculine
 Euklidesov/Y po:adjective
@@ -23662,6 +23680,7 @@ eurokomisár/C po:noun is:masculine
 eurokomisárov/Y po:adjective
 eurokracia
 eurokrat
+eurominca/U po:noun is:feminine
 európ
 Európ
 Európa/z po:noun is:feminine
@@ -23697,6 +23716,7 @@ Eurovízia
 Eurovízie
 Eurovízii
 Eurovíziu
+eurovoľba/zZ po:noun is:feminine
 eurovýbor/B po:noun is:masculine
 eurozón
 eurozóna/zZ po:noun is:feminine
@@ -24587,6 +24607,7 @@ fanúšička/zZ po:noun is:feminine
 fanúšik/c po:noun is:masculine
 fanúšikov/Y po:adjective
 fanúšikovať/WN po:verb
+fanúšikovský/YN po:adjective
 fanúškom
 fanúškov
 fanúškovia
@@ -25768,6 +25789,7 @@ Flora
 flóra/zZ po:noun is:feminine
 flórach
 flóram
+florbalista/H po:noun is:masculine
 Flore
 floreat
 Florén
@@ -26198,6 +26220,7 @@ fotoelektrina
 fotoelektrón
 fotofília
 fotofóbia
+fotogaléria/U po:noun is:feminine
 fotogenickosť/K po:noun is:feminine
 fotogenicky/N po:adverb
 fotogenický/YN po:adjective
@@ -27211,6 +27234,7 @@ galapágsky/Y po:adjective
 Galapágy/q po:noun is:masculine
 galaprogram/B po:noun is:masculine
 Galaťanom
+galavečer/B po:noun is:masculine
 galaxia/U po:noun is:feminine
 galbavo/N po:adverb
 galbavosť/K po:noun is:feminine
@@ -27913,6 +27937,7 @@ geometrický/YN po:adjective
 geometrička/zZ po:noun is:feminine
 geometrizmus/B po:noun is:masculine
 geomorfológia
+geomorfologický/YN po:adjective
 geomorfológiou
 Geonomické
 geopatogénny/YN po:adjective
@@ -28367,6 +28392,7 @@ golier/J po:noun is:masculine
 golierik/B po:noun is:masculine
 goliermi
 golierový/Y po:adjective
+gólman/C po:noun is:masculine
 gólmi
 gólovo
 gólový/Y po:adjective
@@ -29836,6 +29862,7 @@ hášimovské
 hašiš/J po:noun is:masculine
 hašišový/YN po:adjective
 hašlerka/zZ po:noun is:feminine
+hašovací/I po:adjective
 hašter
 hašterenie/V po:noun is:neuter
 hašteriť/EN po:verb
@@ -31230,6 +31257,7 @@ hnietol
 hniezd
 hniezdenie/V po:noun is:neuter
 hniezdievať/XN po:verb
+hniezdisko/M po:noun is:neuter
 hniezdiť/XN po:verb
 hniezdny/YN po:adjective
 hniezdo/M po:noun is:neuter
@@ -34078,6 +34106,7 @@ Cháron
 Chárov/Y po:adjective
 charta/zZ po:noun is:feminine
 charter
+charterový/YN po:adjective
 chartista/H po:noun is:masculine
 chartreuse
 Chartúm
@@ -35758,7 +35787,6 @@ ikonografický/YN po:adjective
 ikonoklazmus/B po:noun is:masculine
 ikonoskop
 ikonostas/B po:noun is:masculine
-ikonostasy
 ikonový/Y po:adjective
 ikozaéder
 ikôn
@@ -35947,6 +35975,7 @@ imp
 impakcia
 impakt
 impaktit
+impaktný/YN po:adjective
 Impala
 impaly
 imparita/zZ po:noun is:feminine
@@ -36567,7 +36596,7 @@ inklinovať/WN po:verb
 inklusive
 inklúzia/U po:noun is:feminine
 inkluzíve
-inkluzívne
+inkluzívny/YN po:adjective
 inkognít
 inkognito/M po:noun is:neuter
 inkoherencia
@@ -36891,6 +36920,7 @@ intenzitný/YN po:adjective
 intenzívnosť/K po:noun is:feminine
 intenzívny/YN po:adjective
 Inter/B po:noun is:masculine
+interagovať/WN po:verb
 interakcia/U po:noun is:feminine
 interakčný/YN po:adjective
 interakt
@@ -37489,6 +37519,8 @@ iskrový/YN po:adjective
 isl
 islam/B po:noun is:masculine
 Islamabad/B po:noun is:masculine
+islamista/H po:noun is:masculine
+islamistický/YN po:adjective
 islamský/YN po:adjective
 island
 Island/B po:noun is:masculine
@@ -40085,6 +40117,7 @@ kamilka/zZ po:noun is:feminine
 kamilkový/YN po:adjective
 Kamilov/Y po:adjective
 kamión/B po:noun is:masculine
+kamionista/H po:noun is:masculine
 kamiónový/YN po:adjective
 kamizol/B po:noun is:masculine
 kamizola/zZ po:noun is:feminine
@@ -40153,6 +40186,7 @@ kanálový/YN po:adjective
 kanáp
 kanapa/zZ po:noun is:feminine
 kanapka/zZ po:noun is:feminine
+kanár/L po:noun is:masculine
 kanáričí/I po:adjective
 kanárik/C po:noun is:masculine
 kanárikov/Y po:adjective
@@ -40175,6 +40209,7 @@ kancelácií
 kanceláciu
 kancelár/C po:noun is:masculine
 kancelária/U po:noun is:feminine
+kancelárka/zZ po:noun is:feminine
 kancelárov/Y po:adjective
 kancelársky/YN po:adjective
 kancelárstvo/M po:noun is:neuter
@@ -40264,7 +40299,6 @@ kanonádach
 kanonádam
 kanónček/B po:noun is:masculine
 kanóni
-kanonici
 kanonicky
 kanonický/YN po:adjective
 kánonický/YN po:adjective
@@ -40273,9 +40307,8 @@ kanoniera
 kanonierka/zZ po:noun is:feminine
 kanonierov/Y po:adjective
 kanoniersky
-kanonik/C po:noun is:masculine is:animate
 kanónik/B po:noun is:masculine
-kanonikovi
+kanonik/C po:noun is:masculine is:animate
 kanonizácia/U po:noun is:feminine
 kanonizačný/YN po:adjective
 kanonizovaný/YN po:adjective
@@ -43519,6 +43552,7 @@ kolumna
 kolur
 kolúzia
 koluzit
+kolúzny/YN po:adjective
 kom
 kóm
 koma
@@ -45208,10 +45242,12 @@ korón
 koróna/zZ po:noun is:feminine
 koronadit
 korónach
+koronakríza/zZ po:noun is:feminine
 korónam
 koronárka/zZ po:noun is:feminine
 koronárny/YN po:adjective
 koronavírus/B po:noun is:masculine
+koronavírusový/YN po:adjective
 koroner
 koronograf
 korónový/Y po:adjective
@@ -46501,6 +46537,7 @@ krídeliec
 krídeliek
 krídelko/M po:noun is:neuter
 krídelne
+krídelník/C po:noun is:masculine
 krídelný/YN po:adjective
 krídlach
 krídlam
@@ -47230,6 +47267,7 @@ kryptokomunistov/Y po:adjective
 kryptokomunizmus/B po:noun is:masculine
 kryptokoryna
 kryptomelán
+kryptomena/zZ po:noun is:feminine
 kryptoméria
 kryptomérny/YN po:adjective
 kryptometria
@@ -48409,6 +48447,7 @@ kybernetička/zZ po:noun is:feminine
 kybernetik/C po:noun is:masculine
 kybernetika/zZ po:noun is:feminine
 kybernetikov/Y po:adjective
+kyberútok/B po:noun is:masculine
 kýbľa
 kýbľami
 kýble
@@ -49536,6 +49575,7 @@ lavórov
 lavórovica/U po:noun is:feminine
 lavórový/Y po:adjective
 lavóru
+ľavoruký/YN po:adjective
 lavóry
 ľavostranný/YN po:adjective
 ľavotočivo
@@ -50511,6 +50551,7 @@ líčko/M po:noun is:neuter
 líd
 lidar
 líder/C po:noun is:masculine
+líderka/zZ po:noun is:feminine
 líderov/Y po:adjective
 lido/M po:noun is:neuter
 liečba/z po:noun is:feminine
@@ -51285,6 +51326,7 @@ lobovanie/VN po:noun is:neuter
 lobovaný/YN po:adjective
 lobovať/WN po:verb
 loby
+lockdown/B po:noun is:masculine
 loco
 locus
 ločkať/EN po:verb
@@ -53925,6 +53967,7 @@ margarit
 Margarite
 margeciansky/YN po:adjective
 marginália/U po:noun is:feminine
+marginalizovaný/YN po:adjective
 marginálnosť/K po:noun is:feminine
 marginálny/YN po:adjective
 margírovať/WN po:verb
@@ -55112,7 +55155,7 @@ medzikrokoch
 medzikrokom
 medzikrokov
 medzikroky
-medzikruží
+medzikružie/VN po:noun is:neuter
 medzikvartálne
 Medzilaborcami
 Medzilaborce
@@ -55125,6 +55168,7 @@ medziľahlý/YN po:adjective
 medziľudsky
 medziľudský/YN po:adjective
 medzilužia
+medzimesačný/YN po:adjective
 medzimesto/M po:noun is:neuter
 medzimestsky
 medzimestský/YN po:adjective
@@ -55784,6 +55828,7 @@ metalurgický/YN po:adjective
 metalurgov/Y po:adjective
 metalurmog
 metaméra
+metamfetamín/B po:noun is:masculine
 metamorfovaný/YN po:adjective
 metamorfovať/WN po:verb
 metamorfóz
@@ -56302,6 +56347,7 @@ mikroprocesor/B po:noun is:masculine
 mikroprocesorový/YN po:adjective
 mikroprostredie/V po:noun is:neuter
 mikropsia
+mikroregión/B po:noun is:masculine
 mikrosekunda/zZ po:noun is:feminine
 mikroskop/B po:noun is:masculine
 mikroskopia
@@ -58421,6 +58467,7 @@ motorobot
 Motorola
 motorovo
 motorový/YN po:adjective
+motošport/B po:noun is:masculine
 mototurista/H po:noun is:masculine
 mototuristický/YN po:adjective
 mototuristika/zZ po:noun is:feminine
@@ -60122,6 +60169,7 @@ nadrealisticky
 nadrealistický/YN po:adjective
 nadrealistov/Y po:adjective
 nadrealizmus/B po:noun is:masculine
+nadregionálny/YN po:adjective
 nadrezortný/YN po:adjective
 nadrhnúť
 nadriadená/C po:noun is:masculine
@@ -60906,7 +60954,6 @@ nakopený/Y po:adjective
 nakopírovať/WN po:verb
 nakopiť/EN po:verb
 nakopnúť/WN po:verb
-nakopol
 nakosiť/EN po:verb
 nakotiť/EN po:verb
 nákova/zZ po:noun is:feminine
@@ -61050,7 +61097,6 @@ nalepovaný/YN po:adjective
 nalepovať/WN po:verb
 nálepy
 naleštený/YN po:adjective
-naleštil
 naleštiť/EN po:verb
 naleť
 nálet/B po:noun is:masculine
@@ -62238,12 +62284,10 @@ násilno
 násilnosť/K po:noun is:feminine
 násilný/YN po:adjective
 nasilu
+nasimulovať/WN po:verb
 nasion
 nasivasto
 nasivo
-naskáče
-naskákala
-naskákalo
 naskákať/WN po:verb
 naskakovanie/VN po:noun is:neuter
 naskakovať/WN po:verb
@@ -62545,7 +62589,6 @@ nasvedčovať/WN po:verb
 nasviedčať/XN po:verb
 nasvietenie/V po:noun is:neuter
 nasvietený/YN po:adjective
-Nasvietili
 nasvietiť/XN po:verb
 nasycovač/J po:noun is:masculine
 nasycovanie/VN po:noun is:neuter
@@ -63000,6 +63043,7 @@ navigátorka/zZ po:noun is:feminine
 navigátormi
 navigátorov/Y po:adjective
 navigátorský/YN po:adjective
+navigovať/WN po:verb
 navíjací/I po:adjective
 navíjač/J po:noun is:masculine
 navíjačka/zZ po:noun is:feminine
@@ -63761,7 +63805,6 @@ nedofajčená
 nedofajči
 nedofajčime
 nedofajčite
-nedohľadá
 nedohľadien
 nedohľadno/M po:noun is:neuter
 nedohliadnej
@@ -66175,7 +66218,6 @@ neponesiete
 neponesú
 neponor
 neponorte
-nepoodhalilo
 nepookrej
 nepookreje
 nepookrejem
@@ -66395,7 +66437,6 @@ nepovrúc
 nepovšimnute
 nepovšimnuto
 nepozastavenie/V po:noun is:neuter
-nepozdržala
 nepoznajúca
 nepoznajúci
 nepoznane
@@ -66705,8 +66746,6 @@ nepribrzdime
 nepribrzdite
 nepríčetne/N po:adverb
 nepríčetnosť/K po:noun is:feminine
-nepričuchla
-nepričuchol
 nepridelenie/V po:noun is:neuter
 nepridrobči
 nepridrobčime
@@ -67242,6 +67281,7 @@ nervný/Y po:adjective
 nervosvalový/Y po:adjective
 nervove
 nervovo
+nervovoparalytický/YN po:adjective
 nervový/Y po:adjective
 nervóz
 nervóza/zZ po:noun is:feminine
@@ -69544,8 +69584,6 @@ nezbelejme
 nezbelejte
 nezbelejú
 nezbelejúc
-nezblbneme
-nezblbnú
 nezblč
 nezbor
 nezbožšti
@@ -70502,6 +70540,7 @@ nivočiteľ/c po:noun is:masculine
 nízkofrekvenčný/YN po:adjective
 nízkokalorický/YN po:adjective
 nízkokmenný/YN po:adjective
+nízkonákladový/YN po:adjective
 nízkonapäťový/YN po:adjective
 nízkoobrátkový/YN po:adjective
 nízkopodlažný/YN po:adjective
@@ -71822,6 +71861,7 @@ objavovanie/VN po:noun is:neuter
 objavovaný/YN po:adjective
 objavovať/WN po:verb
 objavujúci/YN po:adjective
+objazd/B po:noun is:masculine
 objazdi
 objazdí
 objedaná
@@ -72009,7 +72049,6 @@ oblažujúce
 oblažujúcou
 oblažujúcu
 oblbnúť/WN po:verb
-oblbol
 oble
 oblečene
 oblečenie/V po:noun is:neuter
@@ -75005,6 +75044,7 @@ odskrutkovať/WN po:verb
 odskúšanie/V po:noun is:neuter
 odskúšaný/YN po:adjective
 odskúšať/XN po:verb
+odsledovať/WN po:verb
 odslnie
 odsluhovať/WN po:verb
 odslúžené
@@ -75022,7 +75062,6 @@ odsotiť/EN po:verb
 odspať/RN po:verb st:spať
 odspávať/XN po:verb
 odspi
-odspieval
 odspievanie/V po:noun is:neuter
 odspievaný/YN po:adjective
 odspievať/XN po:verb
@@ -75210,7 +75249,6 @@ odškrtávajú
 odškrtávali
 odškrtávaním
 odškrtávať
-odškrtne
 odškrtnúť/WN po:verb
 Odšktrnúť
 odšmariť
@@ -79412,6 +79450,7 @@ Ošetrovateľsky
 ošetrovateľský/YN po:adjective
 ošetrovateľstvo/M po:noun is:neuter
 ošetrovňa/U po:noun is:feminine
+ošetrovné/Y po:adjective
 ošetrovní
 ošetrujúcich
 ošiaľ/J po:noun is:masculine
@@ -81493,6 +81532,8 @@ paralexia
 paralipomeon
 paralogizmus/B po:noun is:masculine
 paralues
+paralympiáda/zZ po:noun is:feminine
+paralympijský/YN po:adjective
 paralytický/YN po:adjective
 paralytik/C po:noun is:masculine
 paralytikov/Y po:adjective
@@ -86216,6 +86257,7 @@ poddôstojnícky/YN po:adjective
 poddôstojníčka/zZ po:noun is:feminine
 poddôstojník/C po:noun is:masculine
 poddôstojníkov/Y po:adjective
+poddruh/B po:noun is:masculine
 podebatovať/WN po:verb
 podécia
 podediť/EN po:verb
@@ -88081,7 +88123,6 @@ pokasať
 pokašlať/TN po:verb
 pokašlávanie/V po:noun is:neuter
 pokašlávať/XN po:verb
-pokašle
 pokašliavať/XN po:verb
 pokazenie/V po:noun is:neuter
 pokazený/YN po:adjective
@@ -88656,6 +88697,7 @@ policajne
 policajno
 policajný/YN po:adjective
 policajt/C po:noun is:masculine
+policajtka/zZ po:noun is:feminine
 policajtov/Y po:adjective
 policajtský/YN po:adjective
 polícia/U po:noun is:feminine
@@ -89945,12 +89987,6 @@ pooddrapovať/WN po:verb
 poodhadzovať/WN po:verb
 Poodhalené
 poodhalenie/V po:noun is:neuter
-poodhalí
-poodhalia
-poodhalil
-poodhalila
-poodhalili
-poodhalilo
 poodhaliť/EN po:verb
 poodhaľovať/WN po:verb
 poodháňať
@@ -89980,8 +90016,6 @@ poodlupovať/WN po:verb
 poodmeriavať
 poodmetať
 poodmŕzať
-poodnášal
-poodnášali
 poodnášať/XN po:verb
 poodnímať
 poodoberať
@@ -90121,23 +90155,12 @@ pootáčať
 pootĺkať
 pootočenie/V po:noun is:neuter
 pootočený/YN po:adjective
-pootočí
-pootočila
-pootočili
-pootočilo
 pootočiť/EN po:verb
 pootriasať
 pootvárané
 pootvárať/XN po:verb
 pootvorenie/V po:noun is:neuter
 pootvorený/YN po:adjective
-pootvorí
-pootvoria
-pootvoril
-pootvorila
-pootvorili
-pootvorilo
-pootvoríme
 pootvoriť/EN po:verb
 pootvorte
 poovoniavať
@@ -90359,6 +90382,7 @@ popoťahovať/WN po:verb
 popotískať
 popov/Y po:adjective
 popovský/YN po:adjective
+popový/YN po:adjective
 popozajtra
 popozajtre
 popozdravovať/WN po:verb
@@ -93174,18 +93198,12 @@ pozdraviť/EN po:verb
 pozdravkať
 pozdravný/Y po:adjective
 pozdravovať/WN po:verb
-pozdržal
-pozdržala
-pozdržali
-pozdržalo
 pozdržania
 pozdržanie
 pozdržaním
 pozdržaniu
 pozdržaný/Y po:adjective
 pozdržať/RN po:verb
-pozdrží
-pozdržia
 pozdvíhať/XN po:verb
 pozdvihnúť/WN po:verb
 pozdvihnutie/V po:noun is:neuter
@@ -94586,13 +94604,7 @@ predháňanie/V po:noun is:neuter
 predháňať/XN po:verb
 predhistória/U po:noun is:feminine
 predhistorický/YN po:adjective
-predhoď
 predhodený/YN po:adjective
-predhodil
-predhodila
-predhodili
-predhodilo
-predhodíme
 predhodiť/EN po:verb
 predhoniť/EN po:verb
 predhorávať
@@ -94737,6 +94749,7 @@ predkresliť/EN po:verb
 predkresľovanie/VN po:noun is:neuter
 predkresľovať/WN po:verb
 predkresťanský/YN po:adjective
+predkrízový/YN po:adjective
 predkrm/B po:noun is:masculine
 predkultúra
 predkupná
@@ -94965,6 +94978,7 @@ predprevratový/YN po:adjective
 predpriadací
 predpriadanie/V po:noun is:neuter
 predpriapať
+predprimárny/YN po:adjective
 predpríprav
 predpríprava/zZ po:noun is:feminine
 predprivatizačný/YN po:adjective
@@ -95314,7 +95328,6 @@ preformovanie/VN po:noun is:neuter
 preformovaný/YN po:adjective
 preformovať/WN po:verb
 preformulovanie/VN po:noun is:neuter
-Prefotím
 prefotiť/EN po:verb
 prefrč
 prefrčať/RN po:verb
@@ -95746,9 +95759,6 @@ preklepanie/V po:noun is:neuter
 preklepať/TN po:verb
 preklepávania
 preklepávať/XN po:verb
-preklepla
-preklepli
-prekleplo
 preklepnúť/WN po:verb
 prekliať/XN po:verb
 prekliatec
@@ -97599,6 +97609,7 @@ preterigať
 préterít
 préteritum/M po:noun is:neuter
 preterovať/WN po:verb
+pretestovať/WN po:verb
 pretetovanie/VN po:noun is:neuter
 pretext
 pretextovanie/VN po:noun is:neuter
@@ -97863,7 +97874,6 @@ prevediteľný/YN po:adjective
 prevegetovať/WN po:verb
 preveksľovaný/YN po:adjective
 preveksľovať/WN po:verb
-preveľ
 preveľa
 prevelice
 preveliká
@@ -98020,11 +98030,6 @@ prevrúbľovanie/VN po:noun is:neuter
 prevrúbľovaný/YN po:adjective
 prevtelenie/V po:noun is:neuter
 prevtelený/YN po:adjective
-prevtelí
-prevtelil
-prevtelili
-prevtelilo
-prevtelíme
 prevteliť/EN po:verb
 prevteľovanie/VN po:noun is:neuter
 prevteľuje
@@ -98199,10 +98204,6 @@ prežhavený/YN po:adjective
 prežhaví
 prežiarenie/V po:noun is:neuter
 prežiarený/YN po:adjective
-prežiaria
-prežiaril
-prežiarila
-prežiarili
 prežiariť/XN po:verb
 prežiaruje
 prežieranie/V po:noun is:neuter
@@ -98222,6 +98223,7 @@ preživiť
 preživorila
 preživorili
 preživoriť
+preživší/IN po:adjective
 prežraný/YN po:adjective
 prežrať/RN po:verb
 prežrieť/XN po:verb
@@ -98483,11 +98485,8 @@ pričňa/U po:noun is:feminine
 priční
 pričniť
 pričom
-pričuchli
-pričuchnú
 pričuchnúť/WN po:verb
 pričuchnutie/V po:noun is:neuter
-pričuchol
 pričupené
 pričupiť
 pričupnúť
@@ -99905,9 +99904,6 @@ prírubový/YN po:adjective
 príručka/zZ po:noun is:feminine
 príručkový/YN po:adjective
 príručný/YN po:adjective
-prirútia
-prirútil
-prirútili
 prirútiť/XN po:verb
 prirýchliť/XN po:verb
 prirýchľovať/WN po:verb
@@ -100569,10 +100565,6 @@ privrznúť/WN po:verb
 prívržencov/Y po:adjective
 prívrženec/C po:noun is:masculine
 prívrženkyňa/U po:noun is:feminine
-privstal
-privstala
-Privstali
-privstane
 privstať/WN po:verb
 privtel
 Privtelením
@@ -100676,6 +100668,7 @@ proantéza
 prób
 próba/zZ po:noun is:feminine
 probabilita
+probačný/YN po:adjective
 próbach
 próbam
 probátny/YN po:adjective
@@ -100748,6 +100741,7 @@ produktivita/zZ po:noun is:feminine
 produktívnosť/K po:noun is:feminine
 produktívny/YN po:adjective
 produktmi
+produktový/YN po:adjective
 produkujúca
 produkujúci
 proexportný/Y po:adjective
@@ -101099,6 +101093,7 @@ prorokovanie/VN po:noun is:neuter
 prorokovaný/YN po:adjective
 prorokovať/WN po:verb
 prorokyňa/U po:noun is:feminine
+proruský/YN po:adjective
 Prosačov
 prosba/zZ po:noun is:feminine
 proscénium
@@ -101348,6 +101343,7 @@ protidrogový/YN po:adjective
 protiekologicky
 protiekologický/YN po:adjective
 protiepidemický/YN po:adjective
+protiepidemiologický/YN po:adjective
 protifašistický/YN po:adjective
 protihitlerovský/YN po:adjective
 protihlasom
@@ -101448,6 +101444,7 @@ protiprúd/B po:noun is:masculine
 protiprúdnej
 protiprúdnym
 protiprúdový/Y po:adjective
+protiraketový/YN po:adjective
 protirakovinový/YN po:adjective
 protirakúsky/Y po:adjective
 protirečenie/V po:noun is:neuter
@@ -102336,6 +102333,7 @@ punčový/YN po:adjective
 punk/B po:noun is:masculine
 punkcia/U po:noun is:feminine
 punkčný/YN po:adjective
+punkový/YN po:adjective
 punkt/B po:noun is:masculine
 punktácia/U po:noun is:feminine
 punktičkár/C po:noun is:masculine
@@ -103454,6 +103452,7 @@ rapčite
 rapé
 Rapel
 rapeľ/J po:noun is:masculine
+raper/C po:noun is:masculine
 rapidamente
 rapidne
 rapídny/YN po:adjective
@@ -104058,6 +104057,7 @@ referovanie/VN po:noun is:neuter
 referovaný/YN po:adjective
 referovať/WN po:verb
 referrovať/WN po:verb
+refinancovanie/VN po:noun is:neuter
 refíž
 refl
 reflácia/U po:noun is:feminine
@@ -104567,6 +104567,8 @@ remitent
 remitenta
 remitentom
 remitovať/WN po:verb
+remix/B po:noun is:masculine
+remixami	 st:remix po:noun is:masculine is:locative is:singular is:second_form
 remíz
 remíza/zZ po:noun is:feminine
 remízach
@@ -107581,7 +107583,6 @@ rozoznávací/I po:adjective
 rozoznávané
 rozoznávanie/V po:noun is:neuter
 rozoznávať/XN po:verb
-rozozneli
 rozoznieť/XN po:verb
 rozozvuč
 rozozvučanie/V po:noun is:neuter
@@ -108185,10 +108186,8 @@ rozstrekovač/J po:noun is:masculine
 rozstrekovanie/VN po:noun is:neuter
 rozstrekovať/WN po:verb
 rozstrekúvať/XN po:verb
-rozstreľ
 rozstrelená
 rozstrelenia
-rozstrelili
 rozstreliť/EN po:verb
 rozstreľovanie/VN po:noun is:neuter
 rozstreľovať/WN po:verb
@@ -109079,6 +109078,7 @@ rukavičkárstvo/M po:noun is:neuter
 rukávnik
 rukávový/YN po:adjective
 ruko
+rukojemnícky/YN po:adjective
 rukojemníčka/zZ po:noun is:feminine
 rukojemník/C po:noun is:masculine
 rukojemníkov/Y po:adjective
@@ -109511,6 +109511,7 @@ rýchlostne
 rýchlostný/YN po:adjective
 rýchlotavba/zZ po:noun is:feminine
 rýchlotavič
+rýchlotest/B po:noun is:masculine
 rýchlotovar
 rýchloupínacia
 rýchloupínacie
@@ -110068,6 +110069,7 @@ samochválam
 samoidentifikácia/U po:noun is:feminine
 samoindukcia/U po:noun is:feminine
 samoindukčný/YN po:adjective
+samoizolácia/U po:noun is:feminine
 samojedinký/YN po:adjective
 samojediný/YN po:adjective
 samokontrola/zZ po:noun is:feminine
@@ -111995,6 +111997,7 @@ severoeuróp
 severoeurópsky/YN po:adjective
 severofranc
 severojužný/YN po:adjective
+severokórejský/YN po:adjective
 severonem
 severoslovan
 severoslovenský/YN po:adjective
@@ -112204,6 +112207,7 @@ schematický/YN po:adjective
 schematičnosť/K po:noun is:feminine
 schematizácia/U po:noun is:feminine
 schematizmus/B po:noun is:masculine
+schengenský/YN po:adjective
 scherz
 scherzo/M po:noun is:neuter
 schiziem
@@ -116197,6 +116201,7 @@ spevácky/YN po:adjective
 speváčik/c po:noun is:masculine
 speváčikov/Y po:adjective
 speváčka/zZ po:noun is:feminine
+speváčkin/Y po:adjective
 spevák/C po:noun is:masculine
 spevákov/Y po:adjective
 spevavo/N po:adverb
@@ -116806,6 +116811,7 @@ spoludedičov/Y po:adjective
 spoludlžník/C po:noun is:masculine
 spoludržiteľom
 spoluexistencia/U po:noun is:feminine
+spolufinancovanie/VN po:noun is:neuter
 spolufinancovať/WN po:verb
 spolufinancovateľ/c po:noun is:masculine
 spolufinancovateľka/zZ po:noun is:feminine
@@ -116872,6 +116878,7 @@ spolupáchateľov/Y po:adjective
 spolupáchateľstvo/M po:noun is:neuter
 spolupatričnosť/K po:noun is:feminine
 spolupodielal
+spolupodieľať/XN po:verb
 spolupodnikať/EN po:verb
 spolupodnikateľ/c po:noun is:masculine
 spolupodnikateľka/zZ po:noun is:feminine
@@ -120549,6 +120556,7 @@ Suboticu
 subpolárny/YN po:adjective
 subreta/zZ po:noun is:feminine
 subrogácia/U po:noun is:feminine
+subsaharský/YN po:adjective
 subsidencia
 subsídia
 subsidiarít
@@ -121014,6 +121022,7 @@ sund
 Sundom
 Sundy
 sunna
+sunnitský/YN po:adjective
 Sunny
 Sunom
 Sunov
@@ -121408,9 +121417,7 @@ súvisle/N po:adverb
 súvislo/N po:adverb
 súvislosť/K po:noun is:feminine
 súvislý/YN po:adjective
-súvrství
-súvrstvia
-súvrstviami
+súvrstvie/VN po:noun is:neuter
 súvzť
 súvzťažne/YN po:adjective
 súvzťažnosť/K po:noun is:feminine
@@ -123536,6 +123543,7 @@ SZTK	 po:acronym
 šichtový/YN po:adjective
 šiíta
 šiitmi
+šiitský/YN po:adjective
 šíj
 šija/U po:noun is:feminine
 šijací/I po:adjective
@@ -125823,6 +125831,7 @@ SZTK	 po:acronym
 štvorkilometrový/YN po:adjective
 štvorkilový/YN po:adjective
 štvorkolesový/YN po:adjective
+štvorkolka/zZ po:noun is:feminine
 štvorkorunové
 štvorkorunového
 štvorkorunovom
@@ -126911,6 +126920,7 @@ tachypnoe
 taille
 tailleur
 tailor
+taiwanský/YN po:adjective
 ťaj
 ťáj
 taj/J po:noun is:masculine
@@ -132282,6 +132292,7 @@ turboagregát/B po:noun is:masculine
 turboagregátmi
 turboagregátový/YN po:adjective
 turboalternátor
+turbodúchadlo/M po:noun is:neuter
 turbogenerátor/B po:noun is:masculine
 turbogenerátorový/YN po:adjective
 turbokompresor/B po:noun is:masculine
@@ -133424,9 +133435,7 @@ uhoniť
 uhor/C po:noun is:masculine
 Uhor/C po:noun is:masculine
 uhorčička/zZ po:noun is:feminine
-uhoreli
 uhorený/YN po:adjective
-uhorí
 úhorí/I po:adjective
 uhorieť/RN po:verb
 úhoriť/EN po:verb
@@ -134235,7 +134244,6 @@ umiernene/YN po:adjective
 umierneniu
 umiernenosť/K po:noun is:feminine
 umiernený/YN po:adjective
-umiernia
 umierniť/XN po:verb
 umierňovanie/VN po:noun is:neuter
 umierňovať/WN po:verb
@@ -134552,12 +134560,9 @@ unožiť/EN po:verb
 únožmo
 unožovať/WN po:verb
 UNPROFOR	 po:acronym
-unuď
 unudene/YN po:adjective
 unudenosť/K po:noun is:feminine
 unudený/YN po:adjective
-unudí
-unudíme
 unudiť/EN po:verb
 unuvácia/U po:noun is:feminine
 unúvanie/V po:noun is:neuter
@@ -135162,8 +135167,6 @@ urologický/YN po:adjective
 urologička/zZ po:noun is:feminine
 urológov/Y po:adjective
 uroloický/YN po:adjective
-uroň
-uroní
 uroniť/EN po:verb
 uropatia
 urotropín
@@ -139845,6 +139848,7 @@ vnútrajšok/O po:noun is:masculine
 vnútram
 vnútri	 po:preposition is:genitive
 vnútro/M po:noun is:neuter
+vnútroblok/B po:noun is:masculine
 vnútrobrušné
 vnútrobunkový/YN po:adjective
 vnútrodruhový/YN po:adjective
@@ -141707,8 +141711,6 @@ vyblafnúť
 vybľakovať/WN po:verb
 vybľakúvať/XN po:verb
 vybláznenie/V po:noun is:neuter
-vyblázni
-vybláznil
 vyblázniť/XN po:verb
 vyblednúť/WN po:verb
 vyblednutý/YN po:adjective
@@ -145039,6 +145041,7 @@ vysokopostavený/YN po:adjective
 vysokopríjmový/YN po:adjective
 vysokoproduktívne	po:adverb
 vysokoproduktívny/YN po:adjective
+vysokorýchlostný/YN po:adjective
 vysokosť/K po:noun is:feminine
 vysokoškoláčka/zZ po:noun is:feminine
 vysokoškolák/C po:noun is:masculine
@@ -145409,8 +145412,6 @@ vysýpanie/V po:noun is:neuter
 vysypaný/YN po:adjective
 vysypať/TN po:verb
 vysýpať/XN po:verb
-vysypáva
-vysypávajú
 vysypávania
 vysypávaný/YN po:adjective
 vysypávať/XN po:verb
@@ -145579,7 +145580,6 @@ vyšliapavala
 vyšliapnuť/WN po:verb
 vyšlý/YN po:adjective
 vyšmareniu
-vyšmaria
 vyšmariť/EN po:verb
 vyšmatlaný/YN po:adjective
 vyšmyknúť/WN po:verb
@@ -145875,7 +145875,6 @@ vytriedený/YN po:adjective
 vytriediť/XN po:verb
 vytrieďovanie/VN po:noun is:neuter
 vytrieďovať/WN po:verb
-vytrieskali
 vytrieskanie/VN po:noun is:neutervytrieskaniu
 vytrieskať/XN po:verb
 vytriešťať/XN po:verb
@@ -146499,8 +146498,6 @@ vyzvi
 vyzvime
 vyzvite
 vyzvonenie/V po:noun is:neuter
-vyzvonila
-vyzvonili
 vyzvoniť/EN po:verb
 výzvový/YN po:adjective
 vyzvŕtať/XN po:verb
@@ -147469,10 +147466,7 @@ zábiedovskú
 zabiehania
 zabiehaním
 zabiehať/XN po:verb
-zabieľ
 zabielený/YN po:adjective
-zabielia
-zabielili
 zabieliť/XN po:verb
 zabijacký/YN po:adjective
 zabíjač
@@ -150473,13 +150467,8 @@ zápornosť/K po:noun is:feminine
 záporný/YN po:adjective
 záporový/YN po:adjective
 záporožský/YN po:adjective
-zapotáca
-zapotácaj
-zapotácal
-zapotácam
 zapotácanie/VN po:noun is:neuterzapotácaš
 zapotácať/XN po:verb
-zapotácate
 zapotenie/V po:noun is:neuter
 zapotiť/EN po:verb
 zápotočie/V po:noun is:neuter
@@ -151045,6 +151034,7 @@ zasnený/YN po:adjective
 zasneženie/V po:noun is:neuter
 zasnežený/YN po:adjective
 zasnežiť/EN po:verb
+zasnežovanie/VN po:noun is:neuter
 zasnežovať/WN po:verb
 zasni
 zasnime
@@ -152668,7 +152658,6 @@ zblaznieť/XN po:verb
 zblázniť/XN po:verb
 zblbnúť/WN po:verb
 zblbnutý/YN po:adjective
-zblbol
 zblč
 zblčať/RN po:verb
 zblednúť/WN po:verb
@@ -155137,6 +155126,7 @@ zmúteno
 zmútený/YN po:adjective
 zmútiť/XN po:verb
 zmútnieť/XN po:verb
+zmutovať/WN po:verb
 zmužile/YN po:adjective
 zmužilo
 zmužilosť/K po:noun is:feminine
@@ -155571,6 +155561,7 @@ znevažujúco
 zneviď
 znevidieť/RN po:verb
 znevýhodnenie/V po:noun is:neuter
+znevýhodnený/YN po:adjective
 znevýhodni
 znevýhodnime
 znevýhodniť/EN po:verb
@@ -155932,6 +155923,7 @@ zomrieť/XN po:verb
 zomrúc
 zón
 zóna/zZ po:noun is:feminine
+zonácia/U po:noun is:feminine
 zónach
 zónam
 zonda
@@ -156152,8 +156144,6 @@ zosmrdieť/RN po:verb
 zosmutnieť/XN po:verb
 zosmutnievať/XN po:verb
 zosňať
-zosníma
-zosnímajú
 zosnímanie/VN po:noun is:neuter
 zosnímaný/YN po:adjective
 zosnímať/XN po:verb
@@ -159150,11 +159140,7 @@ zžívať/XN po:verb
 žobrite
 žobronením
 žobroniť/EN po:verb
-žobrota/z po:noun is:feminine
-žobrotách
-žobrotám
-žobrotami
-žobrôt
+žobrota/zZ po:noun is:feminine
 žobrú
 žobrúc
 Žofia/U po:noun is:feminine
