@@ -1,4 +1,4 @@
-159326
+159313
 a	 po:conjunction
 á	 po:interjection
 Á	 po:interjection
@@ -10737,7 +10737,7 @@ cent/B po:noun is:masculine
 centa
 Centaurus
 centenárium
-center/CB po:noun is:masculine
+center/C po:noun is:masculine
 centerov/Y po:adjective
 centesimo
 centezimálny/YN po:adjective
@@ -16262,10 +16262,9 @@ diecézny/Y po:adjective
 diefenbachia
 dieferenciál/J po:noun is:masculine
 diek
+diel	 st:dielo po:noun is:neuter is:genitive is:plural
 diel/B po:noun is:masculine
-dielcach
-dielcam
-dielce/S po:noun is:neuter
+dielce/V po:noun is:neuter
 dielcový/Y po:adjective
 dielče
 dielček/B po:noun is:masculine
@@ -27235,6 +27234,7 @@ Galapágy/q po:noun is:masculine
 galaprogram/B po:noun is:masculine
 Galaťanom
 galavečer/B po:noun is:masculine
+galavečera	 st:galavečer po:noun is:masculine is:genitive is:singular
 galaxia/U po:noun is:feminine
 galbavo/N po:adverb
 galbavosť/K po:noun is:feminine
@@ -35858,6 +35858,7 @@ ilustrátormi
 ilustrátorov/Y po:adjective
 ilustrátorský/YN po:adjective
 ilustrátorstvo/M po:noun is:neuter
+ilustrovanie/VN po:noun is:neuter
 ilustrovaný/YN po:adjective
 ilustrovať/WN po:verb
 iluviácia/U po:noun is:feminine
@@ -49194,18 +49195,18 @@ lampový/YN po:adjective
 lampôčka/zZ po:noun is:feminine
 lámte
 LAN
+lán	 st:lano po:noun is:neuter is:genitive is:plural
 lán/B po:noun is:masculine
 ľan/B po:noun is:masculine
 laň/D po:noun is:feminine
 laňajší/I po:adjective
 lanár/C po:noun is:masculine
 ľanár/C po:noun is:masculine
-lanáreň
+lanáreň/D po:noun is:feminine
 lanárenie/V po:noun is:neuter
 lanáriť/XN po:verb
 ľanárka/zZ po:noun is:feminine
 lanarkit
-Lanárne
 lanárov/Y po:adjective
 ľanárov/Y po:adjective
 ľanársky	 po:adverb
@@ -54842,9 +54843,7 @@ mäsospracujúcu
 mäsovo
 mäsovočervený/YN po:adjective
 mäsový/YN po:adjective
-mäsovýY
-mäsožravcovi
-mäsožravec/J po:noun is:masculine
+mäsožravec/L po:noun is:masculine
 mäsožravosť/K po:noun is:feminine
 mäsožravý/YN po:adjective
 mäta/zZ po:noun is:feminine
@@ -54860,8 +54859,6 @@ mätový/YN po:adjective
 mätúci/YN po:adjective
 Mb
 MB	 po:acronym
-MBps
-MBq
 MC	 po:acronym
 MČ	 po:acronym
 MD	 po:acronym
@@ -56166,20 +56163,10 @@ miešaný/YN po:adjective
 miešať/XN po:verb
 miešateľnosť/K po:noun is:feminine
 miešateľný/YN po:adjective
-miešiareň
-miešiarňam
-miešiarne
-miešiarni
-mieška
-mieškami
-mieškoch
-mieškom
-mieškov
-miešku
-miešky
-miešok/B po:noun is:masculine
+miešiareň/D po:noun is:feminine
+miešok/O po:noun is:masculine
 miet
-miezd
+miezd	 st:mzda po:noun is:feminine is:plural is:genitive
 Migma
 Mignon
 migrácia/U po:noun is:feminine
@@ -56189,14 +56176,14 @@ migračný/YN po:adjective
 migrant/C po:noun is:masculine
 migrantka/zZ po:noun is:feminine
 migrantov/Y po:adjective
-migrén
+migrén	 st:migréna po:noun is:feminine is:plural is:genitive
 migréna/zZ po:noun is:feminine
-migrénach
-migrénam
+migrénach	 st:migréna po:noun is:feminine is:plural is:locative
+migrénam	 st:migréna po:noun is:feminine is:plural is:dative
 migrenik
 migrovaný/YN po:adjective
 migrovať/WN po:verb
-migrujúci
+migrujúci/YN po:adjective
 mih/B po:noun is:masculine
 mihahá
 mihahať
@@ -58403,8 +58390,7 @@ motel/B po:noun is:masculine
 motela
 motelmi
 motelový/YN po:adjective
-motešického
-Motešických
+motešický/YN po:adjective
 motet
 moteto
 motilita
@@ -58413,13 +58399,14 @@ motivácia/U po:noun is:feminine
 motivačne	 po:adverb
 motivačno
 motivačný/YN po:adjective
-motivicky
+motivicky	 po:adverb
 motivický/YN po:adjective
 motivovanie/VN po:noun is:neuter
 motivovaný/YN po:adjective
 motivovať/WN po:verb
 motívu	 st:motív po:noun is:masculine is:dative is:singular
 motívu	 st:motív po:noun is:masculine is:genitive is:singular
+motívy	 st:motív po:noun is:plural is:accusative
 motívy	 st:motív po:noun is:plural is:genitive
 motkanie/V po:noun is:neuter
 motkať/EN po:verb
@@ -59485,8 +59472,8 @@ myxomycéty
 myzofóbia
 MZ	 po:acronym
 mzda/zZ po:noun is:feminine
-mzdách	 st:mzda is:plural is:genitive
-mzdám	 st:mzda is:plural is:dative
+mzdách	 st:mzda po:noun is:feminine is:plural is:locative
+mzdám	 st:mzda po:noun is:feminine is:plural is:dative
 mzdovo	 po:adverb
 mzdový/YN po:adjective
 MZV	 po:acronym
@@ -87366,7 +87353,7 @@ podväzovanie/VN po:noun is:neuter
 podväzovaný/YN po:adjective
 podväzovať/WN po:verb
 podvečer/B po:noun is:masculine
-podvečera
+podvečera	st:podvečer po:noun is:masculine is:genitive is:singular
 podvečerný/YN po:adjective
 podvečierkom
 podvedenie/V po:noun is:neuter
@@ -94501,6 +94488,7 @@ predaj/J po:noun is:masculine
 predajca/H po:noun is:masculine
 predajcov/Y po:adjective
 predajňa/U po:noun is:feminine
+predajní	 st:predajňa po:noun is:feminine is:genitive is:plural
 predajnosť/K po:noun is:feminine
 predajný/YN po:adjective
 predajový/YN po:adjective
@@ -95195,7 +95183,7 @@ predvčerajškom
 predvčerajšky
 predvčerom
 predvečer/B po:noun is:masculine
-predvečera
+predvečera	st:predvečera po:noun is:masculine is:genitive is:singular
 predvečerie
 predvečerný/YN po:adjective
 predvedecký/YN po:adjective
@@ -121564,7 +121552,7 @@ svätuškárstvach
 svätuškárstvam
 svätuškárstvo/M po:noun is:neuter
 svätvečer/B po:noun is:masculine
-svätvečera
+svätvečera	st:svätvečera po:noun is:masculine is:genitive is:singular
 svätý/YN po:adjective
 svätyňa/U po:noun is:feminine
 sveckých
@@ -132967,6 +132955,7 @@ učarúvať/XN po:verb
 účastný/YN po:adjective
 učastovať/WN po:verb
 učebňa/U po:noun is:feminine
+učební 	 st:učebňa po:noun is:feminine is:genitive is:plural
 učebnica/U po:noun is:feminine
 učebnicovo
 učebnicový/YN po:adjective
@@ -136856,7 +136845,7 @@ valasky
 valaský/YN po:adjective
 valašiť/EN po:verb
 valaška/zZ po:noun is:feminine
-valaškári
+valaškár/C po:noun is:masculine
 valaškový/YN po:adjective
 Valašsko/M po:noun is:neuter
 valašsky
@@ -136864,8 +136853,6 @@ valašský/YN po:adjective
 valaštička/zZ po:noun is:feminine
 valát
 váľať/XN po:verb
-valce
-válce
 valcovací/I po:adjective
 valcovač/C po:noun is:masculine
 valcovačka/zZ po:noun is:feminine
@@ -136881,7 +136868,6 @@ valcovitý/YN po:adjective
 valcovňa/U po:noun is:feminine
 valcovní
 valcový/YN po:adjective
-valcu
 Valča
 valček/B po:noun is:masculine
 valčekovitý/YN po:adjective
@@ -136892,7 +136878,7 @@ valčík/B po:noun is:masculine
 valčíkový/YN po:adjective
 Valdemara
 valdhorna
-valec/C po:noun is:masculine
+valec/J po:noun is:masculine
 valedikcia
 Válek/c po:noun is:masculine
 valencia/U po:noun is:feminine
@@ -137488,6 +137474,7 @@ vecnosť/K po:noun is:feminine
 vecný/YN po:adjective
 Večelkov
 večer/B po:noun is:masculine
+večera	st:večer po:noun is:masculine is:genitive is:singular
 večera/U po:noun is:feminine
 večeradlo/M po:noun is:neuter
 večerať/TN po:verb
