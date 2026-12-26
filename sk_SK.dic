@@ -60259,7 +60259,7 @@ nadtitulkom
 nadtitulku
 nadtitulok
 nadto
-nadtrhnúť
+nadtrhnúť/WN po:verb
 nadtriednosť/K po:noun is:feminine
 nadtriedny/YN po:adjective
 Naďu
@@ -61796,7 +61796,7 @@ napovedať/WN po:verb
 nápovede
 napozajtra
 napozajtre
-napozerať
+napozerať/EN po:verb
 napožičiaval
 napožičiavala
 napožičiavali
@@ -73202,7 +73202,7 @@ odbahnenie/V po:noun is:neuter
 odbahniť
 odbachnúť/WN po:verb
 odbaľ
-odbaliť
+odbaliť/EN po:verb
 odbalíte
 odbaľovanie/VN po:noun is:neuter
 odbaľovať/WN po:verb
@@ -85956,7 +85956,7 @@ pobýval
 pobývala
 pobývali
 pobývam
-pobývať
+pobývať/XN po:verb
 pocápať
 pocel
 pocelovať/WN po:verb
@@ -86271,7 +86271,7 @@ podfrcnutý/YN po:adjective
 podfuk/B po:noun is:masculine
 podfukár/C po:noun is:masculine
 podfukárov/Y po:adjective
-podfúknuť
+podfúknuť/WN po:verb
 podfutrovať/WN po:verb
 podglazúrovým
 podgurážený/YN po:adjective
@@ -89989,7 +89989,7 @@ poodchýlené
 poodchýliť
 poodierať
 poodišiel
-poodkladať
+poodkladať/EN po:verb
 poodkryl
 poodkryli
 poodkrylo
@@ -90138,7 +90138,7 @@ pooškierať
 pooškrabovať/WN po:verb
 pooškuľovať/WN po:verb
 poošuchovať/WN po:verb
-pootáčať
+pootáčať/XN po:verb
 pootĺkať
 pootočenie/V po:noun is:neuter
 pootočený/YN po:adjective
@@ -91325,7 +91325,7 @@ poslíkov/Y po:adjective
 poslinenie/V po:noun is:neuter
 posliniť/EN po:verb
 poslintaný/YN po:adjective
-poslintať
+poslintať/EN po:verb
 poslň
 posloch
 poslom
@@ -92033,7 +92033,7 @@ pošuchovať/WN po:verb
 pošúľať/XN po:verb
 Pošumavský/YN po:adjective
 pošumievať/XN po:verb
-pošupnúť
+pošupnúť/WN po:verb
 pošuškať/EN po:verb
 pošuškávanie/V po:noun is:neuter
 pošuškávať/XN po:verb
@@ -96592,7 +96592,7 @@ prepášuc
 prepašúvajú
 prepatetizovaný/YN po:adjective
 Prepátrali
-prepátrať
+prepátrať/XN po:verb
 prepážka/zZ po:noun is:feminine
 prepäť/TN po:verb
 prepätie/V po:noun is:neuter
@@ -133240,7 +133240,7 @@ udusenie/V po:noun is:neuter
 udusený/YN po:adjective
 udusiť/EN po:verb
 udúšať/XN po:verb
-udvihnúť
+udvihnúť/WN po:verb
 udýchaný/YN po:adjective
 udýchať
 udychč
@@ -140518,7 +140518,7 @@ vplávať/XN po:verb
 vplaviť
 vplazil
 vplazila
-vplaziť
+vplaziť/EN po:verb
 vpletania
 vpletaním
 vpletať/EN po:verb
@@ -142957,7 +142957,7 @@ vyklíčení
 vyklíčiť/XN po:verb
 vykličovanie/VN po:noun is:neuter
 vykličovať/WN po:verb
-vykloktať
+vykloktať/EN po:verb
 vykloneniu
 vykloniť/EN po:verb
 vyklonovanie/VN po:noun is:neuter
@@ -145608,7 +145608,7 @@ vyšťavením
 vyšťavený/YN po:adjective
 vyšťaviť/EN po:verb
 vyštebotať
-vyštekať
+vyštekať/EN po:verb
 vyšteknúť/WN po:verb
 vyšteknutie/V po:noun is:neuter
 vyšti
@@ -147481,7 +147481,7 @@ zablatený/YN po:adjective
 zablatiť/EN po:verb
 zablažiť
 záblesk/B po:noun is:masculine
-zablesknúť
+zablesknúť/WN po:verb
 zablesknutie/V po:noun is:neuter
 zábleskový/YN po:adjective
 zableslo
@@ -147923,7 +147923,7 @@ zadrapiť/EN po:verb
 zádrapka/zZ po:noun is:feminine
 zádrapkár
 zadrapkávať
-zadrapnúť
+zadrapnúť/WN po:verb
 zadrapovať/WN po:verb
 zadrene
 zadrený/YN po:adjective
@@ -148307,7 +148307,7 @@ zahniezdiť/XN po:verb
 zahniezďovať/WN po:verb
 zahnil
 zahnisaný/YN po:adjective
-zahnisať
+zahnisať/EN po:verb
 zahniť
 zahnito
 zahnitý/YN po:adjective
@@ -151811,7 +151811,7 @@ zatrúbiť/XN po:verb
 zatrúc
 zatrucujte
 zatrudnený/YN po:adjective
-zatuhnúť
+zatuhnúť/WN po:verb
 zatuhnutie/V po:noun is:neuter
 zatuhnutý/YN po:adjective
 zatuchlina/zZ po:noun is:feminine
@@ -152799,7 +152799,7 @@ zbrzdili
 zbrzdilo
 zbrzdiť
 Zbudil
-zbudiť
+zbudiť/EN po:verb
 zbudnúť
 zbudovaný/YN po:adjective
 zbudovať/WN po:verb
@@ -153590,7 +153590,7 @@ zhatí
 zhatil
 zhatila
 zhatilo
-zhatiť
+zhatiť/EN po:verb
 zhavarovaný/YN po:adjective
 zhavarovať/WN po:verb
 zhavknúť
