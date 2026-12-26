@@ -17155,7 +17155,7 @@ dlžíme
 Dlžín
 dlžina
 Dlžiny
-dlžiť
+dlžiť/EN po:verb
 dĺžiť/XN po:verb
 dlžizný/YN po:adjective
 dĺžka/zZ po:noun is:feminine
@@ -60680,7 +60680,7 @@ nachádzanie/VN po:noun is:neuter
 nachádzaný/Y po:adjective
 nachádzať/XN po:verb
 nachladenie/V po:noun is:neuter
-nachladiť
+nachladiť/EN po:verb
 nachladnúť/WN po:verb
 nachladnutie/V po:noun is:neuter
 nachladnutý/YN po:adjective
@@ -61805,7 +61805,7 @@ napožičiavaných
 napr
 napracovať/WN po:verb
 naprasiť
-napráskať
+napráskať/XN po:verb
 naprášiť/XN po:verb
 naprať
 napratanie/V po:noun is:neuter
@@ -73368,7 +73368,7 @@ odcudzovať/WN po:verb
 odcupkať/EN po:verb
 odcválať/XN po:verb
 odcvičili
-odcvičiť
+odcvičiť/EN po:verb
 odčapiť
 odčaptať
 odčerpanie/VN po:noun is:neuter
@@ -85999,7 +85999,7 @@ pocukrovať/WN po:verb
 pocvákať
 pocvičili
 poč
-počakať
+počakať/EN po:verb
 počar
 počarbaní
 počarbaných
@@ -92928,7 +92928,7 @@ povyratúvať/XN po:verb
 povyrazenie/V po:noun is:neuter
 povyrazí
 povyrazila
-povyraziť
+povyraziť/EN po:verb
 povyrážať/XN po:verb
 povyrezávať/XN po:verb
 povyrovnávať/XN po:verb
@@ -110737,7 +110737,7 @@ sčerstvo/M po:noun is:neuter
 sčervenajú
 sčervenala
 sčervenali
-sčervenať
+sčervenať/EN po:verb
 sčervenenie/V po:noun is:neuter
 sčervenený/YN po:adjective
 sčervenieť/XN po:verb
@@ -117289,7 +117289,7 @@ spradený/YN po:adjective
 spráchnivený/YN po:adjective
 spráchnivieť/XN po:verb
 spraný/YN po:adjective
-spráskať
+spráskať/XN po:verb
 spraskať/EN po:verb
 sprasknúť/WN po:verb
 sprasknutý/YN po:adjective
@@ -117356,7 +117356,7 @@ spravujúci/Y po:adjective
 spray/J po:noun is:masculine
 spraž
 spražených
-spražiť
+spražiť/EN po:verb
 spreadsheet
 Sprecizovanie/VN po:noun is:neuter
 sprecizovať/WN po:verb
@@ -119891,7 +119891,7 @@ strieľňa/U po:noun is:feminine
 strieľňach
 strieľňam
 strieľní
-strieskať
+strieskať/XN po:verb
 strieška/zZ po:noun is:feminine
 strieškový/YN po:adjective
 strieť/XN po:verb
@@ -133257,7 +133257,7 @@ UF	 po:acronym
 úfať/XN po:verb
 ufikaný/YN po:adjective
 ufiknúc
-ufiknúť
+ufiknúť/WN po:verb
 ufkať
 úfnosť/K po:noun is:feminine
 ufňukancov/Y po:adjective
@@ -135619,7 +135619,7 @@ ustrica/U po:noun is:feminine
 ustricová
 ustriehnuť/WN po:verb
 ustriezť
-ustrihnúť
+ustrihnúť/WN po:verb
 ústrižok/O po:noun is:masculine
 ústrk/B po:noun is:masculine
 ustrnúť/RN po:verb
@@ -135795,7 +135795,7 @@ utáborte
 uťahane/N po:adverb
 uťahanosť/K po:noun is:feminine
 uťahaný/YN po:adjective
-uťahať
+uťahať/EN po:verb
 uťahovacieho
 uťahovač/J po:noun is:masculine
 uťahováka
@@ -141941,7 +141941,7 @@ vyčiarknutý/YN po:adjective
 vyčiarkovať/WN po:verb
 vyčiarnuť
 vyčiernenie/V po:noun is:neuter
-vyčíhať
+vyčíhať/XN po:verb
 výčin/B po:noun is:masculine
 vyčíňanie/V po:noun is:neuter
 vyčíňať/XN po:verb
@@ -142243,7 +142243,7 @@ vyfasovať/WN po:verb
 vyfénovať/WN po:verb
 vyfigľovať/WN po:verb
 vyfintený/YN po:adjective
-vyfintiť
+vyfintiť/EN po:verb
 vyfliaskať/XN po:verb
 vyformovanie/VN po:noun is:neuter
 vyformovaný/YN po:adjective
@@ -142633,7 +142633,7 @@ vychladnutý/YN po:adjective
 vychládzať/XN po:verb
 vychladzovanie/VN po:noun is:neuter
 vychľaptať
-vychľastať
+vychľastať/EN po:verb
 vychleptať
 vychlípať/TN po:verb
 vychlípiť
@@ -144353,7 +144353,7 @@ vyprane
 vypranie/V po:noun is:neuter
 vypraný/YN po:adjective
 výprask/B po:noun is:masculine
-vypráskať
+vypráskať/XN po:verb
 vyprášení
 vyprášiť/XN po:verb
 vyprašovanie/VN po:noun is:neuter
@@ -148605,7 +148605,7 @@ zachechtať/ETN po:verb
 zachichotať/ETN po:verb
 Zachladené
 zachladeným
-zachladiť
+zachladiť/EN po:verb
 zachladnúť
 zachlopiť/EN po:verb
 záchlopka/zZ po:noun is:feminine
@@ -150422,7 +150422,7 @@ započítavať/XN po:verb
 zápočtový/YN po:adjective
 započujú
 započul
-započuť
+započuť/WN po:verb
 započúvanie/V po:noun is:neuter
 započúvať/XN po:verb
 zapodievať/XN po:verb
@@ -155678,7 +155678,7 @@ znuď
 znudene/YN po:adjective
 znudenosť/K po:noun is:feminine
 znudený/YN po:adjective
-znudiť
+znudiť/EN po:verb
 zňuchať
 znútra
 zo	 po:preposition is:genitive
