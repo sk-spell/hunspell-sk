@@ -15,6 +15,7 @@ Zoradené podľa slovných druhov. Slúži len na rýchlu orientáciu, po doplne
     C - vz. chlap, živ. podstatné mená, ak N plurálu končí na -i (+hosť)
     H - vz. hrdina
     B - vz. dub
+    G - doplnkové pravidlá pre mužské neživotné podstatné mená s osobitnými koncovkami (pozri sk_SK.aff)
     b - vz. dub, genitív s -u, lokál s -e (napr. kultivátor, mak, prebal)
     O - vz. dub, končiaci na -ok, -el, -ol, -en, -jem, -ietor, -ov, -on (napr. úpadok, vietor, uhol)
     J - vz. stroj

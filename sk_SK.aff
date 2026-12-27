@@ -1283,6 +1283,245 @@ SFX B   og          gmi        zog is:instrumental is:plural
 SFX B   0           mi         [^z]og is:instrumental is:plural
 SFX B   0           mi         ík is:instrumental is:plural
 
+SFX G Y 238
+SFX G   0           a          ák is:genitive
+SFX G   0           u          ák is:dative
+SFX G   0           u          ák is:locative
+SFX G   0           om         ák is:instrumental
+SFX G   0           y          ák is:nominative is:plural
+SFX G   0           ov         ák is:genitive is:plural
+SFX G   0           om         ák is:dative is:plural
+SFX G   0           y          ák is:accusative is:plural
+SFX G   0           och        ák is:locative is:plural
+SFX G   0           mi         ák is:instrumental is:plural
+SFX G   0           a          čik is:genitive
+SFX G   0           u          čik is:dative
+SFX G   0           u          čik is:locative
+SFX G   0           om         čik is:instrumental
+SFX G   0           y          čik is:nominative is:plural
+SFX G   0           ov         čik is:genitive is:plural
+SFX G   0           om         čik is:dative is:plural
+SFX G   0           y          čik is:accusative is:plural
+SFX G   0           och        čik is:locative is:plural
+SFX G   0           mi         čik is:instrumental is:plural
+SFX G   0           u          [^čn]ik is:genitive
+SFX G   0           u          [^čn]ik is:dative
+SFX G   0           u          [^čn]ik is:locative
+SFX G   0           om         [^čn]ik is:instrumental
+SFX G   0           y          [^čn]ik is:nominative is:plural
+SFX G   0           ov         [^čn]ik is:genitive is:plural
+SFX G   0           om         [^čn]ik is:dative is:plural
+SFX G   0           y          [^čn]ik is:accusative is:plural
+SFX G   0           och        [^čn]ik is:locative is:plural
+SFX G   0           mi         [^čn]ik is:instrumental is:plural
+SFX G   0           a          nik is:genitive
+SFX G   0           u          nik is:dative
+SFX G   0           u          nik is:locative
+SFX G   0           om         nik is:instrumental
+SFX G   0           y          nik is:nominative is:plural
+SFX G   0           ov         nik is:genitive is:plural
+SFX G   0           om         nik is:dative is:plural
+SFX G   0           y          nik is:accusative is:plural
+SFX G   0           och        nik is:locative is:plural
+SFX G   0           mi         nik is:instrumental is:plural
+SFX G   0           a          jazyk is:genitive
+SFX G   0           u          jazyk is:dative
+SFX G   0           u          jazyk is:locative
+SFX G   0           om         jazyk is:instrumental
+SFX G   0           y          jazyk is:nominative is:plural
+SFX G   0           ov         jazyk is:genitive is:plural
+SFX G   0           om         jazyk is:dative is:plural
+SFX G   0           y          jazyk is:accusative is:plural
+SFX G   0           och        jazyk is:locative is:plural
+SFX G   0           mi         jazyk is:instrumental is:plural
+SFX G   0           u          [^a]yk is:genitive
+SFX G   0           u          [^a]yk is:dative
+SFX G   0           u          [^a]yk is:locative
+SFX G   0           om         [^a]yk is:instrumental
+SFX G   0           y          [^a]yk is:nominative is:plural
+SFX G   0           ov         [^a]yk is:genitive is:plural
+SFX G   0           om         [^a]yk is:dative is:plural
+SFX G   0           y          [^a]yk is:accusative is:plural
+SFX G   0           och        [^a]yk is:locative is:plural
+SFX G   0           mi         [^a]yk is:instrumental is:plural
+SFX G   0           a          uk is:genitive
+SFX G   0           u          uk is:dative
+SFX G   0           u          uk is:locative
+SFX G   0           om         uk is:instrumental
+SFX G   0           y          uk is:nominative is:plural
+SFX G   0           ov         uk is:genitive is:plural
+SFX G   0           om         uk is:dative is:plural
+SFX G   0           y          uk is:accusative is:plural
+SFX G   0           och        uk is:locative is:plural
+SFX G   0           mi         uk is:instrumental is:plural
+SFX G   0           a          úk is:genitive
+SFX G   0           u          úk is:dative
+SFX G   0           u          úk is:locative
+SFX G   0           om         úk is:instrumental
+SFX G   0           y          úk is:nominative is:plural
+SFX G   0           ov         úk is:genitive is:plural
+SFX G   0           om         úk is:dative is:plural
+SFX G   0           y          úk is:accusative is:plural
+SFX G   0           och        úk is:locative is:plural
+SFX G   0           mi         úk is:instrumental is:plural
+SFX G   0           u          ng is:genitive
+SFX G   0           u          ng is:dative
+SFX G   0           u          ng is:locative
+SFX G   0           om         ng is:instrumental
+SFX G   0           u          [^n]g is:genitive
+SFX G   0           u          [^n]g is:dative
+SFX G   0           u          [^n]g is:locative
+SFX G   0           om         [^n]g is:instrumental
+SFX G   0           u          ín is:genitive
+SFX G   0           u          ín is:dative
+SFX G   0           u          ín is:locative
+SFX G   0           om         ín is:instrumental
+SFX G   0           y          ín is:nominative is:plural
+SFX G   0           ov         ín is:genitive is:plural
+SFX G   0           om         ín is:dative is:plural
+SFX G   0           y          ín is:accusative is:plural
+SFX G   0           och        ín is:locative is:plural
+SFX G   0           mi         ín is:instrumental is:plural
+SFX G   0           u          ív is:genitive
+SFX G   0           u          ív is:dative
+SFX G   0           e          ív is:locative
+SFX G   0           om         ív is:instrumental
+SFX G   0           y          ív is:nominative is:plural
+SFX G   0           ov         ív is:genitive is:plural
+SFX G   0           om         ív is:dative is:plural
+SFX G   0           y          ív is:accusative is:plural
+SFX G   0           och        ív is:locative is:plural
+SFX G   0           mi         ív is:instrumental is:plural
+SFX G   0           u          [^i]ak is:genitive
+SFX G   0           u          [^i]ak is:dative
+SFX G   0           u          [^i]ak is:locative
+SFX G   0           om         [^i]ak is:instrumental
+SFX G   0           y          [^i]ak is:nominative is:plural
+SFX G   0           ov         [^i]ak is:genitive is:plural
+SFX G   0           om         [^i]ak is:dative is:plural
+SFX G   0           y          [^i]ak is:accusative is:plural
+SFX G   0           och        [^i]ak is:locative is:plural
+SFX G   0           mi         [^i]ak is:instrumental is:plural
+SFX G   et         tu         čet is:genitive
+SFX G   et         tu         čet is:dative
+SFX G   et         te         čet is:locative
+SFX G   et         tom        čet is:instrumental
+SFX G   et         ty         čet is:nominative is:plural
+SFX G   et         tov        čet is:genitive is:plural
+SFX G   et         tom        čet is:dative is:plural
+SFX G   et         ty         čet is:accusative is:plural
+SFX G   et         toch       čet is:locative is:plural
+SFX G   et         tami       čet is:instrumental is:plural
+SFX G   0           a          vk is:genitive
+SFX G   0           u          vk is:dative
+SFX G   0           u          vk is:locative
+SFX G   0           om         vk is:instrumental
+SFX G   0           y          vk is:nominative is:plural
+SFX G   0           ov         vk is:genitive is:plural
+SFX G   0           om         vk is:dative is:plural
+SFX G   0           y          vk is:accusative is:plural
+SFX G   0           och        vk is:locative is:plural
+SFX G   0           mi         vk is:instrumental is:plural
+SFX G   0           u          sk is:genitive
+SFX G   0           u          sk is:dative
+SFX G   0           u          sk is:locative
+SFX G   0           om         sk is:instrumental
+SFX G   0           y          sk is:nominative is:plural
+SFX G   0           ov         sk is:genitive is:plural
+SFX G   0           om         sk is:dative is:plural
+SFX G   0           y          sk is:accusative is:plural
+SFX G   0           och        sk is:locative is:plural
+SFX G   0           mi         sk is:instrumental is:plural
+SFX G   0           a          ek is:genitive
+SFX G   0           u          ek is:dative
+SFX G   0           u          ek is:locative
+SFX G   0           om         ek is:instrumental
+SFX G   0           y          ek is:nominative is:plural
+SFX G   0           ov         ek is:genitive is:plural
+SFX G   0           om         ek is:dative is:plural
+SFX G   0           y          ek is:accusative is:plural
+SFX G   0           och        ek is:locative is:plural
+SFX G   0           mi         ek is:instrumental is:plural
+SFX G   0           a          iak is:genitive
+SFX G   0           u          iak is:dative
+SFX G   0           u          iak is:locative
+SFX G   0           om         iak is:instrumental
+SFX G   0           y          iak is:nominative is:plural
+SFX G   0           ov         iak is:genitive is:plural
+SFX G   0           om         iak is:dative is:plural
+SFX G   0           y          iak is:accusative is:plural
+SFX G   0           och        iak is:locative is:plural
+SFX G   0           mi         iak is:instrumental is:plural
+SFX G   0           u          ail is:genitive
+SFX G   0           u          ail is:dative
+SFX G   0           u          ail is:locative
+SFX G   0           om         ail is:instrumental
+SFX G   0           y          ail is:nominative is:plural
+SFX G   0           ov         ail is:genitive is:plural
+SFX G   0           om         ail is:dative is:plural
+SFX G   0           y          ail is:accusative is:plural
+SFX G   0           och        ail is:locative is:plural
+SFX G   0           mi         ail is:instrumental is:plural
+SFX G   0           u          us is:genitive
+SFX G   0           u          us is:dative
+SFX G   0           u          us is:locative
+SFX G   0           om         us is:instrumental
+SFX G   0           u          art is:genitive
+SFX G   0           u          art is:dative
+SFX G   0           u          art is:locative
+SFX G   0           om         art is:instrumental
+SFX G   0           u          on is:genitive
+SFX G   0           u          on is:dative
+SFX G   0           u          on is:locative
+SFX G   0           om         on is:instrumental
+SFX G   0           u          an is:genitive
+SFX G   0           u          an is:dative
+SFX G   0           u          an is:locative
+SFX G   0           om         an is:instrumental
+SFX G   0           u          op is:genitive
+SFX G   0           u          op is:dative
+SFX G   0           u          op is:locative
+SFX G   0           om         op is:instrumental
+SFX G   0           u          rk is:genitive
+SFX G   0           u          rk is:dative
+SFX G   0           u          rk is:locative
+SFX G   0           om         rk is:instrumental
+SFX G   0           y          rk is:nominative is:plural
+SFX G   0           ov         rk is:genitive is:plural
+SFX G   0           om         rk is:dative is:plural
+SFX G   0           y          rk is:accusative is:plural
+SFX G   0           och        rk is:locative is:plural
+SFX G   0           mi         rk is:instrumental is:plural
+SFX G   0           a          ôl is:genitive
+SFX G   0           u          ôl is:dative
+SFX G   0           e          ôl is:locative
+SFX G   0           om         ôl is:instrumental
+SFX G   0           y          ôl is:nominative is:plural
+SFX G   0           ov         ôl is:genitive is:plural
+SFX G   0           om         ôl is:dative is:plural
+SFX G   0           y          ôl is:accusative is:plural
+SFX G   0           och        ôl is:locative is:plural
+SFX G   0           mi         ôl is:instrumental is:plural
+SFX G   0           u          enk is:genitive
+SFX G   0           u          enk is:dative
+SFX G   0           u          enk is:locative
+SFX G   0           om         enk is:instrumental
+SFX G   0           y          enk is:nominative is:plural
+SFX G   0           ov         enk is:genitive is:plural
+SFX G   0           om         enk is:dative is:plural
+SFX G   0           y          enk is:accusative is:plural
+SFX G   0           och        enk is:locative is:plural
+SFX G   0           mi         enk is:instrumental is:plural
+SFX G   0           u          ér is:genitive
+SFX G   0           u          ér is:dative
+SFX G   0           i          ér is:locative
+SFX G   0           om         ér is:instrumental
+SFX G   0           y          ér is:nominative is:plural
+SFX G   0           ov         ér is:genitive is:plural
+SFX G   0           om         ér is:dative is:plural
+SFX G   0           y          ér is:accusative is:plural
+SFX G   0           och        ér is:locative is:plural
+SFX G   0           mi         ér is:instrumental is:plural
 SFX J Y 199
 SFX J   iec         ca         iec is:genitive
 SFX J   ec          ca         [^i]ec is:genitive
