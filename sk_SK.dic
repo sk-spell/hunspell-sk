@@ -17463,7 +17463,7 @@ docvičiť/EN po:verb
 docvičovať/WN po:verb
 DOCX
 dočahovať/WN po:verb
-dočakať
+dočakať/EN po:verb
 dočasne
 dočasnosť/K po:noun is:feminine
 dočasný/YN po:adjective
@@ -18553,7 +18553,7 @@ dopočuť/WN po:verb
 dopočutia
 dopočúval
 dopočúvala
-dopočúvať
+dopočúvať/XN po:verb
 dopodrobna
 dopol
 dopoludňajší/I po:adjective
@@ -61539,7 +61539,7 @@ napaľovanie/VN po:noun is:neuter
 napaľovaný/YN po:adjective
 napaľovať/WN po:verb
 napapaný/YN po:adjective
-napapať
+napapať/EN po:verb
 napapkaný/YN po:adjective
 napapkať
 napaprčene/N po:adverb
@@ -61591,7 +61591,7 @@ napečeného
 napečenú
 napekať
 napenený/YN po:adjective
-napeniť
+napeniť/EN po:verb
 nápev/B po:noun is:masculine
 nápeve
 napevno	 po:adverb
@@ -71777,7 +71777,7 @@ Obchytané
 obchytaných
 obchytať/EN po:verb
 obchytávať/XN po:verb
-obchytiť
+obchytiť/EN po:verb
 obchytkávať/XN po:verb
 obídenie/V po:noun is:neuter
 obidne
@@ -75323,7 +75323,7 @@ odťaženie/V po:noun is:neuter
 odťažený/YN po:adjective
 odťaží
 odťažili
-odťažiť
+odťažiť/EN po:verb
 odťažitý/YN po:adjective
 odtekajúci
 odtekanie/V po:noun is:neuter
@@ -75398,7 +75398,7 @@ odtučňovací/I po:adjective
 odtučňovanie/VN po:noun is:neuter
 odtučňovať/WN po:verb
 odtúlajú
-odtúlať
+odtúlať/XN po:verb
 odtušenie/V po:noun is:neuter
 odtušiť
 odúčať/XN po:verb
@@ -76538,7 +76538,7 @@ okrový/YN po:adjective
 okrôchaný/YN po:adjective
 okrskový/YN po:adjective
 okrsok/O po:noun is:masculine
-okrstiť
+okrstiť/EN po:verb
 okrúcačka/zZ po:noun is:feminine
 okrúcať/XN po:verb
 okruh/B po:noun is:masculine
@@ -76761,7 +76761,7 @@ oleodukt
 oleomargarín
 oleostearín
 olep
-olepiť
+olepiť/EN po:verb
 olepovanie/VN po:noun is:neuter
 olepovaný/YN po:adjective
 Olešná
@@ -87577,7 +87577,7 @@ pohľadanú
 pohľadať/EN po:verb
 pohľadáva
 pohľadávajú
-pohľadávať
+pohľadávať/XN po:verb
 pohľadávka/zZ po:noun is:feminine
 pohladenie/VN po:noun is:neuter
 pohladiť/EN po:verb
@@ -90055,13 +90055,13 @@ poohliadať
 poohliadli
 poohliadne
 poohliadnem
-poohliadnuť
+poohliadnuť/WN po:verb
 poohliadnutie/V po:noun is:neuter
 poohliadol
 poohmatávať
 poohrievať
 poohŕňať
-poohýbať
+poohýbať/XN po:verb
 poohýnať
 pookrádať
 pookrej
@@ -90273,7 +90273,7 @@ poplatí
 poplatia
 poplatili
 poplatíme
-poplatiť
+poplatiť/EN po:verb
 poplatkový/YN po:adjective
 poplatne
 poplatnícky/YN po:adjective
@@ -92425,7 +92425,7 @@ potýkali
 potýkalo
 potýkame
 potýkanie/VN po:noun is:neuterpotykanie/V po:noun is:neuter
-potýkať
+potýkať/XN po:verb
 potykať/EN po:verb
 potýrať/XN po:verb
 poubíjať/XN po:verb
@@ -92976,7 +92976,7 @@ povyťahovať/WN po:verb
 povytiahol
 povytínať/XN po:verb
 povytískať
-povytláčať
+povytláčať/XN po:verb
 povytĺkané
 povytĺkať/XN po:verb
 povytráca
@@ -98566,7 +98566,7 @@ pridusenie/V po:noun is:neuter
 pridusený/YN po:adjective
 pridusiť/EN po:verb
 pridúšať/XN po:verb
-pridvihnúť
+pridvihnúť/WN po:verb
 prídych/B po:noun is:masculine
 priebeh/B po:noun is:masculine
 prieberčivo
@@ -100337,7 +100337,7 @@ pritrpké
 pritrúc
 pritrúsiť
 prituhnúť/WN po:verb
-priťuknúť
+priťuknúť/WN po:verb
 pritúlať
 pritúliť/XN po:verb
 prituľkať
@@ -140601,7 +140601,7 @@ vracanie/VN po:noun is:neuter
 vracaných
 vracať/TN po:verb
 vradil
-vradiť
+vradiť/EN po:verb
 vraďovať/WN po:verb
 vrah/c po:noun is:masculine
 vrahyňa/U po:noun is:feminine
@@ -141159,7 +141159,7 @@ vstavať/TN po:verb
 vstávať/XN po:verb
 vstave
 vstavený/YN po:adjective
-vstaviť
+vstaviť/EN po:verb
 vstavovať/WN po:verb
 vstrčiť/EN po:verb
 vstrebanie/V po:noun is:neuter
@@ -147831,7 +147831,7 @@ zadávateľ/c po:noun is:masculine
 zadávateľka/zZ po:noun is:feminine
 zadávateľov/Y po:adjective
 zadávateľský/YN po:adjective
-zadáviť
+zadáviť/XN po:verb
 zadávna
 zadaždený/YN po:adjective
 zadaždi
