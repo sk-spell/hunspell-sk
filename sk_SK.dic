@@ -1,4 +1,4 @@
-159327
+159224
 a	 po:conjunction
 á	 po:interjection
 Á	 po:interjection
@@ -6350,8 +6350,6 @@ Belušské
 belušskej
 Belušských
 belvedér/G po:noun is:masculine
-belvedéri
-Belvedérom
 belvedérsky/Y po:adjective
 belvica
 Bely
@@ -25259,8 +25257,8 @@ fiesta
 FIFA	 po:acronym
 fifici
 fifíci
-fifik/G po:noun is:masculine
 fifík/B po:noun is:masculine
+fifik/G po:noun is:masculine
 Fifiková/Y po:adjective
 fifikovi
 fifíkovi
@@ -105571,6 +105569,9 @@ Roadstar
 roadster
 Roadster
 roajalizmus/B po:noun is:masculine
+roaming/L po:noun is:masculine
+roamingový/YN po:adjective
+roamingu	 st:roaming po:noun is:masculine is:genitive is:singular
 roastbeef/B po:noun is:masculine
 rób
 roba
