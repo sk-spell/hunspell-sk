@@ -1,4 +1,4 @@
-159313
+159223
 a	 po:conjunction
 á	 po:interjection
 Á	 po:interjection
@@ -17137,21 +17137,12 @@ dlieť
 DLL	 po:acronym
 DLNA
 dluktuácia/U po:noun is:feminine
-dlž
 dĺžava
 dĺže
 dlžen
 dĺžeň/J po:noun is:masculine
 dlženého
 dlženú
-dlží
-dlžia
-dlžil
-dlžila
-dlžili
-dlžilo
-dlžím
-dlžíme
 Dlžín
 dlžina
 Dlžiny
@@ -17935,7 +17926,6 @@ dokresľovať/WN po:verb
 dokričať/RN po:verb
 dokrinár
 dokrista	 po:interjection
-dokríva
 dokrívať/XN po:verb
 dokrivený/YN po:adjective
 dokriviť/EN po:verb
@@ -18551,8 +18541,6 @@ dopočítať/XN po:verb
 dopočítavať/XN po:verb
 dopočuť/WN po:verb
 dopočutia
-dopočúval
-dopočúvala
 dopočúvať/XN po:verb
 dopodrobna
 dopol
@@ -33011,6 +32999,8 @@ HSĽS	 po:acronym
 htm
 html
 HTML	 po:acronym
+http
+https
 hu
 hú
 húb
@@ -62919,7 +62909,6 @@ naúzko
 nav
 náv
 náva
-naváb
 navábiť/XN po:verb
 navaď
 navadiť
@@ -63751,11 +63740,6 @@ nedlbú
 nedlbúc
 nedlženie/V po:noun is:neuter
 nedĺženie/V po:noun is:neuter
-nedlží
-nedlžia
-nedlžím
-nedlžíme
-nedlžiť
 nedmul
 nedmula
 nedmuli
@@ -66381,7 +66365,6 @@ nepoturčite
 nepotvor
 nepotvorte
 nepotvrdenie/V po:noun is:neuter
-nepotýkal
 nepoučiteľný/Y po:adjective
 nepoužitia
 nepoužitie
@@ -66852,9 +66835,6 @@ neprítomnym
 nepritrúc
 nepritvor
 nepritvorte
-nepritvrdia
-nepritvrdiť
-nepritvrdíte
 neprivar
 neprivarte
 neprívetivosť/K po:noun is:feminine
@@ -68574,7 +68554,6 @@ nevpusti
 nevpustime
 nevpustite
 nevpúšťaní
-nevraď
 nevrasti
 nevrastime
 nevrastite
@@ -73198,9 +73177,7 @@ odbafnúť
 odbahnenie/V po:noun is:neuter
 odbahniť
 odbachnúť/WN po:verb
-odbaľ
 odbaliť/EN po:verb
-odbalíte
 odbaľovanie/VN po:noun is:neuter
 odbaľovať/WN po:verb
 odbavenie/V po:noun is:neuter
@@ -73364,7 +73341,6 @@ odcudzovanie/VN po:noun is:neuter
 odcudzovať/WN po:verb
 odcupkať/EN po:verb
 odcválať/XN po:verb
-odcvičili
 odcvičiť/EN po:verb
 odčapiť
 odčaptať
@@ -73461,13 +73437,8 @@ oddojčite
 oddola
 oddrapiť/EN po:verb
 oddrapovať/WN po:verb
-oddrel
-oddreli
 oddŕhať/XN po:verb
-oddri
-oddrie
 oddrieť/XN po:verb
-oddrú
 odduriť
 oddych/B po:noun is:masculine
 oddýchnuť/WN po:verb
@@ -75315,11 +75286,8 @@ odtancovať/WN po:verb
 odťať/TN po:verb
 odtatáriť/XN po:verb
 odťatý/YN po:adjective
-odťaž
 odťaženie/V po:noun is:neuter
 odťažený/YN po:adjective
-odťaží
-odťažili
 odťažiť/EN po:verb
 odťažitý/YN po:adjective
 odtekajúci
@@ -75337,7 +75305,6 @@ odtiecť/RN po:verb
 odtieň/J po:noun is:masculine
 odtienenie/V po:noun is:neuter
 odtienený/YN po:adjective
-odtienil
 odtieniť/XN po:verb
 odtienok/O po:noun is:masculine
 odtieňová
@@ -75394,7 +75361,6 @@ odtučnite
 odtučňovací/I po:adjective
 odtučňovanie/VN po:noun is:neuter
 odtučňovať/WN po:verb
-odtúlajú
 odtúlať/XN po:verb
 odtušenie/V po:noun is:neuter
 odtušiť
@@ -76757,7 +76723,6 @@ olemovať/WN po:verb
 oleodukt
 oleomargarín
 oleostearín
-olep
 olepiť/EN po:verb
 olepovanie/VN po:noun is:neuter
 olepovaný/YN po:adjective
@@ -85948,11 +85913,6 @@ poburujúco/N po:adverb
 pobyt/B po:noun is:masculine
 pobytmi
 pobytové
-pobývajú
-pobýval
-pobývala
-pobývali
-pobývam
 pobývať/XN po:verb
 pocápať
 pocel
@@ -87572,8 +87532,6 @@ pohľad/B po:noun is:masculine
 pohľadanie/V po:noun is:neuter
 pohľadanú
 pohľadať/EN po:verb
-pohľadáva
-pohľadávajú
 pohľadávať/XN po:verb
 pohľadávka/zZ po:noun is:feminine
 pohladenie/VN po:noun is:neuter
@@ -90017,7 +89975,6 @@ poodprávať
 poodpúšťať
 poodpytovať/WN po:verb
 poodrábať
-poodrážal
 poodrážať/XN po:verb
 poodrezávať
 poodrezovať/WN po:verb
@@ -90033,8 +89990,6 @@ poodťahovať/WN po:verb
 poodtínať
 poodtínate
 poodtískať
-poodtŕha
-poodtŕhali
 poodtŕhané
 poodtŕhať/XN po:verb
 poodtrhávať
@@ -90049,12 +90004,8 @@ poodvracať
 pooháňanie/VN po:noun is:neuterpooháňať
 poohlasovať/WN po:verb
 poohliadať
-poohliadli
-poohliadne
-poohliadnem
 poohliadnuť/WN po:verb
 poohliadnutie/V po:noun is:neuter
-poohliadol
 poohmatávať
 poohrievať
 poohŕňať
@@ -90266,10 +90217,6 @@ poplátané
 poplátať/XN po:verb
 poplatené
 poplatenie/V po:noun is:neuter
-poplatí
-poplatia
-poplatili
-poplatíme
 poplatiť/EN po:verb
 poplatkový/YN po:adjective
 poplatne
@@ -92414,16 +92361,9 @@ potvrdzovaný/YN po:adjective
 potvrdzovať/WN po:verb
 potvrdzujúci/YN po:adjective
 potýčka/zZ po:noun is:feminine
-potýka
-potýkajú
-potýkal
-potýkala
-potýkali
-potýkalo
-potýkame
 potýkanie/VN po:noun is:neuterpotykanie/V po:noun is:neuter
-potýkať/XN po:verb
 potykať/EN po:verb
+potýkať/XN po:verb
 potýrať/XN po:verb
 poubíjať/XN po:verb
 poubližovať/WN po:verb
@@ -92923,8 +92863,6 @@ povyrástol
 povyratovať/WN po:verb
 povyratúvať/XN po:verb
 povyrazenie/V po:noun is:neuter
-povyrazí
-povyrazila
 povyraziť/EN po:verb
 povyrážať/XN po:verb
 povyrezávať/XN po:verb
@@ -95826,7 +95764,6 @@ prekopávka/zZ po:noun is:feminine
 prekopírovanie/VN po:noun is:neuter
 prekopírovaný/YN po:adjective
 prekopírovať/WN po:verb
-prekopla
 prekopnúť/WN po:verb
 prekopnuté
 prekopom
@@ -96588,7 +96525,6 @@ prepášu
 prepášuc
 prepašúvajú
 prepatetizovaný/YN po:adjective
-Prepátrali
 prepátrať/XN po:verb
 prepážka/zZ po:noun is:feminine
 prepäť/TN po:verb
@@ -100355,14 +100291,7 @@ pritvoriť/EN po:verb
 pritvorte
 pritvrdenie/V po:noun is:neuter
 pritvrdený/YN po:adjective
-pritvrdia
-pritvrdil
-pritvrdila
-pritvrdili
-pritvrdilo
-pritvrdíme
 pritvrdiť/EN po:verb
-pritvrdíte
 pritvrdo
 pritvrdý/YN po:adjective
 priu
@@ -110731,9 +110660,6 @@ sčernetý/YN po:adjective
 sčernieť/XN po:verb
 sčerniť/EN po:verb
 sčerstvo/M po:noun is:neuter
-sčervenajú
-sčervenala
-sčervenali
 sčervenať/EN po:verb
 sčervenenie/V po:noun is:neuter
 sčervenený/YN po:adjective
@@ -117286,8 +117212,8 @@ spradený/YN po:adjective
 spráchnivený/YN po:adjective
 spráchnivieť/XN po:verb
 spraný/YN po:adjective
-spráskať/XN po:verb
 spraskať/EN po:verb
+spráskať/XN po:verb
 sprasknúť/WN po:verb
 sprasknutý/YN po:adjective
 spráš
@@ -117351,7 +117277,6 @@ spravovaný/YN po:adjective
 spravovať/WN po:verb
 spravujúci/Y po:adjective
 spray/J po:noun is:masculine
-spraž
 spražených
 spražiť/EN po:verb
 spreadsheet
@@ -133253,7 +133178,6 @@ UEFA	 po:acronym
 UF	 po:acronym
 úfať/XN po:verb
 ufikaný/YN po:adjective
-ufiknúc
 ufiknúť/WN po:verb
 ufkať
 úfnosť/K po:noun is:feminine
@@ -140513,8 +140437,6 @@ vplav
 vplávanie/V po:noun is:neuter
 vplávať/XN po:verb
 vplaviť
-vplazil
-vplazila
 vplaziť/EN po:verb
 vpletania
 vpletaním
@@ -140597,7 +140519,6 @@ vracanej
 vracanie/VN po:noun is:neuter
 vracaných
 vracať/TN po:verb
-vradil
 vradiť/EN po:verb
 vraďovať/WN po:verb
 vrah/c po:noun is:masculine
@@ -150417,8 +150338,6 @@ započítavaný/YN po:adjective
 započítavať/EN po:verb
 započítavať/XN po:verb
 zápočtový/YN po:adjective
-započujú
-započul
 započuť/WN po:verb
 započúvanie/V po:noun is:neuter
 započúvať/XN po:verb
@@ -152795,7 +152714,6 @@ zbrzdila
 zbrzdili
 zbrzdilo
 zbrzdiť
-Zbudil
 zbudiť/EN po:verb
 zbudnúť
 zbudovaný/YN po:adjective
@@ -153583,10 +153501,6 @@ zhášanie/V po:noun is:neuter
 zhášať/XN po:verb
 zhatať
 zhatený/YN po:adjective
-zhatí
-zhatil
-zhatila
-zhatilo
 zhatiť/EN po:verb
 zhavarovaný/YN po:adjective
 zhavarovať/WN po:verb
@@ -155671,7 +155585,6 @@ znožovanie/VN po:noun is:neuter
 znožovať/WN po:verb
 znôška/zZ po:noun is:feminine
 znôtiť
-znuď
 znudene/YN po:adjective
 znudenosť/K po:noun is:feminine
 znudený/YN po:adjective
