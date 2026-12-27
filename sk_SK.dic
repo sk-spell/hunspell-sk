@@ -17936,7 +17936,7 @@ dokričať/RN po:verb
 dokrinár
 dokrista	 po:interjection
 dokríva
-dokrívať
+dokrívať/XN po:verb
 dokrivený/YN po:adjective
 dokriviť/EN po:verb
 dokrivkať/EN po:verb
@@ -59826,7 +59826,7 @@ nadbytočnosť/K po:noun is:feminine
 nadbytočný/YN po:adjective
 nadbytok/O po:noun is:masculine
 nadcenený/YN po:adjective
-nadceniť
+nadceniť/EN po:verb
 nadčas/B po:noun is:masculine
 nadčasovo/N po:adverb
 nadčasovosť/K po:noun is:feminine
@@ -60891,7 +60891,7 @@ naklápali
 naklápaní
 naklápať
 naklásť/RN po:verb
-naklebetiť
+naklebetiť/EN po:verb
 naklepaný/YN po:adjective
 naklepať/TN po:verb
 naklepávanie/V po:noun is:neuter
@@ -62640,7 +62640,7 @@ naškriabať/TN po:verb
 naškrknúť
 naškrobený/YN po:adjective
 naškrobiť/EN po:verb
-naškrtnúť
+naškrtnúť/WN po:verb
 nášľap/B po:noun is:masculine
 nášľapný/YN po:adjective
 našľapovať/WN po:verb
@@ -62923,7 +62923,7 @@ nav
 náv
 náva
 naváb
-navábiť
+navábiť/XN po:verb
 navaď
 navadiť
 navádzací/I po:adjective
@@ -71981,7 +71981,7 @@ obkročovať/WN po:verb
 obkrúcať/XN po:verb
 obkrútený/YN po:adjective
 obkrútiť/XN po:verb
-obkrúžiť
+obkrúžiť/XN po:verb
 obkúkať
 obkukávať/XN po:verb
 obkukovať/WN po:verb
@@ -73469,7 +73469,7 @@ oddreli
 oddŕhať/XN po:verb
 oddri
 oddrie
-oddrieť
+oddrieť/XN po:verb
 oddrú
 odduriť
 oddych/B po:noun is:masculine
@@ -75341,7 +75341,7 @@ odtieň/J po:noun is:masculine
 odtienenie/V po:noun is:neuter
 odtienený/YN po:adjective
 odtienil
-odtieniť
+odtieniť/XN po:verb
 odtienok/O po:noun is:masculine
 odtieňová
 odtieňovaný/YN po:adjective
@@ -88490,7 +88490,7 @@ poľahnutím
 poľahnutý/YN po:adjective
 poľahoba/zZ po:noun is:feminine
 polahoda/zZ po:noun is:feminine
-polahodiť
+polahodiť/EN po:verb
 polahodný/YN po:adjective
 poľahučky
 poľahunky
@@ -89928,7 +89928,7 @@ poobhliadnuť/WN po:verb
 poobhrýzať/XN po:verb
 poobchodiť
 poobjavovať/WN po:verb
-poobjímať
+poobjímať/XN po:verb
 poobkladám
 poobkrajovať/WN po:verb
 poobkrúcať
@@ -90021,7 +90021,7 @@ poodpúšťať
 poodpytovať/WN po:verb
 poodrábať
 poodrážal
-poodrážať
+poodrážať/XN po:verb
 poodrezávať
 poodrezovať/WN po:verb
 Poodria
@@ -90039,7 +90039,7 @@ poodtískať
 poodtŕha
 poodtŕhali
 poodtŕhané
-poodtŕhať
+poodtŕhať/XN po:verb
 poodtrhávať
 poodvážané
 poodvážať/XN po:verb
@@ -90502,7 +90502,7 @@ poprerastali
 poprerastaný/YN po:adjective
 poprerastať
 poprerážať
-poprerezávať
+poprerezávať/XN po:verb
 popresádzať/XN po:verb
 popresadzovať/WN po:verb
 popreskakovať/WN po:verb
@@ -90542,7 +90542,7 @@ poprezrádzať/XN po:verb
 poprezvedať/EN po:verb
 poprezvedať/WN po:verb
 poprežierať
-poprežívať
+poprežívať/XN po:verb
 poprežúvané
 popŕhliť/XN po:verb
 popŕchať/XN po:verb
@@ -92988,7 +92988,7 @@ povytrhávané
 povytrhávať/XN po:verb
 povytrhúvať/XN po:verb
 povytriasať/XN po:verb
-povytvárať
+povytvárať/XN po:verb
 povyvádzať/XN po:verb
 povyvaľovať/WN po:verb
 povyvážal
@@ -95830,7 +95830,7 @@ prekopírovanie/VN po:noun is:neuter
 prekopírovaný/YN po:adjective
 prekopírovať/WN po:verb
 prekopla
-prekopnúť
+prekopnúť/WN po:verb
 prekopnuté
 prekopom
 prekopov
@@ -100168,7 +100168,7 @@ prisviedčať/N
 prisviedčať/XN po:verb
 prisviedčavý/YN po:adjective
 prisvietením
-prisvietiť
+prisvietiť/XN po:verb
 prísviť
 prísvit/B po:noun is:masculine
 prísvitmi
@@ -100364,7 +100364,7 @@ pritvrdila
 pritvrdili
 pritvrdilo
 pritvrdíme
-pritvrdiť
+pritvrdiť/EN po:verb
 pritvrdíte
 pritvrdo
 pritvrdý/YN po:adjective
@@ -106560,7 +106560,7 @@ rozfŕskať
 rozfúkanie/V po:noun is:neuter
 rozfúkaný/YN po:adjective
 rozfúkať/XN po:verb
-rozfúkavať
+rozfúkavať/XN po:verb
 rozfúknuť/WN po:verb
 rozfukovať/WN po:verb
 rozgajdane
@@ -141782,7 +141782,7 @@ vybudovaný/YN po:adjective
 vybudovať/WN po:verb
 vybudzovať/WN po:verb
 výbuch/B po:noun is:masculine
-vybúchať
+vybúchať/XN po:verb
 vybuchnátovať/WN po:verb
 vybuchnúť/WN po:verb
 vybuchnutie/V po:noun is:neuter
