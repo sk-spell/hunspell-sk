@@ -1,4 +1,4 @@
-159224
+159214
 a	 po:conjunction
 á	 po:interjection
 Á	 po:interjection
@@ -956,48 +956,43 @@ Agru
 agrumy
 Agry
 agrypnia
-ah
-áh
-aha
-ahá
-ahááá
-ahahaha
-ahasver
-Ahasver
+ah	 po:interjection
+áh	 po:interjection
+aha	 po:interjection
+ahá	 po:interjection
+aháá	 po:interjection
+ahahaha	 po:interjection
+ahasver/L po:noun is:masculine
+Ahasverov/Y po:adjective
 ahasverovský/YN po:adjective
-Ahasverových
-ahinsá
+ahasversky	 po:adverb
+ahistorickosť/K po:noun i
 ahistorickosť/K po:noun is:feminine
-ahistoricky
+ahistoricky	 po:adverb
 ahistorický/YN po:adjective
 ahistorizmus/B po:noun is:masculine
-ahjaj
+ahjaj	 po:interjection
 AHL	 po:acronym
-ahm
-ahoj
+ahm	 po:particle
+ahoj	 po:interjection is: singular
 ahojček/B po:noun is:masculine
-ahojko
-ahojte
+ahojte	 st:ahoj po:interjection is: plural
 ach	 po:interjection
 ách	 po:interjection
 achacha	 po:interjection
 achachachá	 po:interjection
-achát/B po:noun is:masculine
-achátmi
-achátovo
+achát/L po:noun is:masculine
+achátovo	 po:adverb
 achátový/YN po:adjective
+achátu	 st:achát po:noun is:masculine is:genitive is:singular
 achbože	 po:interjection
 achbožemôj	 po:interjection
 Achilles/c po:noun is:masculine
 Achillesov/Y po:adjective
 Achillmi
-achillova
+achillov/Y po:adjective
 Achillová/Y po:adjective
-achillovi
 achillovský/YN po:adjective
-achillovu
-Achillových
-Achillovým
 achilodýnia
 achilovka/zZ po:noun is:feminine
 achilovský/YN po:adjective
@@ -38830,6 +38825,7 @@ jedovatý/YN po:adjective
 jedovitý/YN po:adjective
 jedový/YN po:adjective
 jedzkať
+jééj	 po:interjection
 jeep
 Jeep
 Jeepe
@@ -38847,7 +38843,8 @@ jehovistický/YN po:adjective
 jehovistka/zZ po:noun is:feminine
 jehovistov/Y po:adjective
 Jehovov/Y po:adjective
-jéj
+jej	 po:interjection
+jéj	 po:interjection
 jej	 po:pronoun is:3rd_person is:feminine is:dative
 jej	 po:pronoun is:3rd_person is:feminine is:genitive
 jej	 po:pronoun is:3rd_person is:possessive
@@ -38856,13 +38853,13 @@ jejunum
 jel
 Jel
 Jela/zZ po:noun is:feminine
-jeleň/C po:noun is:masculine
-Jelena
-Jelenca
-Jelenci
+jeleň/J po:noun is:masculine
+Jelena/zZ po:noun is:feminine
 jelenča/A po:noun is:neuter
-jelene
-Jelenec
+Jelenčan/c po:noun is:masculine
+Jelenčanka/zZ po:noun is:feminine
+Jelenec/J po:noun is:feminine
+jelenecký/YN po:adjective
 jelení/I po:adjective
 jelenica/U po:noun is:feminine
 jelenicový/YN po:adjective
@@ -38870,30 +38867,23 @@ jelenina/zZ po:noun is:feminine
 jeleňou
 Jeleňou
 jeleňov/Y po:adjective
+jelenský/YN po:adjective
 Jelenský/YN po:adjective
-Jelenu
-Jeleny
 Jelica
 jelita
 jelito
 Jelka/zZ po:noun is:feminine
 jelša/U po:noun is:feminine
-Jelšava
-Jelšave
-Jelšavou
+Jelšava/z po:noun is:feminine
 jelšavský/Y po:adjective
 Jelšavský/YN po:adjective
-Jelšavu
-Jelšavy
-jelší
-jelšína
+jelší	 st: jelša po:noun is:feminine is:genitive is:plural
 jelšina/zZ po:noun is:feminine
 Jelšovca
 Jelšovce
 Jelšovci
 Jelšovec
-Jelšovská
-Jelšovské
+jelšovský/YN po:adjective
 jelšový/YN po:adjective
 Jemen/B po:noun is:masculine
 jemenský/YN po:adjective
