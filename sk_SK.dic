@@ -1,4 +1,4 @@
-159214
+159178
 a	 po:conjunction
 á	 po:interjection
 Á	 po:interjection
@@ -9721,7 +9721,6 @@ budovísk
 budovisko/M po:noun is:neuter
 buďte/N st:byť po:verb is:3rd_person is:plural is:imperative
 buďto
-budu
 budú/N st:byť po:verb is:3rd_person is:plural is:future
 budúc
 budúci/YN po:adjective
@@ -10973,7 +10972,6 @@ cezpoly
 cezúra/zZ po:noun is:feminine
 CGI	 po:acronym
 CGT	 po:acronym
-ci
 CI	 po:acronym
 CIA	 po:acronym
 ciageľ/J po:noun is:masculine
@@ -17079,7 +17077,6 @@ dlel
 dlenie/V po:noun is:neuter
 dlený/YN po:adjective
 dlh/B po:noun is:masculine
-dlha
 dlháň/C po:noun is:masculine
 dlhaňa/U po:noun is:feminine
 dlháni
@@ -17499,7 +17496,6 @@ dodávateľstvo/M po:noun is:neuter
 dodávka/zZ po:noun is:feminine
 dodávkovo	 po:adverb
 dodávkový/YN po:adjective
-dodavky
 dodavok/B po:noun is:masculine
 dodefinovať/WN po:verb
 dodekadika
@@ -20218,7 +20214,6 @@ druháčikov/Y po:adjective
 druháčka/zZ po:noun is:feminine
 druhák/C po:noun is:masculine
 druhákov/Y po:adjective
-druhe
 druho
 druhohorný/YN po:adjective
 druhohory/Q po:noun is:feminine
@@ -30805,7 +30800,6 @@ hlasový/YN po:adjective
 hlasujúci/YN po:adjective
 hlasým
 hláška/zZ po:noun is:feminine
-hlav
 hláv
 hlava/zZ po:noun is:feminine
 hlaváč/L po:noun is:masculine
@@ -34728,7 +34722,6 @@ chorľavosť/K po:noun is:feminine
 chorľavý/YN po:adjective
 chórmi
 choro/N po:adverb
-chorob
 choroba/zZ po:noun is:feminine
 chorobne/N po:adverb
 chorobnosť/K po:noun is:feminine
@@ -42713,7 +42706,6 @@ kniežací/I po:adjective
 kniežatský/YN po:adjective
 kniežatstvo/M po:noun is:neuter
 knif
-knih
 kniha/zZ po:noun is:feminine
 knihár/C po:noun is:masculine
 knihárne
@@ -51893,7 +51885,6 @@ lúď
 ľudák/C po:noun is:masculine
 ľudákov/Y po:adjective
 ludanickej
-ludi
 lúdi
 lúdia
 ľudia/Q
@@ -56394,7 +56385,6 @@ Milhoste
 Milhostov
 miliampér
 míliar
-miliard
 miliarda/zZ po:noun is:feminine
 miliardách
 miliardám
@@ -66741,7 +66731,6 @@ neprihrejte
 neprihrejú
 neprihrejúc
 neprijato
-neprijemne
 nepríjemnosť/K po:noun is:feminine
 nepríjme
 nepríjmem
@@ -67333,7 +67322,6 @@ neskonané
 neskonči
 neskončime
 neskončite
-neskor
 neskoreným
 neskorogotický/Y po:adjective
 neskororím
@@ -69001,7 +68989,6 @@ Newyorčanov/Y po:adjective
 newyorský/YN po:adjective
 nexus
 Nexus
-nez
 nezababre
 nezababrem
 nezababreme
@@ -69644,7 +69631,6 @@ nezíduc
 nezisk
 nezistenia
 nezisti
-nezistime
 nezistite
 nezištnosť/K po:noun is:feminine
 nezjač
@@ -78962,7 +78948,6 @@ osnovateľka/zZ po:noun is:feminine
 osnovateľov/Y po:adjective
 osnovný/YN po:adjective
 osnúvať
-osob
 osoba/zZ po:noun is:feminine
 osobáčik/B po:noun is:masculine
 osobák/B po:noun is:masculine
@@ -80398,7 +80383,6 @@ pác/J po:noun is:masculine
 pacatamente
 pacato
 pacemaker
-paci
 pacient/C po:noun is:masculine
 pacientiek
 pacientka/zZ po:noun is:feminine
@@ -84587,7 +84571,6 @@ pitvorový/YN po:adjective
 pitý/YN po:adjective
 pityriáza
 Pius
-piv
 pív
 pivár/C po:noun is:masculine
 piváreň/D po:noun is:feminine
@@ -86435,7 +86418,6 @@ podkúvačstvo/M po:noun is:neuter
 podkúvať/XN po:verb
 Podkylava
 Podkylave
-podla
 podľa
 podlaha/zZ po:noun is:feminine
 podľahnúť/WN po:verb
@@ -92215,7 +92197,6 @@ potravách
 potravám
 potravami
 potrávi
-potravin
 potravina/zZ po:noun is:feminine
 potravinár/C po:noun is:masculine
 potravinárov/Y po:adjective
@@ -95291,7 +95272,6 @@ prehánka/zZ po:noun is:feminine
 prehárať/XN po:verb
 prehistória/U po:noun is:feminine
 prehistorický/YN po:adjective
-prehlad
 prehľad/B po:noun is:masculine
 prehľadanie/V po:noun is:neuter
 prehľadaný/YN po:adjective
@@ -98968,13 +98948,11 @@ prijatý/YN po:adjective
 príjazd/B po:noun is:masculine
 príjazdný/YN po:adjective
 príjazdový/YN po:adjective
-prijem
 príjem/O po:noun is:masculine
 príjemca/H po:noun is:masculine
 príjemcov/Y po:adjective
 prijeme
 príjemkyňa/U po:noun is:feminine
-prijemne
 príjemne/N
 príjemne/PF po:adjective
 prijemnej
@@ -101736,7 +101714,6 @@ prváčka/zZ po:noun is:feminine
 prvák/C po:noun is:masculine
 prvákov/Y po:adjective
 prväzovať/WN po:verb
-prve
 prvenstvo/M po:noun is:neuter
 prvkový/YN po:adjective
 prvo
@@ -109307,7 +109284,6 @@ Rwanda/z po:noun is:feminine
 Rwanďan/c po:noun is:masculine
 Rwanďanov/Y po:adjective
 rwandský/YN po:adjective
-ryb
 rýb
 ryba/zZ po:noun is:feminine
 rybací/I po:adjective
@@ -113326,7 +113302,6 @@ skolabovať/WN po:verb
 skolaudovanie/VN po:noun is:neuter
 skolaudovaný/YN po:adjective
 skolaudovať/WN po:verb
-skole
 skolecit
 skolektivizovaný/YN po:adjective
 skolektivizovať/WN po:verb
@@ -113732,14 +113707,12 @@ skrýš
 skrýša/U po:noun is:feminine
 skrýšach
 skrýšam
-skryt
 skryť/WN po:verb
 skrytia
 skrytie
 skrytiu
 skryto
 skrytosť/K po:noun is:feminine
-skryty
 skrytý/YN po:adjective
 skrývací/I po:adjective
 skrývačka/zZ po:noun is:feminine
@@ -116206,7 +116179,6 @@ spilka/zZ po:noun is:feminine
 spilovanie/VN po:noun is:neuter
 spilovať/WN po:verb
 spiľovať/WN po:verb
-spim
 spin
 SPIN	 po:acronym
 spina
@@ -118933,7 +118905,6 @@ stokoruny
 stokový/YN po:adjective
 stokráska/zZ po:noun is:feminine
 stokrát
-stol
 stolár/C po:noun is:masculine
 stolárčina/zZ po:noun is:feminine
 stolárčiť/XN po:verb
@@ -119424,7 +119395,6 @@ strategička/zZ po:noun is:feminine
 stratégov/Y po:adjective
 stratena
 stratencov/Y po:adjective
-stratene
 stratenec/C po:noun is:masculine
 stratenie/V po:noun is:neuter
 strateno
@@ -132460,12 +132430,10 @@ tvorovi
 tvorovia
 tvorstvo/M po:noun is:neuter
 tvorte
-tvrda
 tvrďasi
 tvrde
 tvrdenie/V po:noun is:neuter
 tvrdený/YN po:adjective
-tvrdi
 tvrdiace
 tvrdiak
 tvrdievať/XN po:verb
@@ -133041,7 +133009,6 @@ udeľovať/WN po:verb
 údenie/V po:noun is:neuter
 údenina/zZ po:noun is:feminine
 údený/YN po:adjective
-uder
 úder/b po:noun is:masculine
 uderenie/V po:noun is:neuter
 uderiť/EN po:verb
@@ -138610,7 +138577,6 @@ videotékach
 videotékam
 videotelefón/B po:noun is:masculine
 videozáznam/B po:noun is:masculine
-vidi
 vidiaci/YN po:adjective
 vidiecky/YN po:adjective
 vidiečan/c po:noun is:masculine
@@ -151965,7 +151931,6 @@ zavedený/YN po:adjective
 závej/J po:noun is:masculine
 zaveľa
 zaveliť/EN po:verb
-zaver
 záver/B po:noun is:masculine
 záverečný/YN po:adjective
 zaveriť/EN po:verb
@@ -153388,7 +153353,6 @@ zenitmi
 zenitový/YN po:adjective
 Zenom
 zenu
-zeny
 zeolit
 zeolitom
 zeolitov
