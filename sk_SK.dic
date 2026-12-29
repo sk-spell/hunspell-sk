@@ -52429,6 +52429,7 @@ m
 M
 mA
 ma	 po:pronoun is:1st_person is:accusative
+ma	 po:pronoun is:1st_person is:genitive
 má/N
 MAAE	 po:acronym
 maar
@@ -59228,7 +59229,7 @@ MVP	 po:acronym
 MW	 po:acronym
 MWb
 MWh
-my	 po:pronoun is:plural
+my	 po:pronoun is:1st_person is:plural
 myalgia
 myanma
 myasténia
@@ -63350,9 +63351,8 @@ nažrať/RN po:verb
 nažratý/YN po:adjective
 Ndrangheta
 ne	 po:pronoun is:3rd_person is:plural is:feminine is:accusative
-ne	 po:pronoun is:3rd_person is:plural is:feminine is:dative
+ne	 po:pronoun is:3rd_person is:plural is:masculine is:accusative
 ne	 po:pronoun is:3rd_person is:plural is:neuter is:accusative
-ne	 po:pronoun is:3rd_person is:plural is:neuter is:dative
 neabsorbujúci
 neadekvátnosť/K po:noun is:feminine
 neaktívnosť/K po:noun is:feminine
@@ -70254,7 +70254,6 @@ nihilizovať/WN po:verb
 nich	 po:pronoun is:3rd_person is:plural is:genitive
 nich	 po:pronoun is:3rd_person is:plural is:locative
 nich	 po:pronoun is:3rd_person is:plural is:masculine is:accusative
-nich	 po:pronoun is:3rd_person is:plural is:neuter is:accusative
 nijak
 nijako
 nijakovsky
@@ -77193,6 +77192,7 @@ oňuchávať/XN po:verb
 ONV	 po:acronym
 oný
 ony	 po:pronoun is:3rd_person is:feminine is:plural
+ony	 po:pronoun is:3rd_person is:masculine is:plural
 ony	 po:pronoun is:3rd_person is:neuter is:plural
 oných
 onychalgia
@@ -126571,9 +126571,10 @@ T
 ť
 Ť
 ta
-tá
+tá	 po:pronoun is:nominative is:feminine is:singular
 TA	 po:acronym
 ťa	 po:pronoun is:2nd_person is:accusative
+ťa	 po:pronoun is:2nd_person is:genitive
 tab
 tabačiar/C po:noun is:masculine
 Tabačiareň
@@ -127349,7 +127350,7 @@ tatík
 tatko/c po:noun is:masculine
 Tatkovom
 tatky
-táto
+táto	 po:pronoun is:nominative is:feminine is:singular
 ťato
 tato/c po:noun is:masculine
 tátohľa
@@ -127651,9 +127652,13 @@ teiňovať/WN po:verb
 teínový/YN po:adjective
 teint
 teizmus/B po:noun is:masculine
-tej
+tej	 po:pronoun is:dative is:feminine is:singular
+tej	 po:pronoun is:genitive is:feminine is:singular
+tej	 po:pronoun is:locative is:feminine is:singular
 Teja
-tejto	 po:pronoun is:genitive
+tejto	 po:pronoun is:dative is:feminine is:singular
+tejto	 po:pronoun is:genitive is:feminine is:singular
+tejto	 po:pronoun is:locative is:feminine is:singular
 tejže
 tekajúce
 tekaný/YN po:adjective
@@ -127938,6 +127943,7 @@ Temža/U po:noun is:feminine
 Temží
 temžský/YN po:adjective
 tén
+ten	 po:pronoun is:accusative is:masculine is:singular
 ten	 po:pronoun is:nominative is:masculine is:singular
 tenacita
 tenalgia
@@ -128001,7 +128007,8 @@ tenší/PF po:adjective
 tent
 tentam
 tentamen
-tento
+tento	 po:pronoun is:accusative is:masculine is:singular
+tento	 po:pronoun is:nominative is:masculine is:singular
 tentohľa
 tentokrát
 tentoraz
@@ -128719,7 +128726,7 @@ tchor/L po:noun is:masculine
 tchori
 tchoria
 tchorov/Y po:adjective
-tí
+tí	 po:pronoun is:nominative is:masculine is:plural
 ti	 po:pronoun is:2nd_person is:dative
 tiahel
 tiahlo/M po:noun is:neuter
@@ -128776,7 +128783,8 @@ Tiby
 ticián
 tidli
 tidlikať/EN po:verb
-tie
+tie	 po:pronoun is:accusative is:plural
+tie	 po:pronoun is:nominative is:plural
 tiebreak/B po:noun is:masculine
 tiecť/RN po:verb
 tielko/M po:noun is:neuter
@@ -128810,7 +128818,8 @@ tiesnivo/N po:adverb
 tiesnivý/YN po:adjective
 tiesňový/YN po:adjective
 tiet
-tieto
+tieto	 po:pronoun is:accusative is:plural
+tieto	 po:pronoun is:nominative is:plural
 tiež
 tiežbratislavčan/c po:noun is:masculine
 tiežbratislavčanka/zZ po:noun is:feminine
@@ -129045,7 +129054,7 @@ titer
 titilácia/U po:noun is:feminine
 titlá
 titlať
-títo
+títo	 po:pronoun is:nominative is:masculine is:plural
 titon
 titrácia/U po:noun is:feminine
 titračný/YN po:adjective
@@ -129328,7 +129337,8 @@ tnkový/YN po:adjective
 TNT	 po:acronym
 tnú
 tnúc
-to
+to	 po:pronoun is:accusative is:neuter is:singular
+to	 po:pronoun is:nominative is:neuter is:singular
 toaleta/zZ po:noun is:feminine
 toaletár/C po:noun is:masculine
 toaletárka/zZ po:noun is:feminine
@@ -129385,13 +129395,19 @@ Togčan/c po:noun is:masculine
 Togčanov/Y po:adjective
 Togo/M po:noun is:neuter
 togský/YN po:adjective
-toho	 po:pronoun is:genitive
+toho	 po:pronoun is:accusative is:masculine is:singular
+toho	 po:pronoun is:genitive is:masculine is:singular
+toho	 po:pronoun is:genitive is:neuter is:singular
 tohoročne
 tohoročný/YN po:adjective
-tohoto
+tohoto	 po:pronoun is:accusative is:masculine is:singular
+tohoto	 po:pronoun is:genitive is:masculine is:singular
+tohoto	 po:pronoun is:genitive is:neuter is:singular
 tohotoročný/YN po:adjective
 tohože
-tohto
+tohto	 po:pronoun is:accusative is:masculine is:singular
+tohto	 po:pronoun is:genitive is:masculine is:singular
+tohto	 po:pronoun is:genitive is:neuter is:singular
 tohtoročne
 tohtoročný/Y po:adjective
 tohuvabohu
@@ -129476,7 +129492,8 @@ toluén/B po:noun is:masculine
 toluénový/YN po:adjective
 toluol/B po:noun is:masculine
 toluolový/YN po:adjective
-tom	 po:pronoun is:locative
+tom	 po:pronoun is:locative is:masculine is:singular
+tom	 po:pronoun is:locative is:neuter is:singular
 tomahavk/B po:noun is:masculine
 tomahawk
 Tomanová/Y po:noun is:feminine
@@ -129510,10 +129527,13 @@ tomogram
 tomsenolit
 Tomský/YN po:adjective
 tomsonit
-tomto	 po:pronoun is:locative
-tomu	 po:pronoun st:ten is:dative is:singular
+tomto	 po:pronoun is:locative is:masculine is:singular
+tomto	 po:pronoun is:locative is:neuter is:singular
+tomu	 po:pronoun st:ten is:dative is:masculine is:singular
+tomu	 po:pronoun st:ten is:dative is:neuter is:singular
 tomus/B po:noun is:masculine
-tomuto	 po:pronoun is:dative
+tomuto	 po:pronoun is:dative is:masculine is:singular
+tomuto	 po:pronoun is:dative is:neuter is:singular
 tomuže
 tomže
 ton
@@ -129797,19 +129817,20 @@ totemizmus/B po:noun is:masculine
 totemový/YN po:adjective
 totiž	 po:conjunction
 totižto	 po:conjunction
-toto
+toto	 po:pronoun is:accusative is:neuter is:singular
+toto	 po:pronoun is:nominative is:neuter is:singular
 totohľa
 totožne
 totožnosť/K po:noun is:feminine
 totožný/YN po:adjective
 totum
-tou
+tou	 po:pronoun is:instrumental is:feminine is:singular
 toulouský/Y po:adjective
 tounský/YN po:adjective
 tour
 tourmalet
 tournedos
-touto
+touto	 po:pronoun is:instrumental is:feminine is:singular
 touže
 tovar/B po:noun is:masculine
 továreň/D po:noun is:feminine
@@ -131894,6 +131915,7 @@ TT	 po:acronym
 TTY
 tu	 po:adverb
 tú	 po:interjection
+tú	 po:pronoun is:accusative is:feminine is:singular
 tu	 po:particle
 tu	 po:pronoun
 tuan
@@ -132294,7 +132316,7 @@ tutlať/TN po:verb
 ťuťmákov/Y po:adjective
 ťuťmavý/YN po:adjective
 tuto
-túto
+túto	 po:pronoun is:accusative is:feminine is:singular
 ťuťo
 tutohľa
 tútor/C po:noun is:masculine
@@ -132508,8 +132530,12 @@ tyfóm
 Týfu
 týfus/B po:noun is:masculine
 týfusový/YN po:adjective
-tých	 po:pronoun is:genitive
-týchto	 po:pronoun is:genitive
+tých	 po:pronoun is:accusative is:masculine is:plural
+tých	 po:pronoun is:genitive is:plural
+tých	 po:pronoun is:locative is:plural
+týchto	 po:pronoun is:accusative is:masculine is:plural
+týchto	 po:pronoun is:genitive is:plural
+týchto	 po:pronoun is:locative is:plural
 týchže
 tykadlo/M po:noun is:neuter
 tykajúcej
@@ -132530,12 +132556,15 @@ tylový/YN po:adjective
 tylóza
 tylozín
 tým	 po:conjunction
-tými
+tým	 po:pronoun is:dative is:plural
+tým	 po:pronoun is:instrumental is:masculine is:singular
+tým	 po:pronoun is:instrumental is:neuter is:singular
+tými	 po:pronoun is:instrumental is:plural
 tymián
 tymian/B po:noun is:masculine
 tymianový/YN po:adjective
 tymín
-týmito
+týmito	 po:pronoun is:instrumental is:plural
 týmiže
 tymol
 tymopatia
@@ -132547,7 +132576,9 @@ tympanon
 tympanoplastika/zZ po:noun is:feminine
 tympanotómia/U po:noun is:feminine
 tympanový/YN po:adjective
-týmto
+týmto	 po:pronoun is:dative is:plural
+týmto	 po:pronoun is:instrumental is:masculine is:singular
+týmto	 po:pronoun is:instrumental is:neuter is:singular
 týmus/B po:noun is:masculine
 týmuse
 týmusmi
