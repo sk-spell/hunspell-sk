@@ -1,4 +1,4 @@
-159178
+159194
 a	 po:conjunction
 á	 po:interjection
 Á	 po:interjection
@@ -18954,7 +18954,7 @@ dostihovisko/M po:noun is:neuter
 dostihový/YN po:adjective
 dostihy/Q
 dostižný/YN po:adjective
-dostratena
+dostratena	 po:adverb
 dostredivo/N po:adverb
 dostredivosť/K po:noun is:feminine
 dostredivý/YN po:adjective
@@ -42046,26 +42046,18 @@ klasik/c po:noun is:masculine
 klasika/zZ po:noun is:feminine
 klasikov/Y po:adjective
 klasiť/EN po:verb
-kláska
-kláskami
-kláskoch
-kláskom
-Kláskom
-kláskov
 kláskový/YN po:adjective
-klásku
-klásky
 klasmatocyt
 klasnatieť/XN po:verb
 klasnatý/YN po:adjective
 klások/B po:noun is:masculine
+klások/O po:noun is:masculine
 Klasove
 klasovitý/YN po:adjective
 klasový/YN po:adjective
-klast
 klásť/RN po:verb
-klaster
-klasterová
+klaster/J po:noun is:masculine
+klasterový/YN po:adjective
 klastické
 kláštor/B po:noun is:masculine
 kláštorisko/M po:noun is:neuter
@@ -63266,13 +63258,13 @@ naznačovaný/YN po:adjective
 naznačovať/WN po:verb
 naznačujúceho
 naznačujúci
-naznak
+naznak	 po:adverb
 náznak/B po:noun is:masculine
 náznakovite/N po:adverb
-náznakovito
+náznakovito	 po:adverb
 náznakovitosť/K po:noun is:feminine
 náznakovitý/YN po:adjective
-náznakovo
+náznakovo	 po:adverb
 náznakovosť/K po:noun is:feminine
 náznakový/YN po:adjective
 naznalosť/K po:noun is:feminine
@@ -113850,7 +113842,6 @@ skurvencov/Y po:adjective
 skurvenec/C po:noun is:masculine
 skurvený/YN po:adjective
 skurviť
-skus
 skúsene/YN po:adjective
 skúseno
 skúsenosť/K po:noun is:feminine
@@ -119393,11 +119384,11 @@ strategicky/N po:adverb
 strategický/YN po:adjective
 strategička/zZ po:noun is:feminine
 stratégov/Y po:adjective
-stratena
+stratena	st: dostratena po:adverb
 stratencov/Y po:adjective
 stratenec/C po:noun is:masculine
 stratenie/V po:noun is:neuter
-strateno
+strateno	po:adverb
 stratenosť/K po:noun is:feminine
 stratený/YN po:adjective
 stratifikácia/U po:noun is:feminine
@@ -126571,10 +126562,10 @@ T
 ť
 Ť
 ta
-tá	 po:pronoun is:nominative is:feminine is:singular
 TA	 po:acronym
 ťa	 po:pronoun is:2nd_person is:accusative
 ťa	 po:pronoun is:2nd_person is:genitive
+tá	 po:pronoun is:nominative is:feminine is:singular
 tab
 tabačiar/C po:noun is:masculine
 Tabačiareň
@@ -127350,8 +127341,8 @@ tatík
 tatko/c po:noun is:masculine
 Tatkovom
 tatky
-táto	 po:pronoun is:nominative is:feminine is:singular
 ťato
+táto	 po:pronoun is:nominative is:feminine is:singular
 tato/c po:noun is:masculine
 tátohľa
 tátoš/C po:noun is:masculine
@@ -128726,8 +128717,8 @@ tchor/L po:noun is:masculine
 tchori
 tchoria
 tchorov/Y po:adjective
-tí	 po:pronoun is:nominative is:masculine is:plural
 ti	 po:pronoun is:2nd_person is:dative
+tí	 po:pronoun is:nominative is:masculine is:plural
 tiahel
 tiahlo/M po:noun is:neuter
 tiahly/YN po:adjective
@@ -131915,9 +131906,9 @@ TT	 po:acronym
 TTY
 tu	 po:adverb
 tú	 po:interjection
-tú	 po:pronoun is:accusative is:feminine is:singular
 tu	 po:particle
 tu	 po:pronoun
+tú	 po:pronoun is:accusative is:feminine is:singular
 tuan
 túb
 tuba/zZ po:noun is:feminine
@@ -132316,8 +132307,8 @@ tutlať/TN po:verb
 ťuťmákov/Y po:adjective
 ťuťmavý/YN po:adjective
 tuto
-túto	 po:pronoun is:accusative is:feminine is:singular
 ťuťo
+túto	 po:pronoun is:accusative is:feminine is:singular
 tutohľa
 tútor/C po:noun is:masculine
 tútorka/zZ po:noun is:feminine
@@ -138662,14 +138653,11 @@ vientiansky/YN po:adjective
 Viera/z po:noun is:feminine
 viera/zZ po:noun is:feminine
 Vierka/zZ po:noun is:feminine
-vierohodne/YN po:adjective
+vierohodne/N po:adverb
 vierohodnosť/K po:noun is:feminine
 vierohodný/YN po:adjective
-vierolomca
-vierolomne/YN po:adjective
-vierolomníci
-vierolomník
-vierolomníkov
+vierolomne/N po:adverb
+vierolomník/C po:noun is:masculine
 vierolomnosť/K po:noun is:feminine
 vierolomný/YN po:adjective
 Vieroslava/zZ po:noun is:feminine
@@ -138682,12 +138670,11 @@ vierozvestcov/Y po:adjective
 vierozvestov/Y po:adjective
 vierozvestský/YN po:adjective
 vierozvetský/YN po:adjective
-vierst
+vierst	 st:versta po:noun is:feminine is: genitive is:plural
 vieska/zZ po:noun is:feminine
-viest
+viest	 st:vesta po:noun is:feminine is: genitive is:plural
 viesť/RN po:verb
 vieška/zZ po:noun is:feminine
-vietn
 Vietnam/B po:noun is:masculine
 Vietnamcov/Y po:adjective
 vietnamčina/zZ po:noun is:feminine
@@ -153374,16 +153361,14 @@ Zemplínčanov/Y po:adjective
 zemplínsky/YN po:adjective
 zemsky
 zemský/YN po:adjective
-zen
+zen/B po:noun is:masculine
 zenana
 zend
 zendavesta
-zene
 zenit/B po:noun is:masculine
 zenitmi
 zenitový/YN po:adjective
-Zenom
-zenu
+zenový/YN po:adjective
 zeolit
 zeolitom
 zeolitov
