@@ -95,6 +95,10 @@ PFX F Y 2     # predpona naj- pre 3 stupeň prídavných mien
 PFX F   0           naj/s      . tp:superlative
 PFX F   0           najne/s    . tp:superaltive tp:negation
 
+PFX x Y 2     # predpona naj- pri slovách, ktoré sú 2. stupňom už v základe (bez CIRCUMFIX)
+PFX x   0           naj        . tp:superlative
+PFX x   0           najne      . tp:superlative tp:negation
+
 SFX z Y 7     # vzor žena jednotné číslo
 SFX z   a           y          a is:genitive
 SFX z   a           e          [^euo]a is:dative
