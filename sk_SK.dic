@@ -17575,7 +17575,7 @@ dogúľať/XN po:verb
 doguľata
 dohad/B po:noun is:masculine
 dohádal
-dohádať
+dohádať/XN po:verb
 dohadovanie/VN po:noun is:neuter
 dohadovaný/YN po:adjective
 dohadovať/WN po:verb
@@ -61180,7 +61180,7 @@ namáhavosť/K po:noun is:feminine
 namáhavý/YN po:adjective
 namakám
 namakaní
-namakať
+namakať/EN po:verb
 namal
 namala
 namále
@@ -62921,7 +62921,7 @@ náv
 náva
 navábiť/XN po:verb
 navaď
-navadiť
+navadiť/EN po:verb
 navádzací/I po:adjective
 navádzač
 navádzačoch
@@ -63325,7 +63325,7 @@ nazrieť/XN po:verb
 nazrúc
 nazuli
 nazúrený/YN po:adjective
-nazúriť
+nazúriť/XN po:verb
 nazúva
 nazvane
 nazvanie/V po:noun is:neuter
@@ -87759,7 +87759,7 @@ pohryzol
 pohrýzť/RN po:verb
 pohubil
 pohubiť
-pohuckať
+pohuckať/EN po:verb
 pohuľanka/zZ po:noun is:feminine
 pohundrať/TN po:verb
 pohundrávať/XN po:verb
@@ -90296,7 +90296,7 @@ popolcový/YN po:adjective
 popolček/B po:noun is:masculine
 popolčekový/YN po:adjective
 popolec/J po:noun is:masculine
-popolievať
+popolievať/XN po:verb
 popolkavo
 popolná
 popolnica/U po:noun is:feminine
@@ -91405,7 +91405,7 @@ pospájanie/V po:noun is:neuter
 pospájaný/YN po:adjective
 pospájať/XN po:verb
 pospať/RN po:verb st:spať
-pospávať
+pospávať/XN po:verb
 pospevovanie/VN po:noun is:neuter
 pospevovať/WN po:verb
 pospi
@@ -93217,7 +93217,7 @@ pozitívny/YN po:adjective
 pozitívum/M po:noun is:neuter
 pozitrón/B po:noun is:masculine
 pozitrónový/YN po:adjective
-pozívať
+pozívať/XN po:verb
 pozlácať
 pozlacovač/C po:noun is:masculine
 pozlacovačka/zZ po:noun is:feminine
@@ -97457,7 +97457,7 @@ preštverať
 preštylizovať/WN po:verb
 prešúchať
 prešuchnúť/WN po:verb
-prešumieť
+prešumieť/RN po:verb
 prešustrovanie/VN po:noun is:neuter
 prešustrovaný/YN po:adjective
 prešustrovať/WN po:verb
@@ -98072,8 +98072,8 @@ prezimovať/WN po:verb
 prezimujúca
 prezimujúce
 prezimujúci
-prezimúvať
-prezívať
+prezimúvať/XN po:verb
+prezívať/XN po:verb
 prézle
 prezlečenie/V po:noun is:neuter
 prezlečený/YN po:adjective
@@ -100416,7 +100416,7 @@ priviazať/TN po:verb
 priviazať/XN po:verb
 priviažuc
 prividel
-prividieť
+prividieť/RN po:verb
 privieranie/V po:noun is:neuter
 privierať/XN po:verb
 priviesť/RN po:verb
@@ -106810,7 +106810,7 @@ rozkladne/YN po:adjective
 rozkladný/YN po:adjective
 rozkladový/YN po:adjective
 rozklásť
-rozklátiť
+rozklátiť/XN po:verb
 rozklenúť
 rozklepanie/V po:noun is:neuter
 rozklepaný/YN po:adjective
@@ -109486,7 +109486,7 @@ rýpanie/V po:noun is:neuter
 rýpaný/YN po:adjective
 rýpať/TN po:verb
 rýpava
-rýpnuť
+rýpnuť/WN po:verb
 rypnúť/WN po:verb
 rypnutie/V po:noun is:neuter
 rypný/YN po:adjective
@@ -112222,7 +112222,7 @@ schôdzovať/WN po:verb
 schôdzový/YN po:adjective
 schradli
 schradne
-schradnúť
+schradnúť/WN po:verb
 schráni
 schrániť
 schránka/zZ po:noun is:feminine
@@ -135580,7 +135580,7 @@ ustavia
 ustavične/YN po:adjective
 ustavičný/YN po:adjective
 ustavili
-ustaviť
+ustaviť/EN po:verb
 ústavne/YN po:adjective
 ústavno
 ústavnoprávny/YN po:adjective
@@ -139743,7 +139743,7 @@ vlúp
 vlúpal
 vlúpala
 vlúpanie/V po:noun is:neuter
-vlúpať
+vlúpať/TN po:verb
 vlys/B po:noun is:masculine
 vlysok
 vlysový/YN po:adjective
@@ -140491,7 +140491,7 @@ vônička/zZ po:noun is:feminine
 VP	 po:acronym
 vpád/B po:noun is:masculine
 vpadajú
-vpadať
+vpadať/EN po:verb
 vpadávalo
 vpadnúť/WN po:verb
 vpadnutie/V po:noun is:neuter
@@ -150210,7 +150210,7 @@ zaparovať/WN po:verb
 zaparte
 zápas/B po:noun is:masculine
 zapásaný/YN po:adjective
-zapásať
+zapásať/XN po:verb
 zápasenie/V po:noun is:neuter
 zápasiaca
 zápasiace
@@ -150639,7 +150639,7 @@ zarábaný/YN po:adjective
 zarábať/XN po:verb
 zarácu
 zarácuc
-zaráčiť
+zaráčiť/XN po:verb
 zaradene
 zaradenie/V po:noun is:neuter
 zaradený/YN po:adjective
