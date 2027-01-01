@@ -41456,28 +41456,42 @@ kazuár/C po:noun is:masculine
 kazuárov/Y po:adjective
 kazuistika/zZ po:noun is:feminine
 kazula
-každá	po:pronoun is:feminine
-každé	po:pronoun is:neuter
-každého	 st:každý po:pronoun
-každej	 st:každý po:pronoun
-každému	 st:každý po:pronoun
-každí	 st:každý po:pronoun
+každá	 po:pronoun is:nominative is:feminine is:singular
+každé	 po:pronoun is:accusative is:neuter is:singular
+každé	 po:pronoun is:accusative is:plural
+každé	 po:pronoun is:nominative is:neuter is:singular
+každé	 po:pronoun is:nominative is:plural
+každého	 st:každý po:pronoun is:accusative is:masculine is:singular
+každého	 st:každý po:pronoun is:genitive is:masculine is:singular
+každého	 st:každý po:pronoun is:genitive is:neuter is:singular
+každej	 st:každý po:pronoun is:dative is:feminine is:singular
+každej	 st:každý po:pronoun is:genitive is:feminine is:singular
+každej	 st:každý po:pronoun is:locative is:feminine is:singular
+každému	 st:každý po:pronoun is:dative is:masculine is:singular
+každému	 st:každý po:pronoun is:dative is:neuter is:singular
+každí	 st:každý po:pronoun is:nominative is:masculine is:plural
 každodenne	 po:adverb
 každodennosť/K po:noun is:feminine
 každodenný/YN po:adjective
-každom	 st:každý po:pronoun
+každom	 st:každý po:pronoun is:locative is:masculine is:singular
+každom	 st:každý po:pronoun is:locative is:neuter is:singular
 každomesačného
 každopádne/YN po:adjective
 každoročne	 po:adverb
 každoročný/YN po:adjective
-každou	 st:každý po:pronoun
-každú	 st:každý po:pronoun
+každou	 st:každý po:pronoun is:instrumental is:feminine is:singular
+každú	 st:každý po:pronoun is:accusative is:feminine is:singular
 každučičký/YN po:adjective
 každučký/YN po:adjective
-každý	po:pronoun is:masculine
-každých	 st:každý po:pronoun
-každým	 st:každý po:pronoun
-každými	 st:každý po:pronoun
+každý	 po:pronoun is:accusative is:masculine is:singular
+každý	 po:pronoun is:nominative is:masculine is:singular
+každých	 st:každý po:pronoun is:accusative is:masculine is:plural
+každých	 st:každý po:pronoun is:genitive is:plural
+každých	 st:každý po:pronoun is:locative is:plural
+každým	 st:každý po:pronoun is:dative is:plural
+každým	 st:každý po:pronoun is:instrumental is:masculine is:singular
+každým	 st:každý po:pronoun is:instrumental is:neuter is:singular
+každými	 st:každý po:pronoun is:instrumental is:plural
 Kažimír/c po:noun is:masculine
 kB	 po:acronym st:kilobajt
 KB	 po:acronym st:kilobajt
@@ -77077,7 +77091,7 @@ omývaný/YN po:adjective
 omývať/XN po:verb
 oň
 on	 po:pronoun is:3rd_person is:masculine
-oná
+oná	 po:pronoun is:nominative is:feminine is:singular
 ona	 po:pronoun is:3rd_person is:feminine
 onačenie/V po:noun is:neuter
 onačený/YN po:adjective
@@ -77131,20 +77145,27 @@ ondulačný/YN po:adjective
 ondulovačka/zZ po:noun is:feminine
 ondulovať/WN po:verb
 one
-oné
+oné	 po:pronoun is:accusative is:plural
+oné	 po:pronoun is:nominative is:plural
 onedlho
 onehdajší/PF po:adjective
 onehdy
-oného
+oného	 po:pronoun is:accusative is:masculine is:singular
+oného	 po:pronoun is:genitive is:masculine is:singular
+oného	 po:pronoun is:genitive is:neuter is:singular
 oneiromancia/U po:noun is:feminine
-onej
+onej	 po:pronoun is:dative is:feminine is:singular
+onej	 po:pronoun is:genitive is:feminine is:singular
+onej	 po:pronoun is:locative is:feminine is:singular
 onemený/YN po:adjective
 onemieť/XN po:verb
 onemievať/XN po:verb
 onemocnenie/V po:noun is:neuter
 onemocnieť/XN po:verb
-onému
-onen
+onému	 po:pronoun is:dative is:masculine is:singular
+onému	 po:pronoun is:dative is:neuter is:singular
+onen	 po:pronoun is:accusative is:masculine is:singular
+onen	 po:pronoun is:nominative is:masculine is:singular
 onerozita
 onerózny/YN po:adjective
 oneskor
@@ -77164,7 +77185,7 @@ oneskorujúci
 onezdravieť/XN po:verb
 oňho
 onchocerkóza
-oní
+oní	 po:pronoun is:nominative is:masculine is:plural
 oni	 po:pronoun is:3rd_person is:plural
 onikať/EN po:verb
 oniománia
@@ -77178,8 +77199,13 @@ onkologička/zZ po:noun is:feminine
 onkológov/Y po:adjective
 online
 ono	 po:pronoun is:3rd_person is:neuter
-onoho
-onom
+ono	 po:pronoun is:accusative is:neuter is:singular
+ono	 po:pronoun is:nominative is:neuter is:singular
+onoho	 po:pronoun is:accusative is:masculine is:singular
+onoho	 po:pronoun is:genitive is:masculine is:singular
+onoho	 po:pronoun is:genitive is:neuter is:singular
+onom	 po:pronoun is:locative is:masculine is:singular
+onom	 po:pronoun is:locative is:neuter is:singular
 onomastický/YN po:adjective
 onomastika/zZ po:noun is:feminine
 onomastikon
@@ -77191,8 +77217,9 @@ onomatopojach
 onomatopojam
 onomatopojí
 onomaziológia
-onomu
-onou
+onomu	 po:pronoun is:dative is:masculine is:singular
+onomu	 po:pronoun is:dative is:neuter is:singular
+onou	 po:pronoun is:instrumental is:feminine is:singular
 onô
 ontário
 ontogenetický/YN po:adjective
@@ -77201,7 +77228,7 @@ ontogénia
 ontológia/U po:noun is:feminine
 ontologicky
 ontologický/YN po:adjective
-onú
+onú	 po:pronoun is:accusative is:feminine is:singular
 onúc
 onuca/U po:noun is:feminine
 onucka/zZ po:noun is:feminine
@@ -77213,15 +77240,19 @@ oný
 ony	 po:pronoun is:3rd_person is:feminine is:plural
 ony	 po:pronoun is:3rd_person is:masculine is:plural
 ony	 po:pronoun is:3rd_person is:neuter is:plural
-oných
+oných	 po:pronoun is:accusative is:masculine is:plural
+oných	 po:pronoun is:genitive is:plural
+oných	 po:pronoun is:locative is:plural
 onychalgia
 onychektómia/U po:noun is:feminine
 onychia
 onychofágia
 onychomykóza
 onychóza
-oným
-onými
+oným	 po:pronoun is:dative is:plural
+oným	 po:pronoun is:instrumental is:masculine is:singular
+oným	 po:pronoun is:instrumental is:neuter is:singular
+onými	 po:pronoun is:instrumental is:plural
 ónyx/B po:noun is:masculine
 ónyxový/YN po:adjective
 OO	 po:acronym
@@ -126883,20 +126914,29 @@ tak	 po:conjunction
 taka/zZ po:noun is:feminine
 tákať/EN po:verb
 tákať/XN po:verb
-takáto
-takéhoto
-takejto
+takáto	 po:pronoun is:nominative is:feminine is:singular
+takéhoto	 po:pronoun is:accusative is:masculine is:singular
+takéhoto	 po:pronoun is:genitive is:masculine is:singular
+takéhoto	 po:pronoun is:genitive is:neuter is:singular
+takejto	 po:pronoun is:dative is:feminine is:singular
+takejto	 po:pronoun is:genitive is:feminine is:singular
+takejto	 po:pronoun is:locative is:feminine is:singular
 takeláž
-takémuto
+takémuto	 po:pronoun is:dative is:masculine is:singular
+takémuto	 po:pronoun is:dative is:neuter is:singular
 takeover/B po:noun is:masculine
-takéto
+takéto	 po:pronoun is:accusative is:neuter is:singular
+takéto	 po:pronoun is:accusative is:plural
+takéto	 po:pronoun is:nominative is:neuter is:singular
+takéto	 po:pronoun is:nominative is:plural
 takhľa
 takisto
-takíto
+takíto	 po:pronoun is:nominative is:masculine is:plural
 taklid
 takmer
-takomto
-takouto
+takomto	 po:pronoun is:locative is:masculine is:singular
+takomto	 po:pronoun is:locative is:neuter is:singular
+takouto	 po:pronoun is:instrumental is:feminine is:singular
 takpovediac
 takrečeno
 takt/B po:noun is:masculine
@@ -126923,13 +126963,18 @@ taktovaný/YN po:adjective
 taktovať/WN po:verb
 taktovka/zZ po:noun is:feminine
 taktový/YN po:adjective
-takúto
+takúto	 po:pronoun is:accusative is:feminine is:singular
 taký/YN po:adjective
-takýchto
-takýmito
-takýmto
+takýchto	 po:pronoun is:accusative is:masculine is:plural
+takýchto	 po:pronoun is:genitive is:plural
+takýchto	 po:pronoun is:locative is:plural
+takýmito	 po:pronoun is:instrumental is:plural
+takýmto	 po:pronoun is:dative is:plural
+takýmto	 po:pronoun is:instrumental is:masculine is:singular
+takýmto	 po:pronoun is:instrumental is:neuter is:singular
 takyr
-takýto
+takýto	 po:pronoun is:accusative is:masculine is:singular
+takýto	 po:pronoun is:nominative is:masculine is:singular
 takzvane/YN po:adjective
 takzvaný/YN po:adjective
 takže
@@ -127044,24 +127089,37 @@ tamponáda
 tampónovanie/VN po:noun is:neuter
 tampónovať/WN po:verb
 tampónový/YN po:adjective
-tamtá
+tamtá	 po:pronoun is:nominative is:feminine is:singular
 tamtam/B po:noun is:masculine
 tamtan
-tamtej
-tamten
-tamtí
-tamtie
+tamtej	 po:pronoun is:dative is:feminine is:singular
+tamtej	 po:pronoun is:genitive is:feminine is:singular
+tamtej	 po:pronoun is:locative is:feminine is:singular
+tamten	 po:pronoun is:accusative is:masculine is:singular
+tamten	 po:pronoun is:nominative is:masculine is:singular
+tamtí	 po:pronoun is:nominative is:masculine is:plural
+tamtie	 po:pronoun is:accusative is:plural
+tamtie	 po:pronoun is:nominative is:plural
 tamtiež
-tamto
+tamto	 po:pronoun is:accusative is:neuter is:singular
+tamto	 po:pronoun is:nominative is:neuter is:singular
 tamtohľa
-tamtoho
-tamtom
-tamtomu
-tamtou
-tamtú
-tamtých
-tamtým
-tamtými
+tamtoho	 po:pronoun is:accusative is:masculine is:singular
+tamtoho	 po:pronoun is:genitive is:masculine is:singular
+tamtoho	 po:pronoun is:genitive is:neuter is:singular
+tamtom	 po:pronoun is:locative is:masculine is:singular
+tamtom	 po:pronoun is:locative is:neuter is:singular
+tamtomu	 po:pronoun is:dative is:masculine is:singular
+tamtomu	 po:pronoun is:dative is:neuter is:singular
+tamtou	 po:pronoun is:instrumental is:feminine is:singular
+tamtú	 po:pronoun is:accusative is:feminine is:singular
+tamtých	 po:pronoun is:accusative is:masculine is:plural
+tamtých	 po:pronoun is:genitive is:plural
+tamtých	 po:pronoun is:locative is:plural
+tamtým	 po:pronoun is:dative is:plural
+tamtým	 po:pronoun is:instrumental is:masculine is:singular
+tamtým	 po:pronoun is:instrumental is:neuter is:singular
+tamtými	 po:pronoun is:instrumental is:plural
 tamže
 tan
 tana
@@ -141272,7 +141330,7 @@ všestranne/YN po:adjective
 všestrannosť/K po:noun is:feminine
 všestranný/YN po:adjective
 všesvet
-všetci
+všetci	 po:pronoun is:nominative is:masculine is:plural
 všetcí
 všetečiť
 všetečka/zZ po:noun is:feminine
@@ -141284,26 +141342,32 @@ všetečníkov/Y po:adjective
 všetečniť
 všetečnosť/K po:noun is:feminine
 všetečný/YN po:adjective
-všetkého	 po:pronoun is:genitive is:masculine
-všetkého	 po:pronoun is:genitive is:neuter
-všetkej	 po:pronoun is:dative is:feminine
-všetkej	 po:pronoun is:genitive is:feminine
-všetkej	 po:pronoun is:locative is:feminine
-všetkému	 po:pronoun is:dative is:masculine
-všetkému	 po:pronoun is:dative is:neuter
+všetka	 po:pronoun is:nominative is:feminine is:singular
+všetkého	 po:pronoun is:genitive is:masculine is:singular
+všetkého	 po:pronoun is:genitive is:neuter is:singular
+všetkej	 po:pronoun is:dative is:feminine is:singular
+všetkej	 po:pronoun is:genitive is:feminine is:singular
+všetkej	 po:pronoun is:locative is:feminine is:singular
+všetkému	 po:pronoun is:dative is:masculine is:singular
+všetkému	 po:pronoun is:dative is:neuter is:singular
 všetko/M po:noun is:neuter
-všetkou	 po:pronoun is:instrumental is:feminine
-všetky	 po:pronoun is:accusative is:feminine
-všetky	 po:pronoun is:accusative is:plural is:feminine
-všetky	 po:pronoun is:accusative is:plural is:neuter
-všetky	 po:pronoun is:nominative is:plural is:feminine
-všetky	 po:pronoun is:nominative is:plural is:neuter
-všetkých	 po:pronoun is:genitive
-všetkým	 po:pronoun is:dative is:masculine
-všetkým	 po:pronoun is:dative is:neuter
-všetkým	 po:pronoun is:instrumental is:plural
+všetko	 po:pronoun is:accusative is:neuter is:singular
+všetko	 po:pronoun is:nominative is:neuter is:singular
+všetkom	 po:pronoun is:locative is:masculine is:singular
+všetkom	 po:pronoun is:locative is:neuter is:singular
+všetkou	 po:pronoun is:instrumental is:feminine is:singular
+všetku	 po:pronoun is:accusative is:feminine is:singular
+všetky	 po:pronoun is:accusative is:plural
+všetky	 po:pronoun is:nominative is:plural
+všetkých	 po:pronoun is:accusative is:masculine is:plural
+všetkých	 po:pronoun is:genitive is:plural
+všetkých	 po:pronoun is:locative is:plural
+všetkým	 po:pronoun is:dative is:plural
+všetkým	 po:pronoun is:instrumental is:masculine is:singular
+všetkým	 po:pronoun is:instrumental is:neuter is:singular
 všetkými	 po:pronoun is:instrumental is:plural
-všetok	 po:pronoun is:nominative is:masculine
+všetok	 po:pronoun is:accusative is:masculine is:singular
+všetok	 po:pronoun is:nominative is:masculine is:singular
 všetučko/N po:adverb
 všetučký/Y po:adjective
 všeumelcov/Y po:adjective
