@@ -57681,21 +57681,30 @@ Mochov
 mochovský/YN po:adjective
 moira
 moiré
-moja
-moje
-mojej
-moji
-mojich
-mojim
-mojím
-mojimi
+moja	 po:pronoun is:nominative is:feminine is:singular
+moje	 po:pronoun is:accusative is:neuter is:singular
+moje	 po:pronoun is:accusative is:plural
+moje	 po:pronoun is:nominative is:neuter is:singular
+moje	 po:pronoun is:nominative is:plural
+mojej	 po:pronoun is:dative is:feminine is:singular
+mojej	 po:pronoun is:genitive is:feminine is:singular
+mojej	 po:pronoun is:locative is:feminine is:singular
+moji	 po:pronoun is:nominative is:masculine is:plural
+mojich	 po:pronoun is:accusative is:masculine is:plural
+mojich	 po:pronoun is:genitive is:plural
+mojich	 po:pronoun is:locative is:plural
+mojim	 po:pronoun is:dative is:plural
+mojím	 po:pronoun is:instrumental is:masculine is:singular
+mojím	 po:pronoun is:instrumental is:neuter is:singular
+mojimi	 po:pronoun is:instrumental is:plural
 mojkať/EN po:verb
 Mojmír/c po:noun is:masculine
 Mojmírov/Y po:adjective
 Mojmírová/Y po:adjective
 mojmírovský/Y po:adjective
-mojom
-mojou
+mojom	 po:pronoun is:locative is:masculine is:singular
+mojom	 po:pronoun is:locative is:neuter is:singular
+mojou	 po:pronoun is:instrumental is:feminine is:singular
 Mojš
 Mojša
 Mojše
@@ -57703,7 +57712,7 @@ Mojši
 Mojšom
 Mojšu
 Mojtín
-moju
+moju	 po:pronoun is:accusative is:feminine is:singular
 Mojzesova
 Mojzesove
 Mojzesovo
@@ -58471,9 +58480,13 @@ možnosť/KN po:noun is:feminine
 možnože
 možný/YN po:adjective
 môcť/RN po:verb
-môj
-môjho
-môjmu
+môj	 po:pronoun is:accusative is:masculine is:singular
+môj	 po:pronoun is:nominative is:masculine is:singular
+môjho	 po:pronoun is:accusative is:masculine is:singular
+môjho	 po:pronoun is:genitive is:masculine is:singular
+môjho	 po:pronoun is:genitive is:neuter is:singular
+môjmu	 po:pronoun is:dative is:masculine is:singular
+môjmu	 po:pronoun is:dative is:neuter is:singular
 môľ
 Môlča
 Môlči
@@ -62561,12 +62574,18 @@ nasýtený/YN po:adjective
 nasýtiť/XN po:verb
 násytný/YN po:adjective
 Naš
-náš
-naša
-naše
+náš	 po:pronoun is:accusative is:masculine is:singular
+náš	 po:pronoun is:nominative is:masculine is:singular
+naša	 po:pronoun is:nominative is:feminine is:singular
+naše	 po:pronoun is:accusative is:neuter is:singular
+naše	 po:pronoun is:accusative is:plural
+naše	 po:pronoun is:nominative is:neuter is:singular
+naše	 po:pronoun is:nominative is:plural
 našedivastý/YN po:adjective
 našedivelý/YN po:adjective
-našej
+našej	 po:pronoun is:dative is:feminine is:singular
+našej	 po:pronoun is:genitive is:feminine is:singular
+našej	 po:pronoun is:locative is:feminine is:singular
 našepkaní
 našepkať/EN po:verb
 našepkávač/C po:noun is:masculine
@@ -62577,13 +62596,19 @@ našepnúť
 našetrenie/V po:noun is:neuter
 našetrený/YN po:adjective
 našetriť/EN po:verb
-nášho
+nášho	 po:pronoun is:accusative is:masculine is:singular
+nášho	 po:pronoun is:genitive is:masculine is:singular
+nášho	 po:pronoun is:genitive is:neuter is:singular
 naší
-našich
+naši	 po:pronoun is:nominative is:masculine is:plural
+našich	 po:pronoun is:accusative is:masculine is:plural
+našich	 po:pronoun is:genitive is:plural
+našich	 po:pronoun is:locative is:plural
 našili
-našim
-naším
-našimi
+našim	 po:pronoun is:dative is:plural
+naším	 po:pronoun is:instrumental is:masculine is:singular
+naším	 po:pronoun is:instrumental is:neuter is:singular
+našimi	 po:pronoun is:instrumental is:plural
 našincov/Y po:adjective
 našinec/C po:noun is:masculine
 naširoko
@@ -62607,8 +62632,10 @@ našliapaný/YN po:adjective
 našliapať
 našliapnuť/WN po:verb
 našliapnutý/YN po:adjective
-nášmu	 po:pronoun is:dative is:masculine is:neuter is:singular
-našom	 po:pronoun is:locative is:masculine is:neuter is:singular
+nášmu	 po:pronoun is:dative is:masculine is:singular
+nášmu	 po:pronoun is:dative is:neuter is:singular
+našom	 po:pronoun is:locative is:masculine is:singular
+našom	 po:pronoun is:locative is:neuter is:singular
 našou	 po:pronoun is:instrumental is:feminine is:singular
 našponovať/WN po:verb
 našpor
@@ -62654,7 +62681,7 @@ naštvi
 naštvime
 naštvite
 naštylizovať/WN po:verb
-našu
+našu	 po:pronoun is:accusative is:feminine is:singular
 našuchor
 našuchorený/YN po:adjective
 našuchoriť/EN po:verb
@@ -110661,6 +110688,7 @@ seansa/zZ po:noun is:feminine
 SEATO	 po:acronym
 SEB	 po:acronym
 seba	 po:pronoun is:accusative
+seba	 po:pronoun is:genitive
 sebabičovanie/VN po:noun is:neuter
 sebacity
 sebadisciplína/zZ po:noun is:feminine
@@ -110758,6 +110786,7 @@ sebazničujúci
 sebazodpovedne
 sebcov/Y po:adjective
 sebe	 po:pronoun is:dative
+sebe	 po:pronoun is:locative
 sebec/C po:noun is:masculine
 sebeckosť/K po:noun is:feminine
 sebecky/N po:adverb
@@ -110776,7 +110805,7 @@ sebevrah/c po:noun is:masculine
 sebevrahov/Y po:adjective
 sebezáchovná
 seborea
-sebou
+sebou	 po:pronoun is:instrumental
 Sebu
 sec
 secco
@@ -121752,31 +121781,47 @@ svodínskej
 Svodov
 Svodove
 svoj/N
+svoj	 po:pronoun is:accusative is:masculine is:singular
+svoj	 po:pronoun is:nominative is:masculine is:singular
 svoja/N
+svoja	 po:pronoun is:nominative is:feminine is:singular
 svojbytne/YN po:adjective
 svojbytnosť/K po:noun is:feminine
 svojbytný/YN po:adjective
 svoje/N
-svojej	 po:pronoun is:genitive
+svoje	 po:pronoun is:accusative is:neuter is:singular
+svoje	 po:pronoun is:accusative is:plural
+svoje	 po:pronoun is:nominative is:neuter is:singular
+svoje	 po:pronoun is:nominative is:plural
+svojej	 po:pronoun is:dative is:feminine is:singular
+svojej	 po:pronoun is:genitive is:feminine is:singular
+svojej	 po:pronoun is:locative is:feminine is:singular
 svojeť/D po:noun is:feminine
 svojhlavec
 svojhlavo/N po:adverb
 svojhlavosť/K po:noun is:feminine
 svojhlavý/YN po:adjective
-svojho
-svoji
+svojho	 po:pronoun is:accusative is:masculine is:singular
+svojho	 po:pronoun is:genitive is:masculine is:singular
+svojho	 po:pronoun is:genitive is:neuter is:singular
+svoji	 po:pronoun is:nominative is:masculine is:plural
 svojí
-svojich
-svojim
-svojím
-svojimi
+svojich	 po:pronoun is:accusative is:masculine is:plural
+svojich	 po:pronoun is:genitive is:plural
+svojich	 po:pronoun is:locative is:plural
+svojim	 po:pronoun is:dative is:plural
+svojím	 po:pronoun is:instrumental is:masculine is:singular
+svojím	 po:pronoun is:instrumental is:neuter is:singular
+svojimi	 po:pronoun is:instrumental is:plural
 svojina
 svojiť
 svojmocný/YN po:adjective
-svojmu
+svojmu	 po:pronoun is:dative is:masculine is:singular
+svojmu	 po:pronoun is:dative is:neuter is:singular
 svojo
-svojom	 po:pronoun is:locative
-svojou
+svojom	 po:pronoun is:locative is:masculine is:singular
+svojom	 po:pronoun is:locative is:neuter is:singular
+svojou	 po:pronoun is:instrumental is:feminine is:singular
 svojpomoc/K po:noun is:feminine
 svojpomocne/YN po:adjective
 svojpomocný/YN po:adjective
@@ -121791,7 +121836,7 @@ svojskosť/K po:noun is:feminine
 svojsky
 svojský/YN po:adjective
 svojstvo/M po:noun is:neuter
-svoju
+svoju	 po:pronoun is:accusative is:feminine is:singular
 svojvoľne/YN po:adjective
 svojvoľnica/U po:noun is:feminine
 svojvoľník/C po:noun is:masculine
@@ -132408,21 +132453,34 @@ tvíd/B po:noun is:masculine
 tvídový/YN po:adjective
 tvil
 tviliský/YN po:adjective
-tvoj
-tvoja
-tvoje
-tvojej
-tvojho
-tvoji
-tvojich
-tvojim
-tvojím
-tvojimi
-tvojmu
+tvoj	 po:pronoun is:accusative is:masculine is:singular
+tvoj	 po:pronoun is:nominative is:masculine is:singular
+tvoja	 po:pronoun is:nominative is:feminine is:singular
+tvoje	 po:pronoun is:accusative is:neuter is:singular
+tvoje	 po:pronoun is:accusative is:plural
+tvoje	 po:pronoun is:nominative is:neuter is:singular
+tvoje	 po:pronoun is:nominative is:plural
+tvojej	 po:pronoun is:dative is:feminine is:singular
+tvojej	 po:pronoun is:genitive is:feminine is:singular
+tvojej	 po:pronoun is:locative is:feminine is:singular
+tvojho	 po:pronoun is:accusative is:masculine is:singular
+tvojho	 po:pronoun is:genitive is:masculine is:singular
+tvojho	 po:pronoun is:genitive is:neuter is:singular
+tvoji	 po:pronoun is:nominative is:masculine is:plural
+tvojich	 po:pronoun is:accusative is:masculine is:plural
+tvojich	 po:pronoun is:genitive is:plural
+tvojich	 po:pronoun is:locative is:plural
+tvojim	 po:pronoun is:dative is:plural
+tvojím	 po:pronoun is:instrumental is:masculine is:singular
+tvojím	 po:pronoun is:instrumental is:neuter is:singular
+tvojimi	 po:pronoun is:instrumental is:plural
+tvojmu	 po:pronoun is:dative is:masculine is:singular
+tvojmu	 po:pronoun is:dative is:neuter is:singular
 tvojo
-tvojom
-tvojou
-tvoju
+tvojom	 po:pronoun is:locative is:masculine is:singular
+tvojom	 po:pronoun is:locative is:neuter is:singular
+tvojou	 po:pronoun is:instrumental is:feminine is:singular
+tvoju	 po:pronoun is:accusative is:feminine is:singular
 tvor/B po:noun is:masculine
 tvorba/zZ po:noun is:feminine
 tvorca/H po:noun is:masculine
@@ -137120,27 +137178,40 @@ Vasilov/Y po:adjective
 Vasiľov/Y po:adjective
 vaskulárny/YN po:adjective
 vaskulózny/YN po:adjective
-váš
-vaša
-vaše
+váš	 po:pronoun is:accusative is:masculine is:singular
+váš	 po:pronoun is:nominative is:masculine is:singular
+vaša	 po:pronoun is:nominative is:feminine is:singular
+vaše	 po:pronoun is:accusative is:neuter is:singular
+vaše	 po:pronoun is:accusative is:plural
+vaše	 po:pronoun is:nominative is:neuter is:singular
+vaše	 po:pronoun is:nominative is:plural
 vašeho
-vašej
+vašej	 po:pronoun is:dative is:feminine is:singular
+vašej	 po:pronoun is:genitive is:feminine is:singular
+vašej	 po:pronoun is:locative is:feminine is:singular
 vašemu
 vášeň/D po:noun is:feminine
-vášho
-vaši
-vašich
-vašim
-vaším
-vašimi
-vášmu
+vášho	 po:pronoun is:accusative is:masculine is:singular
+vášho	 po:pronoun is:genitive is:masculine is:singular
+vášho	 po:pronoun is:genitive is:neuter is:singular
+vaši	 po:pronoun is:nominative is:masculine is:plural
+vašich	 po:pronoun is:accusative is:masculine is:plural
+vašich	 po:pronoun is:genitive is:plural
+vašich	 po:pronoun is:locative is:plural
+vašim	 po:pronoun is:dative is:plural
+vaším	 po:pronoun is:instrumental is:masculine is:singular
+vaším	 po:pronoun is:instrumental is:neuter is:singular
+vašimi	 po:pronoun is:instrumental is:plural
+vášmu	 po:pronoun is:dative is:masculine is:singular
+vášmu	 po:pronoun is:dative is:neuter is:singular
 vášnivo/N po:adverb
 vášnivosť/K po:noun is:feminine
 vášnivý/YN po:adjective
-vašom
-vašou
+vašom	 po:pronoun is:locative is:masculine is:singular
+vašom	 po:pronoun is:locative is:neuter is:singular
+vašou	 po:pronoun is:instrumental is:feminine is:singular
 vášsvojím
-vašu
+vašu	 po:pronoun is:accusative is:feminine is:singular
 vát
 vata/zZ po:noun is:feminine
 vatelín/B po:noun is:masculine
