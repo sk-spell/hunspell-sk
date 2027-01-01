@@ -3129,7 +3129,7 @@ SFX W   iť          ila        [šv]iť is:2nd_person is:feminine is:past
 SFX W   iť          ilo        [šv]iť is:3rd_person is:neuter is:past
 SFX W   iť          il         [šv]iť is:1st_person is:past
 
-SFX T Y 195
+SFX T Y 192
 SFX T   ať          iam        [cčzrš]ať is:1st_person
 SFX T   ať          iaš        [cčzrš]ať is:2nd_person
 SFX T   ať          ia         [cčzrš]ať is:3rd_person
@@ -3264,9 +3264,6 @@ SFX T   ať          eme        [^a]vať is:1st_person is:plural
 SFX T   ať          ete        [^a]vať is:2nd_person is:plural
 SFX T   ať          ú          [^a]vať is:3rd_person is:plural
 SFX T   ať          úc         [^a]vať is:participle
-SFX T   0           i          [^a]vať is:2nd_person is:imperative
-SFX T   0           ime        [^a]vať is:1st_person is:plural is:imperative
-SFX T   0           ite        [^a]vať is:2nd_person is:plural is:imperative
 SFX T   zať         žem        [z]ať is:1st_person
 SFX T   zať         žeš        [z]ať is:2nd_person
 SFX T   zať         že         [z]ať is:3rd_person
