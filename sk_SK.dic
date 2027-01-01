@@ -45998,7 +45998,6 @@ krajkach
 krajkovane
 krajkový/YN po:adjective
 krajne
-krajneší/IF po:adjective
 Krajniak/c po:noun is:masculine
 krajnica/U po:noun is:feminine
 krajnicový/YN po:adjective
@@ -53187,7 +53186,6 @@ maliciózny/YN po:adjective
 malíček/B po:noun is:masculine
 máličičko
 maličičký/YN po:adjective
-maličkab pod:adverb
 máličko
 maličkosť/K po:noun is:feminine
 maličký/YN po:adjective
@@ -62613,7 +62611,6 @@ našetriť/EN po:verb
 nášho	 po:pronoun is:accusative is:masculine is:singular
 nášho	 po:pronoun is:genitive is:masculine is:singular
 nášho	 po:pronoun is:genitive is:neuter is:singular
-naší
 naši	 po:pronoun is:nominative is:masculine is:plural
 našich	 po:pronoun is:accusative is:masculine is:plural
 našich	 po:pronoun is:genitive is:plural
@@ -100508,7 +100505,7 @@ privyrábanie/VN po:noun is:neuterprivyrábaním
 privyrábať/XN po:verb
 privyrobenie/V po:noun is:neuter
 privyrobiť/EN po:verb
-privysoko	 pod:adverb
+privysoko	 po:adverb
 privysoký/YN po:adjective
 prix
 prizabiť/WN po:verb
@@ -121849,7 +121846,6 @@ svojiť
 svojmocný/YN po:adjective
 svojmu	 po:pronoun is:dative is:masculine is:singular
 svojmu	 po:pronoun is:dative is:neuter is:singular
-svojo
 svojom	 po:pronoun is:locative is:masculine is:singular
 svojom	 po:pronoun is:locative is:neuter is:singular
 svojou	 po:pronoun is:instrumental is:feminine is:singular
@@ -132534,7 +132530,6 @@ tvojím	 po:pronoun is:instrumental is:neuter is:singular
 tvojimi	 po:pronoun is:instrumental is:plural
 tvojmu	 po:pronoun is:dative is:masculine is:singular
 tvojmu	 po:pronoun is:dative is:neuter is:singular
-tvojo
 tvojom	 po:pronoun is:locative is:masculine is:singular
 tvojom	 po:pronoun is:locative is:neuter is:singular
 tvojou	 po:pronoun is:instrumental is:feminine is:singular
@@ -137243,11 +137238,9 @@ vaše	 po:pronoun is:accusative is:neuter is:singular
 vaše	 po:pronoun is:accusative is:plural
 vaše	 po:pronoun is:nominative is:neuter is:singular
 vaše	 po:pronoun is:nominative is:plural
-vašeho
 vašej	 po:pronoun is:dative is:feminine is:singular
 vašej	 po:pronoun is:genitive is:feminine is:singular
 vašej	 po:pronoun is:locative is:feminine is:singular
-vašemu
 vášeň/D po:noun is:feminine
 vášho	 po:pronoun is:accusative is:masculine is:singular
 vášho	 po:pronoun is:genitive is:masculine is:singular
@@ -137268,7 +137261,6 @@ vášnivý/YN po:adjective
 vašom	 po:pronoun is:locative is:masculine is:singular
 vašom	 po:pronoun is:locative is:neuter is:singular
 vašou	 po:pronoun is:instrumental is:feminine is:singular
-vášsvojím
 vašu	 po:pronoun is:accusative is:feminine is:singular
 vát
 vata/zZ po:noun is:feminine
