@@ -11735,6 +11735,7 @@ cúdiť/XN po:verb
 cudne/N po:adverb
 cudnosť/K po:noun is:feminine
 cudný/YN po:adjective
+cudzejší/PFx po:adjective
 cudzí/I po:adjective
 cudziar
 cudzín
@@ -11747,6 +11748,7 @@ cudzinec/C po:noun is:masculine
 cudzinecký/Y po:adjective
 cudzinka/zZ po:noun is:feminine
 cudzinský/YN po:adjective
+cudzo	 po:adverb
 cudzobažný/YN po:adjective
 cudzoduchý/YN po:adjective
 cudzojazyčne
@@ -70180,6 +70182,8 @@ nieby
 niečí/I po:adjective
 niečiej
 niečim
+niečo	 po:pronoun is:accusative is:neuter is:singular
+niečo	 po:pronoun is:nominative is:neuter is:singular
 niečoho
 niečomu
 nieh
@@ -83873,6 +83877,7 @@ pešiakov/Y po:adjective
 pešiakový/YN po:adjective
 Pešina
 pešky
+pešo	 po:adverb
 pešovať/WN po:verb
 Pešti
 peštiansky/YN po:adjective
@@ -140108,6 +140113,8 @@ voľa/N
 volací/I po:adjective
 voľačí/I po:adjective
 volačka/zZ po:noun is:feminine
+voľačo	 po:pronoun is:accusative is:neuter is:singular
+voľačo	 po:pronoun is:nominative is:neuter is:singular
 voľačoho
 voľačomu
 voľajak
