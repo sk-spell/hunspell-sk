@@ -746,7 +746,7 @@ SFX c   on          na         zon is:genitive
 SFX c   o           a          o is:genitive
 SFX c   0           a          [inp]er is:genitive
 SFX c   er          ra         [^inp]er is:genitive
-SFX c   er          rov        [^inp]er is:genitive
+SFX c   er          rov        [^inp]er is:genitive is:plural
 SFX c   or          ra         [bg]or is:genitive
 SFX c   0           a          [^bg]or is:genitive
 SFX c   0           a          [^eo][cr] is:genitive
@@ -802,7 +802,7 @@ SFX c   0           ovi        [^bg]or is:locative
 SFX c   0           ovi        [^eo][cr] is:locative
 SFX c   0           ovi        [^céior] is:locative
 SFX c   0           om         [éi] is:instrumental
-SFX c   0           ami        [éi] is:instrumental
+SFX c   0           ami        [éi] is:instrumental is:plural
 SFX c   0           om         [^céior] is:instrumental
 SFX c   0           ovia       [éi] is:nominative is:plural
 SFX c   us          ovia       [^ú]..us is:nominative is:plural
@@ -915,7 +915,7 @@ SFX c   0           mi         [inp]er is:instrumental is:plural
 SFX c   er          rami       [^inp]er is:instrumental is:plural
 SFX c   or          rami       [bg]or is:instrumental is:plural
 SFX c   0           ami        [^bg]or is:instrumental is:plural
-SFX c   0           och        [^eo][cr] is:instrumental is:plural
+SFX c   0           och        [^eo][cr] is:locative is:plural
 SFX c   0           mi         [^eon][cr] is:instrumental is:plural
 SFX c   0           ami        nc is:instrumental is:plural
 SFX c   0           mi         [^céior] is:instrumental is:plural
@@ -934,7 +934,7 @@ SFX C   ec          covi       ec is:dative
 SFX C   on          novi       zon is:dative
 SFX C   0           ovi        [inp]er is:dative
 SFX C   er          rovi       [^inp]er is:dative
-SFX C   er          rom        [^inp]er is:dative
+SFX C   er          rom        [^inp]er is:dative is:plural
 SFX C   or          rovi       [bg]or is:dative
 SFX C   0           ovi        [^bg]or is:dative
 SFX C   0           ovi        [^eo][cr] is:dative
@@ -961,7 +961,7 @@ SFX C   or          rom        [bg]or is:instrumental
 SFX C   0           om         [^bg]or is:instrumental
 SFX C   0           om         [^eo][cr] is:instrumental
 SFX C   0           om         [^céior] is:instrumental
-SFX C   0           mi         [^céiorť] is:instrumental
+SFX C   0           mi         [^céiorť] is:instrumental is:plural
 SFX C   0           i          [^acéhiklľnortť] is:nominative is:plural
 SFX C   0           i          [^o]dič is:nominative is:plural
 SFX C   0           i          [^d]ič is:nominative is:plural
@@ -1058,7 +1058,7 @@ SFX B   0           a          [^t]o[klnv] is:genitive
 SFX B   0           u          el is:genitive
 SFX B   ôl          ola        ôl is:genitive
 SFX B   0           u          [^eoô]l is:genitive
-SFX B   0           e          yv is:genitive
+SFX B   0           e          yv is:locative
 SFX B   0           a          [^aiíoý].[^o][knv] is:genitive
 SFX B   ček         čka        [aiíoý]ček is:genitive
 SFX B   0           a          [oúy]r is:genitive
@@ -1083,7 +1083,7 @@ SFX B   0           u          [^z]og is:genitive
 SFX B   0           a          ík is:genitive
 SFX B   0           u          [áéíóúý]rod is:dative
 SFX B   0           u          [^áéíóúý]rod is:dative
-SFX B   0           e          [^áéíóúý]rod is:dative
+SFX B   0           e          [^áéíóúý]rod is:locative
 SFX B   0           u          [^r]od is:dative
 SFX B   0           u          [^o]d is:dative
 SFX B   0           u          to[klnv] is:dative
@@ -1123,7 +1123,7 @@ SFX B   0           e          [aá]v is:locative
 SFX B   0           e          o[hlm]ov is:locative
 SFX B   0           e          [^dghklrstv] is:locative
 SFX B   0           u          ík is:locative
-SFX B   0           mi         [áéíóúý]rod is:instrumental
+SFX B   0           mi         [áéíóúý]rod is:instrumental is:plural
 SFX B   0           om         [^r]od is:instrumental
 SFX B   0           om         [^o]d is:instrumental
 SFX B   0           om         to[klnv] is:instrumental
@@ -2041,22 +2041,31 @@ SFX q   y           mi         [^n][bdlprstv]y is:instrumental is:plural is:masc
 SFX q   y           mi         ngy is:instrumental is:plural is:masculine
 SFX q   y           ami        n[gs]y is:instrumental is:plural is:masculine
 
-SFX Y Y 499				# 339+160
+SFX Y Y 615				# 418+197
 SFX Y   e           ejšie      e po:adverb is:comparative
 SFX Y   e           ejšie      e po:adjective is:comparative is:neuter is:nominative is:plural
 SFX Y   e           ejšie      e po:adjective is:comparative is:feminine is:nominative is:plural
 SFX Y   e           ejšie      e po:adjective is:comparative is:masculine is:nominative is:plural
+SFX Y   e           ejšie      e po:adjective is:comparative is:neuter is:nominative
+SFX Y   e           ejšie      e po:adjective is:comparative is:neuter is:accusative
+SFX Y   e           ejšie      e po:adjective is:comparative is:masculine is:accusative is:plural
+SFX Y   e           ejšie      e po:adjective is:comparative is:feminine is:accusative is:plural
+SFX Y   e           ejšie      e po:adjective is:comparative is:neuter is:accusative is:plural
 SFX Y   e           ejšia      e po:adjective is:comparative is:feminine is:nominative
 SFX Y   e           ejší       e po:adjective is:comparative is:masculine is:nominative
 SFX Y   e           ejší       e po:adjective is:comparative is:masculine is:nominative is:plural
+SFX Y   e           ejší       e po:adjective is:comparative is:masculine is:accusative
 SFX Y   e           ejšieho    e po:adjective is:comparative is:masculine is:genitive
 SFX Y   e           ejšieho    e po:adjective is:comparative is:neuter is:genitive
+SFX Y   e           ejšieho    e po:adjective is:comparative is:masculine is:accusative
 SFX Y   e           ejšej      e po:adjective is:comparative is:feminine is:genitive
 SFX Y   e           ejších     e po:adjective is:comparative is:masculine is:genitive is:plural
 SFX Y   e           ejších     e po:adjective is:comparative is:neuter is:genitive is:plural
+SFX Y   e           ejších     e po:adjective is:comparative is:feminine is:genitive is:plural
 SFX Y   e           ejšiemu    e po:adjective is:comparative is:masculine is:dative
 SFX Y   e           ejšiemu    e po:adjective is:comparative is:neuter is:dative
 SFX Y   e           ejšej      e po:adjective is:comparative is:feminine is:dative
+SFX Y   e           ejšej      e po:adjective is:comparative is:feminine is:locative
 SFX Y   e           ejším      e po:adjective is:comparative is:masculine is:instrumental
 SFX Y   e           ejším      e po:adjective is:comparative is:neuter is:instrumental
 SFX Y   e           ejším      e po:adjective is:comparative is:masculine is:dative is:plural
@@ -2066,49 +2075,72 @@ SFX Y   e           ejšiu      e po:adjective is:comparative is:feminine is:acc
 SFX Y   e           ejších     e po:adjective is:comparative is:masculine is:locative is:plural
 SFX Y   e           ejších     e po:adjective is:comparative is:feminine is:locative is:plural
 SFX Y   e           ejších     e po:adjective is:comparative is:neuter is:locative is:plural
+SFX Y   e           ejších     e po:adjective is:comparative is:masculine is:accusative is:plural
 SFX Y   e           ejšom      e po:adjective is:comparative is:masculine is:locative
 SFX Y   e           ejšom      e po:adjective is:comparative is:neuter is:locative
 SFX Y   e           ejšou      e po:adjective is:comparative is:feminine is:instrumental
 SFX Y   e           ejšími     e po:adjective is:comparative is:masculine is:instrumental is:plural
 SFX Y   e           ejšími     e po:adjective is:comparative is:neuter is:instrumental is:plural
+SFX Y   e           ejšími     e po:adjective is:comparative is:feminine is:instrumental is:plural
 SFX Y   i           e          i is:feminine is:nominative is:plural
 SFX Y   i           e          i is:neuter is:nominative is:plural
+SFX Y   i           e          i is:neuter is:nominative
+SFX Y   i           e          i is:masculine is:nominative is:plural
 SFX Y   i           e          i is:feminine is:accusative is:plural
 SFX Y   i           e          i is:neuter is:accusative is:plural
+SFX Y   i           e          i is:neuter is:accusative
+SFX Y   i           e          i is:masculine is:accusative is:plural
 SFX Y   i           a          i is:feminine is:nominative
 SFX Y   i           eho        i is:masculine is:genitive
 SFX Y   i           eho        i is:neuter is:genitive
 SFX Y   i           eho        i is:masculine is:accusative is:genitive
 SFX Y   i           ej         i is:feminine is:genitive
+SFX Y   i           ej         i is:feminine is:dative
+SFX Y   i           ej         i is:feminine is:locative
 SFX Y   i           ich        i is:masculine is:genitive is:plural
 SFX Y   i           ich        i is:feminine is:genitive is:plural
 SFX Y   i           ich        i is:neuter is:genitive is:plural
+SFX Y   i           ich        i is:masculine is:accusative is:plural
+SFX Y   i           ich        i is:masculine is:locative is:plural
+SFX Y   i           ich        i is:feminine is:locative is:plural
+SFX Y   i           ich        i is:neuter is:locative is:plural
 SFX Y   i           emu        i is:masculine is:dative
 SFX Y   i           emu        i is:neuter is:dative
 SFX Y   i           im         i is:masculine is:dative is:plural
 SFX Y   i           im         i is:feminine is:dative is:plural
 SFX Y   i           im         i is:neuter is:dative is:plural
+SFX Y   i           im         i is:masculine is:instrumental
+SFX Y   i           im         i is:neuter is:instrumental
 SFX Y   i           u          i is:feminine is:accusative
 SFX Y   i           om         i is:masculine is:locative
 SFX Y   i           om         i is:neuter is:locative
 SFX Y   i           ou         i is:feminine is:instrumental
-SFX Y   i           imi        i is:masculine is:instrumental
-SFX Y   i           imi        i is:feminine is:instrumental
-SFX Y   i           imi        i is:neuter is:instrumental
+SFX Y   i           imi        i is:masculine is:instrumental is:plural
+SFX Y   i           imi        i is:feminine is:instrumental is:plural
+SFX Y   i           imi        i is:neuter is:instrumental is:plural
 SFX Y   i           ejšie      i po:adjective is:comparative is:neuter is:nominative is:plural
 SFX Y   i           ejšie      i po:adjective is:comparative is:feminine is:nominative is:plural
 SFX Y   i           ejšie      i po:adjective is:comparative is:masculine is:nominative is:plural
+SFX Y   i           ejšie      i po:adjective is:comparative is:neuter is:nominative
+SFX Y   i           ejšie      i po:adjective is:comparative is:neuter is:accusative
+SFX Y   i           ejšie      i po:adjective is:comparative is:masculine is:accusative is:plural
+SFX Y   i           ejšie      i po:adjective is:comparative is:feminine is:accusative is:plural
+SFX Y   i           ejšie      i po:adjective is:comparative is:neuter is:accusative is:plural
 SFX Y   i           ejšia      i po:adjective is:comparative is:feminine is:nominative
 SFX Y   i           ejší       i po:adjective is:comparative is:masculine is:nominative
 SFX Y   i           ejší       i po:adjective is:comparative is:masculine is:nominative is:plural
+SFX Y   i           ejší       i po:adjective is:comparative is:masculine is:accusative
 SFX Y   i           ejšieho    i po:adjective is:comparative is:masculine is:genitive
 SFX Y   i           ejšieho    i po:adjective is:comparative is:neuter is:genitive
+SFX Y   i           ejšieho    i po:adjective is:comparative is:masculine is:accusative
 SFX Y   i           ejšej      i po:adjective is:comparative is:feminine is:genitive
 SFX Y   i           ejších     i po:adjective is:comparative is:masculine is:genitive is:plural
 SFX Y   i           ejších     i po:adjective is:comparative is:neuter is:genitive is:plural
+SFX Y   i           ejších     i po:adjective is:comparative is:feminine is:genitive is:plural
 SFX Y   i           ejšiemu    i po:adjective is:comparative is:masculine is:dative
 SFX Y   i           ejšiemu    i po:adjective is:comparative is:neuter is:dative
 SFX Y   i           ejšej      i po:adjective is:comparative is:feminine is:dative
+SFX Y   i           ejšej      i po:adjective is:comparative is:feminine is:locative
 SFX Y   i           ejším      i po:adjective is:comparative is:masculine is:instrumental
 SFX Y   i           ejším      i po:adjective is:comparative is:neuter is:instrumental
 SFX Y   i           ejším      i po:adjective is:comparative is:masculine is:dative is:plural
@@ -2118,11 +2150,13 @@ SFX Y   i           ejšiu      i po:adjective is:comparative is:feminine is:acc
 SFX Y   i           ejších     i po:adjective is:comparative is:masculine is:locative is:plural
 SFX Y   i           ejších     i po:adjective is:comparative is:feminine is:locative is:plural
 SFX Y   i           ejších     i po:adjective is:comparative is:neuter is:locative is:plural
+SFX Y   i           ejších     i po:adjective is:comparative is:masculine is:accusative is:plural
 SFX Y   i           ejšom      i po:adjective is:comparative is:masculine is:locative
 SFX Y   i           ejšom      i po:adjective is:comparative is:neuter is:locative
 SFX Y   i           ejšou      i po:adjective is:comparative is:feminine is:instrumental
 SFX Y   i           ejšími     i po:adjective is:comparative is:masculine is:instrumental is:plural
 SFX Y   i           ejšími     i po:adjective is:comparative is:neuter is:instrumental is:plural
+SFX Y   i           ejšími     i po:adjective is:comparative is:feminine is:instrumental is:plural
 SFX Y   0           ý          m
 SFX Y   0           í          m
 SFX Y   0           é          m
@@ -2138,28 +2172,34 @@ SFX Y   0           ou         m
 SFX Y   0           ými        m
 SFX Y   0           a          in is:feminine is:nominative
 SFX Y   0           o          in is:neuter is:nominative
-SFX Y   0           i          in is:masculine is:nominative
+SFX Y   0           o          in is:neuter is:accusative
+SFX Y   0           i          in is:masculine is:nominative is:plural
 SFX Y   0           e          in is:feminine is:nominative is:plural
 SFX Y   0           e          in is:neuter is:nominative is:plural
+SFX Y   0           e          in is:masculine is:nominative is:plural
 SFX Y   0           e          in is:feminine is:accusative is:plural
 SFX Y   0           e          in is:neuter is:accusative is:plural
+SFX Y   0           e          in is:masculine is:accusative is:plural
 SFX Y   0           ho         in is:masculine is:accusative
 SFX Y   0           ho         in is:masculine is:genitive
-SFX Y   0           ho         in is:neuter is:accusative
 SFX Y   0           ho         in is:neuter is:genitive
 SFX Y   0           ej         in is:feminine is:genitive
 SFX Y   0           ej         in is:feminine is:dative
+SFX Y   0           ej         in is:feminine is:locative
 SFX Y   0           ých        in is:masculine is:genitive is:plural
 SFX Y   0           ých        in is:feminine is:genitive is:plural
 SFX Y   0           ých        in is:neuter is:genitive is:plural
 SFX Y   0           ých        in is:masculine is:locative is:plural
 SFX Y   0           ých        in is:feminine is:locative is:plural
 SFX Y   0           ých        in is:neuter is:locative is:plural
+SFX Y   0           ých        in is:masculine is:accusative is:plural
 SFX Y   0           mu         in is:masculine is:dative
 SFX Y   0           mu         in is:neuter is:dative
 SFX Y   0           ým         in is:masculine is:dative is:plural
 SFX Y   0           ým         in is:feminine is:dative is:plural
 SFX Y   0           ým         in is:neuter is:dative is:plural
+SFX Y   0           ým         in is:masculine is:instrumental
+SFX Y   0           ým         in is:neuter is:instrumental
 SFX Y   0           u          in is:feminine is:accusative
 SFX Y   0           om         in is:masculine is:locative
 SFX Y   0           om         in is:neuter is:locative
@@ -2169,26 +2209,34 @@ SFX Y   0           ými        in is:feminine is:instrumental is:plural
 SFX Y   0           ými        in is:neuter is:instrumental is:plural
 SFX Y   0           a          ov is:feminine is:nominative
 SFX Y   0           o          ov is:neuter is:nominative
+SFX Y   0           o          ov is:neuter is:accusative
 SFX Y   0           i          ov is:masculine is:nominative is:plural
 SFX Y   0           e          ov is:neuter is:nominative is:plural
+SFX Y   0           e          ov is:masculine is:nominative is:plural
+SFX Y   0           e          ov is:feminine is:nominative is:plural
+SFX Y   0           e          ov is:masculine is:accusative is:plural
+SFX Y   0           e          ov is:feminine is:accusative is:plural
+SFX Y   0           e          ov is:neuter is:accusative is:plural
 SFX Y   0           ho         ov is:masculine is:genitive
 SFX Y   0           ho         ov is:neuter is:genitive
+SFX Y   0           ho         ov is:masculine is:accusative
 SFX Y   0           ej         ov is:feminine is:genitive
-SFX Y   0           ej         ov is:feminine is:accusative
+SFX Y   0           ej         ov is:feminine is:dative
+SFX Y   0           ej         ov is:feminine is:locative
 SFX Y   0           ých        ov is:masculine is:genitive is:plural
 SFX Y   0           ých        ov is:feminine is:genitive is:plural
 SFX Y   0           ých        ov is:neuter is:genitive is:plural
 SFX Y   0           ých        ov is:masculine is:accusative is:plural
-SFX Y   0           ých        ov is:feminine is:accusative is:plural
-SFX Y   0           ých        ov is:neuter is:accusative is:plural
+SFX Y   0           ých        ov is:feminine is:locative is:plural
+SFX Y   0           ých        ov is:neuter is:locative is:plural
+SFX Y   0           ých        ov is:masculine is:locative is:plural
 SFX Y   0           mu         ov is:masculine is:dative
 SFX Y   0           mu         ov is:neuter is:dative
 SFX Y   0           ým         ov is:masculine is:dative is:plural
 SFX Y   0           ým         ov is:feminine is:dative is:plural
 SFX Y   0           ým         ov is:neuter is:dative is:plural
-SFX Y   0           ým         ov is:masculine is:instrumental is:plural
-SFX Y   0           ým         ov is:feminine is:instrumental is:plural
-SFX Y   0           ým         ov is:neuter is:instrumental is:plural
+SFX Y   0           ým         ov is:masculine is:instrumental
+SFX Y   0           ým         ov is:neuter is:instrumental
 SFX Y   0           u          ov is:feminine is:accusative
 SFX Y   0           om         ov is:masculine is:locative
 SFX Y   0           om         ov is:neuter is:locative
@@ -2198,26 +2246,35 @@ SFX Y   0           ými        ov is:feminine is:instrumental is:plural
 SFX Y   0           ými        ov is:neuter is:instrumental is:plural
 SFX Y   y           e          y is:neuter is:nominative
 SFX Y   y           e          y is:neuter is:accusative
-SFX Y   y           e          y is:masculine is:nominative
-SFX Y   y           e          y is:feminine is:nominative
-SFX Y   y           e          y is:masculine is:accusative
-SFX Y   y           e          y is:feminine is:accusative
+SFX Y   y           e          y is:masculine is:nominative is:plural
+SFX Y   y           e          y is:feminine is:nominative is:plural
+SFX Y   y           e          y is:neuter is:nominative is:plural
+SFX Y   y           e          y is:masculine is:accusative is:plural
+SFX Y   y           e          y is:feminine is:accusative is:plural
+SFX Y   y           e          y is:neuter is:accusative is:plural
 SFX Y   y           a          y is:feminine is:nominative
-SFX Y   y           i          y is:masculine is:nominative
+SFX Y   y           i          y is:masculine is:nominative is:plural
 SFX Y   y           o          y po:adverb
 SFX Y   y           eho        y is:masculine is:genitive
 SFX Y   y           eho        y is:neuter is:genitive
 SFX Y   y           eho        y is:masculine is:accusative
 SFX Y   y           ej         y is:feminine is:genitive
 SFX Y   y           ej         y is:feminine is:dative
+SFX Y   y           ej         y is:feminine is:locative
 SFX Y   y           ych        y is:masculine is:locative is:plural
 SFX Y   y           ych        y is:feminine is:locative is:plural
 SFX Y   y           ych        y is:neuter is:locative is:plural
+SFX Y   y           ych        y is:masculine is:genitive is:plural
+SFX Y   y           ych        y is:feminine is:genitive is:plural
+SFX Y   y           ych        y is:neuter is:genitive is:plural
+SFX Y   y           ych        y is:masculine is:accusative is:plural
 SFX Y   y           emu        y is:masculine is:dative
 SFX Y   y           emu        y is:neuter is:dative
 SFX Y   y           ym         y is:masculine is:dative is:plural
 SFX Y   y           ym         y is:feminine is:dative is:plural
 SFX Y   y           ym         y is:neuter is:dative is:plural
+SFX Y   y           ym         y is:masculine is:instrumental
+SFX Y   y           ym         y is:neuter is:instrumental
 SFX Y   y           u          y is:feminine is:accusative
 SFX Y   y           om         y is:masculine is:locative
 SFX Y   y           om         y is:neuter is:locative
@@ -2228,23 +2285,29 @@ SFX Y   y           ymi        y is:neuter is:instrumental is:plural
 SFX Y   y           ejšie      [bklmnprtv]y is:comparative is:masculine is:nominative is:plural
 SFX Y   y           ejšie      [bklmnprtv]y is:comparative is:feminine is:nominative is:plural
 SFX Y   y           ejšie      [bklmnprtv]y is:comparative is:neuter is:nominative is:plural
+SFX Y   y           ejšie      [bklmnprtv]y is:comparative is:neuter is:nominative
 SFX Y   y           ejšie      [bklmnprtv]y is:comparative is:masculine is:accusative is:plural
 SFX Y   y           ejšie      [bklmnprtv]y is:comparative is:feminine is:accusative is:plural
 SFX Y   y           ejšie      [bklmnprtv]y is:comparative is:neuter is:accusative is:plural
+SFX Y   y           ejšie      [bklmnprtv]y is:comparative is:neuter is:accusative
 SFX Y   y           ejšia      [bklmnprtv]y is:comparative is:feminine is:nominative
 SFX Y   y           ejší       [bklmnprtv]y is:comparative is:masculine is:nominative
+SFX Y   y           ejší       [bklmnprtv]y is:comparative is:masculine is:accusative
+SFX Y   y           ejší       [bklmnprtv]y is:comparative is:masculine is:nominative is:plural
 SFX Y   y           ejšieho    [bklmnprtv]y is:comparative is:masculine is:genitive
 SFX Y   y           ejšieho    [bklmnprtv]y is:comparative is:neuter is:genitive
+SFX Y   y           ejšieho    [bklmnprtv]y is:comparative is:masculine is:accusative
 SFX Y   y           ejšej      [bklmnprtv]y is:comparative is:feminine is:genitive
-SFX Y   y           ejších     [bklmnprtv]y is:comparative is:masculine is:genitive
-SFX Y   y           ejších     [bklmnprtv]y is:comparative is:feminine is:genitive
-SFX Y   y           ejších     [bklmnprtv]y is:comparative is:neuter is:genitive
-SFX Y   y           ejších     [bklmnprtv]y is:comparative is:masculine is:accusative
-SFX Y   y           ejších     [bklmnprtv]y is:comparative is:feminine is:accusative
-SFX Y   y           ejších     [bklmnprtv]y is:comparative is:neuter is:accusative
+SFX Y   y           ejších     [bklmnprtv]y is:comparative is:masculine is:genitive is:plural
+SFX Y   y           ejších     [bklmnprtv]y is:comparative is:feminine is:genitive is:plural
+SFX Y   y           ejších     [bklmnprtv]y is:comparative is:neuter is:genitive is:plural
+SFX Y   y           ejších     [bklmnprtv]y is:comparative is:masculine is:locative is:plural
+SFX Y   y           ejších     [bklmnprtv]y is:comparative is:feminine is:locative is:plural
+SFX Y   y           ejších     [bklmnprtv]y is:comparative is:neuter is:locative is:plural
 SFX Y   y           ejšiemu    [bklmnprtv]y is:comparative is:masculine is:dative
 SFX Y   y           ejšiemu    [bklmnprtv]y is:comparative is:neuter is:dative
 SFX Y   y           ejšej      [bklmnprtv]y is:comparative is:feminine is:dative
+SFX Y   y           ejšej      [bklmnprtv]y is:comparative is:feminine is:locative
 SFX Y   y           ejším      [bklmnprtv]y is:comparative is:masculine is:dative is:plural
 SFX Y   y           ejším      [bklmnprtv]y is:comparative is:feminine is:dative is:plural
 SFX Y   y           ejším      [bklmnprtv]y is:comparative is:neuter is:dative is:plural
@@ -2262,9 +2325,14 @@ SFX Y   ý           í          ý is:masculine is:nominative is:plural
 SFX Y   ý           é          ý is:feminine is:nominative is:plural
 SFX Y   ý           é          ý is:feminine is:accusative is:plural
 SFX Y   ý           é          ý is:neuter is:nominative is:plural
+SFX Y   ý           é          ý is:neuter is:nominative
+SFX Y   ý           é          ý is:masculine is:nominative is:plural
 SFX Y   ý           é          ý is:neuter is:accusative is:plural
+SFX Y   ý           é          ý is:neuter is:accusative
+SFX Y   ý           é          ý is:masculine is:accusative is:plural
 SFX Y   ý           á          ý is:feminine is:nominative
 SFX Y   ý           ého        ý is:masculine is:genitive
+SFX Y   ý           ého        ý is:neuter is:genitive
 SFX Y   ý           ého        ý is:masculine is:accusative
 SFX Y   ý           ej         ý is:feminine is:genitive
 SFX Y   ý           ých        ý is:masculine is:genitive is:plural
@@ -2273,9 +2341,11 @@ SFX Y   ý           ých        ý is:neuter is:genitive is:plural
 SFX Y   ý           ých        ý is:masculine is:locative is:plural
 SFX Y   ý           ých        ý is:feminine is:locative is:plural
 SFX Y   ý           ých        ý is:neuter is:locative is:plural
+SFX Y   ý           ých        ý is:masculine is:accusative is:plural
 SFX Y   ý           ému        ý is:masculine is:dative
 SFX Y   ý           ému        ý is:neuter is:dative
 SFX Y   ý           ej         ý is:feminine is:dative
+SFX Y   ý           ej         ý is:feminine is:locative
 SFX Y   ý           ým         ý is:masculine is:dative is:plural
 SFX Y   ý           ým         ý is:feminine is:dative is:plural
 SFX Y   ý           ým         ý is:neuter is:dative is:plural
@@ -2291,21 +2361,24 @@ SFX Y   ý           ými        ý is:neuter is:instrumental is:plural
 SFX Y   ý           ejšie      [bdhklmnprstvz]ý po:adverb
 SFX Y   ý           ejšie      [bdhklmnprstvz]ý is:comparative is:feminine is:nominative is:plural
 SFX Y   ý           ejšie      [bdhklmnprstvz]ý is:comparative is:neuter is:nominative is:plural
+SFX Y   ý           ejšie      [bdhklmnprstvz]ý is:comparative is:neuter is:nominative
+SFX Y   ý           ejšie      [bdhklmnprstvz]ý is:comparative is:masculine is:nominative is:plural
 SFX Y   ý           ejšie      [bdhklmnprstvz]ý is:comparative is:feminine is:accusative is:plural
 SFX Y   ý           ejšie      [bdhklmnprstvz]ý is:comparative is:neuter is:accusative is:plural
+SFX Y   ý           ejšie      [bdhklmnprstvz]ý is:comparative is:neuter is:accusative
+SFX Y   ý           ejšie      [bdhklmnprstvz]ý is:comparative is:masculine is:accusative is:plural
 SFX Y   ý           ejšia      [bdhklmnprstvz]ý is:comparative is:feminine is:nominative
 SFX Y   ý           ejší       [bdhklmnprstvz]ý is:comparative is:masculine is:nominative
+SFX Y   ý           ejší       [bdhklmnprstvz]ý is:comparative is:masculine is:accusative
+SFX Y   ý           ejší       [bdhklmnprstvz]ý is:comparative is:masculine is:nominative is:plural
 SFX Y   ý           ejšieho    [bdhklmnprstvz]ý is:comparative is:masculine is:genitive
 SFX Y   ý           ejšieho    [bdhklmnprstvz]ý is:comparative is:neuter is:genitive
 SFX Y   ý           ejšieho    [bdhklmnprstvz]ý is:comparative is:masculine is:accusative
-SFX Y   ý           ejšieho    [bdhklmnprstvz]ý is:comparative is:neuter is:accusative
 SFX Y   ý           ejšej      [bdhklmnprstvz]ý is:comparative is:feminine is:genitive
 SFX Y   ý           ejších     [bdhklmnprstvz]ý is:comparative is:masculine is:genitive is:plural
 SFX Y   ý           ejších     [bdhklmnprstvz]ý is:comparative is:feminine is:genitive is:plural
 SFX Y   ý           ejších     [bdhklmnprstvz]ý is:comparative is:neuter is:genitive is:plural
 SFX Y   ý           ejších     [bdhklmnprstvz]ý is:comparative is:masculine is:accusative is:plural
-SFX Y   ý           ejších     [bdhklmnprstvz]ý is:comparative is:feminine is:accusative is:plural
-SFX Y   ý           ejších     [bdhklmnprstvz]ý is:comparative is:neuter is:accusative is:plural
 SFX Y   ý           ejšiemu    [bdhklmnprstvz]ý is:comparative is:masculine is:dative
 SFX Y   ý           ejšiemu    [bdhklmnprstvz]ý is:comparative is:neuter is:dative
 SFX Y   ý           ejšej      [bdhklmnprstvz]ý is:comparative is:feminine is:dative
@@ -2328,11 +2401,16 @@ SFX Y   ý           ejšími     [bdhklmnprstvz]ý is:comparative is:neuter is:
 SFX Y   ý           šie        [dh]ý po:adverb is:comparative
 SFX Y   ý           šie        [dh]ý is:comparative is:feminine is:nominative is:plural
 SFX Y   ý           šie        [dh]ý is:comparative is:neuter is:nominative is:plural
+SFX Y   ý           šie        [dh]ý is:comparative is:neuter is:nominative
+SFX Y   ý           šie        [dh]ý is:comparative is:masculine is:nominative is:plural
 SFX Y   ý           šie        [dh]ý is:comparative is:feminine is:accusative is:plural
 SFX Y   ý           šie        [dh]ý is:comparative is:neuter is:accusative is:plural
+SFX Y   ý           šie        [dh]ý is:comparative is:neuter is:accusative
+SFX Y   ý           šie        [dh]ý is:comparative is:masculine is:accusative is:plural
 SFX Y   ý           šia        [dh]ý is:comparative is:feminine is:nominative
 SFX Y   ý           ší         [dh]ý is:comparative is:masculine is:nominative
 SFX Y   ý           ší         [dh]ý is:comparative is:masculine is:nominative is:plural
+SFX Y   ý           ší         [dh]ý is:comparative is:masculine is:accusative
 SFX Y   ý           šieho      [dh]ý is:comparative is:masculine is:genitive
 SFX Y   ý           šieho      [dh]ý is:comparative is:masculine is:accusative
 SFX Y   ý           šieho      [dh]ý is:comparative is:neuter is:genitive
@@ -2352,6 +2430,7 @@ SFX Y   ý           ším        [dh]ý is:comparative is:neuter is:instrumenta
 SFX Y   ý           šiu        [dh]ý is:comparative is:feminine is:accusative
 SFX Y   ý           ších       [dh]ý is:comparative is:masculine is:genitive is:plural
 SFX Y   ý           ších       [dh]ý is:comparative is:neuter is:genitive is:plural
+SFX Y   ý           ších       [dh]ý is:comparative is:feminine is:genitive is:plural
 SFX Y   ý           ších       [dh]ý is:comparative is:masculine is:accusative is:plural
 SFX Y   ý           šom        [dh]ý is:comparative is:masculine is:locative
 SFX Y   ý           šom        [dh]ý is:comparative is:neuter is:locative
@@ -2385,17 +2464,26 @@ SFX Y   e           ejšie/Fs   e po:adverb is:superlative
 SFX Y   e           ejšie/Fs   e po:adjective is:neuter is:nominative is:plural
 SFX Y   e           ejšie/Fs   e po:adjective is:feminine is:nominative is:plural
 SFX Y   e           ejšie/Fs   e po:adjective is:masculine is:nominative is:plural
+SFX Y   e           ejšie/Fs   e po:adjective is:neuter is:nominative
+SFX Y   e           ejšie/Fs   e po:adjective is:neuter is:accusative
+SFX Y   e           ejšie/Fs   e po:adjective is:masculine is:accusative is:plural
+SFX Y   e           ejšie/Fs   e po:adjective is:feminine is:accusative is:plural
+SFX Y   e           ejšie/Fs   e po:adjective is:neuter is:accusative is:plural
 SFX Y   e           ejšia/Fs   e po:adjective is:feminine is:nominative
 SFX Y   e           ejší/Fs    e po:adjective is:masculine is:nominative
 SFX Y   e           ejší/Fs    e po:adjective is:masculine is:nominative is:plural
+SFX Y   e           ejší/Fs    e po:adjective is:masculine is:accusative
 SFX Y   e           ejšieho/Fs e po:adjective is:masculine is:genitive
 SFX Y   e           ejšieho/Fs e po:adjective is:neuter is:genitive
+SFX Y   e           ejšieho/Fs e po:adjective is:masculine is:accusative
 SFX Y   e           ejšej/Fs   e po:adjective is:feminine is:genitive
 SFX Y   e           ejších/Fs  e po:adjective is:masculine is:genitive is:plural
 SFX Y   e           ejších/Fs  e po:adjective is:neuter is:genitive is:plural
+SFX Y   e           ejších/Fs  e po:adjective is:feminine is:genitive is:plural
 SFX Y   e           ejšiemu/Fs e po:adjective is:masculine is:dative
 SFX Y   e           ejšiemu/Fs e po:adjective is:neuter is:dative
 SFX Y   e           ejšej/Fs   e po:adjective is:feminine is:dative
+SFX Y   e           ejšej/Fs   e po:adjective is:feminine is:locative
 SFX Y   e           ejším/Fs   e po:adjective is:masculine is:instrumental
 SFX Y   e           ejším/Fs   e po:adjective is:neuter is:instrumental
 SFX Y   e           ejším/Fs   e po:adjective is:masculine is:dative is:plural
@@ -2405,59 +2493,78 @@ SFX Y   e           ejšiu/Fs   e po:adjective is:feminine is:accusative
 SFX Y   e           ejších/Fs  e po:adjective is:masculine is:locative is:plural
 SFX Y   e           ejších/Fs  e po:adjective is:feminine is:locative is:plural
 SFX Y   e           ejších/Fs  e po:adjective is:neuter is:locative is:plural
+SFX Y   e           ejších/Fs  e po:adjective is:masculine is:accusative is:plural
 SFX Y   e           ejšom/Fs   e po:adjective is:masculine is:locative
 SFX Y   e           ejšom/Fs   e po:adjective is:neuter is:locative
 SFX Y   e           ejšou/Fs   e po:adjective is:feminine is:instrumental
 SFX Y   e           ejšími/Fs  e po:adjective is:masculine is:instrumental is:plural
 SFX Y   e           ejšími/Fs  e po:adjective is:neuter is:instrumental is:plural
+SFX Y   e           ejšími/Fs  e po:adjective is:feminine is:instrumental is:plural
 SFX Y   i           ejšie/Fs   i po:adjective is:comparative is:neuter is:nominative is:plural
 SFX Y   i           ejšie/Fs   i po:adjective is:comparative is:feminine is:nominative is:plural
 SFX Y   i           ejšie/Fs   i po:adjective is:comparative is:masculine is:nominative is:plural
-SFX Y   i           ejšie/Fs   i po:adjective is:comparative is:feminine is:nominative
-SFX Y   i           ejšia/Fs   i po:adjective is:comparative is:masculine is:nominative
+SFX Y   i           ejšie/Fs   i po:adjective is:comparative is:neuter is:nominative
+SFX Y   i           ejšie/Fs   i po:adjective is:comparative is:neuter is:accusative
+SFX Y   i           ejšie/Fs   i po:adjective is:comparative is:masculine is:accusative is:plural
+SFX Y   i           ejšie/Fs   i po:adjective is:comparative is:feminine is:accusative is:plural
+SFX Y   i           ejšie/Fs   i po:adjective is:comparative is:neuter is:accusative is:plural
+SFX Y   i           ejšia/Fs   i po:adjective is:comparative is:feminine is:nominative
 SFX Y   i           ejší/Fs    i po:adjective is:comparative is:masculine is:nominative is:plural
-SFX Y   i           ejší/Fs    i po:adjective is:comparative is:masculine is:genitive
+SFX Y   i           ejší/Fs    i po:adjective is:comparative is:masculine is:nominative
+SFX Y   i           ejší/Fs    i po:adjective is:comparative is:masculine is:accusative
 SFX Y   i           ejšieho/Fs i po:adjective is:comparative is:neuter is:genitive
-SFX Y   i           ejšieho/Fs i po:adjective is:comparative is:feminine is:genitive
-SFX Y   i           ejšej/Fs   i po:adjective is:comparative is:masculine is:genitive is:plural
+SFX Y   i           ejšieho/Fs i po:adjective is:comparative is:masculine is:genitive
+SFX Y   i           ejšieho/Fs i po:adjective is:comparative is:masculine is:accusative
+SFX Y   i           ejšej/Fs   i po:adjective is:comparative is:feminine is:genitive
 SFX Y   i           ejších/Fs  i po:adjective is:comparative is:neuter is:genitive is:plural
-SFX Y   i           ejších/Fs  i po:adjective is:comparative is:masculine is:dative
+SFX Y   i           ejších/Fs  i po:adjective is:comparative is:masculine is:genitive is:plural
+SFX Y   i           ejších/Fs  i po:adjective is:comparative is:feminine is:genitive is:plural
 SFX Y   i           ejšiemu/Fs i po:adjective is:comparative is:neuter is:dative
-SFX Y   i           ejšiemu/Fs i po:adjective is:comparative is:feminine is:dative
-SFX Y   i           ejšej/Fs   i po:adjective is:comparative is:masculine is:instrumental
+SFX Y   i           ejšiemu/Fs i po:adjective is:comparative is:masculine is:dative
+SFX Y   i           ejšej/Fs   i po:adjective is:comparative is:feminine is:dative
+SFX Y   i           ejšej/Fs   i po:adjective is:comparative is:feminine is:locative
 SFX Y   i           ejším/Fs   i po:adjective is:comparative is:neuter is:instrumental
 SFX Y   i           ejším/Fs   i po:adjective is:comparative is:masculine is:dative is:plural
 SFX Y   i           ejším/Fs   i po:adjective is:comparative is:feminine is:dative is:plural
 SFX Y   i           ejším/Fs   i po:adjective is:comparative is:neuter is:dative is:plural
-SFX Y   i           ejším/Fs   i po:adjective is:comparative is:feminine is:accusative
-SFX Y   i           ejšiu/Fs   i po:adjective is:comparative is:masculine is:locative is:plural
+SFX Y   i           ejším/Fs   i po:adjective is:comparative is:masculine is:instrumental
+SFX Y   i           ejšiu/Fs   i po:adjective is:comparative is:feminine is:accusative
 SFX Y   i           ejších/Fs  i po:adjective is:comparative is:feminine is:locative is:plural
 SFX Y   i           ejších/Fs  i po:adjective is:comparative is:neuter is:locative is:plural
-SFX Y   i           ejších/Fs  i po:adjective is:comparative is:masculine is:locative
+SFX Y   i           ejších/Fs  i po:adjective is:comparative is:masculine is:locative is:plural
+SFX Y   i           ejších/Fs  i po:adjective is:comparative is:masculine is:accusative is:plural
 SFX Y   i           ejšom/Fs   i po:adjective is:comparative is:neuter is:locative
-SFX Y   i           ejšom/Fs   i po:adjective is:comparative is:feminine is:instrumental
-SFX Y   i           ejšou/Fs   i po:adjective is:comparative is:masculine is:instrumental is:plural
+SFX Y   i           ejšom/Fs   i po:adjective is:comparative is:masculine is:locative
+SFX Y   i           ejšou/Fs   i po:adjective is:comparative is:feminine is:instrumental
 SFX Y   i           ejšími/Fs  i po:adjective is:comparative is:neuter is:instrumental is:plural
-SFX Y   y           ejšie/Fs   [klntv]y is:masculine is:nominative is:plural
+SFX Y   i           ejšími/Fs  i po:adjective is:comparative is:masculine is:instrumental is:plural
+SFX Y   i           ejšími/Fs  i po:adjective is:comparative is:feminine is:instrumental is:plural
+SFX Y   y           ejšie/Fs   [bklmnprtv]y is:masculine is:nominative is:plural
 SFX Y   y           ejšie/Fs   [bklmnprtv]y is:feminine is:nominative is:plural
 SFX Y   y           ejšie/Fs   [bklmnprtv]y is:neuter is:nominative is:plural
+SFX Y   y           ejšie/Fs   [bklmnprtv]y is:neuter is:nominative
 SFX Y   y           ejšie/Fs   [bklmnprtv]y is:masculine is:accusative is:plural
 SFX Y   y           ejšie/Fs   [bklmnprtv]y is:feminine is:accusative is:plural
 SFX Y   y           ejšie/Fs   [bklmnprtv]y is:neuter is:accusative is:plural
+SFX Y   y           ejšie/Fs   [bklmnprtv]y is:neuter is:accusative
 SFX Y   y           ejšia/Fs   [bklmnprtv]y is:feminine is:nominative
 SFX Y   y           ejší/Fs    [bklmnprtv]y is:masculine is:nominative
+SFX Y   y           ejší/Fs    [bklmnprtv]y is:masculine is:accusative
+SFX Y   y           ejší/Fs    [bklmnprtv]y is:masculine is:nominative is:plural
 SFX Y   y           ejšieho/Fs [bklmnprtv]y is:masculine is:genitive
 SFX Y   y           ejšieho/Fs [bklmnprtv]y is:neuter is:genitive
+SFX Y   y           ejšieho/Fs [bklmnprtv]y is:masculine is:accusative
 SFX Y   y           ejšej/Fs   [bklmnprtv]y is:feminine is:genitive
-SFX Y   y           ejších/Fs  [bklmnprtv]y is:masculine is:genitive
-SFX Y   y           ejších/Fs  [bklmnprtv]y is:feminine is:genitive
-SFX Y   y           ejších/Fs  [bklmnprtv]y is:neuter is:genitive
-SFX Y   y           ejších/Fs  [bklmnprtv]y is:masculine is:accusative
-SFX Y   y           ejších/Fs  [bklmnprtv]y is:feminine is:accusative
-SFX Y   y           ejších/Fs  [bklmnprtv]y is:neuter is:accusative
+SFX Y   y           ejších/Fs  [bklmnprtv]y is:masculine is:genitive is:plural
+SFX Y   y           ejších/Fs  [bklmnprtv]y is:feminine is:genitive is:plural
+SFX Y   y           ejších/Fs  [bklmnprtv]y is:neuter is:genitive is:plural
+SFX Y   y           ejších/Fs  [bklmnprtv]y is:masculine is:locative is:plural
+SFX Y   y           ejších/Fs  [bklmnprtv]y is:feminine is:locative is:plural
+SFX Y   y           ejších/Fs  [bklmnprtv]y is:neuter is:locative is:plural
 SFX Y   y           ejšiemu/Fs [bklmnprtv]y is:masculine is:dative
 SFX Y   y           ejšiemu/Fs [bklmnprtv]y is:neuter is:dative
 SFX Y   y           ejšej/Fs   [bklmnprtv]y is:feminine is:dative
+SFX Y   y           ejšej/Fs   [bklmnprtv]y is:feminine is:locative
 SFX Y   y           ejším/Fs   [bklmnprtv]y is:masculine is:dative is:plural
 SFX Y   y           ejším/Fs   [bklmnprtv]y is:feminine is:dative is:plural
 SFX Y   y           ejším/Fs   [bklmnprtv]y is:neuter is:dative is:plural
@@ -2473,21 +2580,24 @@ SFX Y   y           ejšími/Fs  [bklmnprtv]y is:feminine is:instrumental is:plu
 SFX Y   y           ejšími/Fs  [bklmnprtv]y is:neuter is:instrumental is:plural
 SFX Y   ý           ejšie/Fs   [bdhklmnprstvz]ý is:feminine is:nominative is:plural
 SFX Y   ý           ejšie/Fs   [bdhklmnprstvz]ý is:neuter is:nominative is:plural
+SFX Y   ý           ejšie/Fs   [bdhklmnprstvz]ý is:neuter is:nominative
+SFX Y   ý           ejšie/Fs   [bdhklmnprstvz]ý is:masculine is:nominative is:plural
 SFX Y   ý           ejšie/Fs   [bdhklmnprstvz]ý is:feminine is:accusative is:plural
 SFX Y   ý           ejšie/Fs   [bdhklmnprstvz]ý is:neuter is:accusative is:plural
+SFX Y   ý           ejšie/Fs   [bdhklmnprstvz]ý is:neuter is:accusative
+SFX Y   ý           ejšie/Fs   [bdhklmnprstvz]ý is:masculine is:accusative is:plural
 SFX Y   ý           ejšia/Fs   [bdhklmnprstvz]ý is:feminine is:nominative
 SFX Y   ý           ejší/Fs    [bdhklmnprstvz]ý is:masculine is:nominative
+SFX Y   ý           ejší/Fs    [bdhklmnprstvz]ý is:masculine is:accusative
+SFX Y   ý           ejší/Fs    [bdhklmnprstvz]ý is:masculine is:nominative is:plural
 SFX Y   ý           ejšieho/Fs [bdhklmnprstvz]ý is:masculine is:genitive
 SFX Y   ý           ejšieho/Fs [bdhklmnprstvz]ý is:neuter is:genitive
 SFX Y   ý           ejšieho/Fs [bdhklmnprstvz]ý is:masculine is:accusative
-SFX Y   ý           ejšieho/Fs [bdhklmnprstvz]ý is:neuter is:accusative
 SFX Y   ý           ejšej/Fs   [bdhklmnprstvz]ý is:feminine is:genitive
 SFX Y   ý           ejších/Fs  [bdhklmnprstvz]ý is:masculine is:genitive is:plural
 SFX Y   ý           ejších/Fs  [bdhklmnprstvz]ý is:feminine is:genitive is:plural
 SFX Y   ý           ejších/Fs  [bdhklmnprstvz]ý is:neuter is:genitive is:plural
 SFX Y   ý           ejších/Fs  [bdhklmnprstvz]ý is:masculine is:accusative is:plural
-SFX Y   ý           ejších/Fs  [bdhklmnprstvz]ý is:feminine is:accusative is:plural
-SFX Y   ý           ejších/Fs  [bdhklmnprstvz]ý is:neuter is:accusative is:plural
 SFX Y   ý           ejšiemu/Fs [bdhklmnprstvz]ý is:masculine is:dative
 SFX Y   ý           ejšiemu/Fs [bdhklmnprstvz]ý is:neuter is:dative
 SFX Y   ý           ejšej/Fs   [bdhklmnprstvz]ý is:feminine is:dative
@@ -2510,11 +2620,16 @@ SFX Y   ý           ejšími/Fs  [bdhklmnprstvz]ý is:neuter is:instrumental is
 SFX Y   ý           šie/Fs     [dh]ý po:adverb
 SFX Y   ý           šie/Fs     [dh]ý is:feminine is:nominative is:plural
 SFX Y   ý           šie/Fs     [dh]ý is:neuter is:nominative is:plural
+SFX Y   ý           šie/Fs     [dh]ý is:neuter is:nominative
+SFX Y   ý           šie/Fs     [dh]ý is:masculine is:nominative is:plural
 SFX Y   ý           šie/Fs     [dh]ý is:feminine is:accusative is:plural
 SFX Y   ý           šie/Fs     [dh]ý is:neuter is:accusative is:plural
+SFX Y   ý           šie/Fs     [dh]ý is:neuter is:accusative
+SFX Y   ý           šie/Fs     [dh]ý is:masculine is:accusative is:plural
 SFX Y   ý           šia/Fs     [dh]ý is:feminine is:nominative
 SFX Y   ý           ší/Fs      [dh]ý is:masculine is:nominative
 SFX Y   ý           ší/Fs      [dh]ý is:masculine is:nominative is:plural
+SFX Y   ý           ší/Fs      [dh]ý is:masculine is:accusative
 SFX Y   ý           šieho/Fs   [dh]ý is:masculine is:genitive
 SFX Y   ý           šieho/Fs   [dh]ý is:masculine is:accusative
 SFX Y   ý           šieho/Fs   [dh]ý is:neuter is:genitive
@@ -2534,6 +2649,7 @@ SFX Y   ý           ším/Fs     [dh]ý is:neuter is:instrumental
 SFX Y   ý           šiu/Fs     [dh]ý is:feminine is:accusative
 SFX Y   ý           ších/Fs    [dh]ý is:masculine is:genitive is:plural
 SFX Y   ý           ších/Fs    [dh]ý is:neuter is:genitive is:plural
+SFX Y   ý           ších/Fs    [dh]ý is:feminine is:genitive is:plural
 SFX Y   ý           ších/Fs    [dh]ý is:masculine is:accusative is:plural
 SFX Y   ý           šom/Fs     [dh]ý is:masculine is:locative
 SFX Y   ý           šom/Fs     [dh]ý is:neuter is:locative
