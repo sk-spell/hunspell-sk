@@ -6331,7 +6331,7 @@ Beloveža
 belovi
 belovom
 belovým
-belší/PF po:adjective
+belší/PFx po:adjective
 Belu
 Belú
 Bélu
@@ -7531,7 +7531,7 @@ bivalentný/YN po:adjective
 bizam/B po:noun is:masculine
 bizamový/YN po:adjective
 bizarne	 po:adverb
-bizarnejší/PF po:adjective
+bizarnejší/PFx po:adjective
 bizarnosť/K po:noun is:feminine
 bizarný/YN po:adjective
 bizet
@@ -7719,7 +7719,7 @@ blbosť/K po:noun is:feminine
 blbotajúc
 blbotať/TN po:verb
 blbotavý/YN po:adjective
-blbší/PF po:adjective
+blbší/PFx po:adjective
 blbý/YN po:adjective
 blč
 blčať/RN po:verb
@@ -7857,7 +7857,7 @@ blíženiec	 po:noun st:blíženec is:genitive is:plural
 blížiaci/Y po:adjective
 blížiť/XN po:verb
 blížny/YN po:adjective
-bližší/PF po:adjective
+bližší/PFx po:adjective
 blk
 blká
 blkať
@@ -8167,7 +8167,7 @@ bohatnutie/V po:noun is:neuter
 bohato/N po:adverb
 bohatosť/K po:noun is:feminine
 bohatstvo/M po:noun is:neuter
-bohatší/IF po:adjective
+bohatší/PFx po:adjective
 bohatý/YN po:adjective
 bohdá
 bohdaj
@@ -12581,7 +12581,7 @@ CZV	 po:acronym
 černanie/VN po:noun is:neuterčernastý/YN po:adjective
 černavý/YN po:adjective
 černejsí/I po:adjective
-černejší/PF po:adjective
+černejší/PFx po:adjective
 černenie/V po:noun is:neuter
 černica/U po:noun is:feminine
 černicový/YN po:adjective
@@ -16980,7 +16980,7 @@ divotvorcov/Y po:adjective
 divotvorne
 divotvorný/YN po:adjective
 divozel/B po:noun is:masculine
-divší/PF po:adjective
+divší/PFx po:adjective
 divúca
 divúce
 divúceho
@@ -17120,7 +17120,7 @@ dlhovlasý/YN po:adjective
 dlhovlnný/YN po:adjective
 dlhovo
 dlhový/Y po:adjective
-dlhší/PF po:adjective
+dlhší/PFx po:adjective
 dlhý/YN po:adjective
 dlie
 dlieť
@@ -19594,7 +19594,7 @@ Drahotína
 drahotný/YN po:adjective
 Drahovský/YN po:adjective
 dráhový/Y po:adjective
-drahší/PF po:adjective
+drahší/PFx po:adjective
 drahučký/Y po:adjective
 drahulinký/Y po:adjective
 drahuľký/YN po:adjective
@@ -19693,7 +19693,7 @@ Dravecký/YN po:adjective
 dravo/N po:adverb
 dravosť/K po:noun is:feminine
 drávsky
-dravší/PF po:adjective
+dravší/PFx po:adjective
 dravý/YN po:adjective
 dráž
 dražba/zZ po:noun is:feminine
@@ -30714,7 +30714,7 @@ hladovkár/C po:noun is:masculine
 hladovkárka/zZ po:noun is:feminine
 hladovkárov/Y po:adjective
 hladový/YN po:adjective
-hladší/PF po:adjective
+hladší/PFx po:adjective
 Hľadteže
 hľaďteže
 Hľaďteže
@@ -30896,7 +30896,7 @@ hlbokomyseľne	 po:adverb
 hlbokomyseľnosť/K po:noun is:feminine
 hlbokomyseľný/YN po:adjective
 hlboký/YN po:adjective
-hlbší/PF po:adjective
+hlbší/PFx po:adjective
 hlesnúť/WN po:verb
 hliadka/zZ po:noun is:feminine
 hliadkovací/I po:adjective
@@ -32051,7 +32051,7 @@ horstvo/M po:noun is:neuter
 Horša
 horšenie/V po:noun is:neuter
 horši
-horší/PF po:adjective
+horší/PFx po:adjective
 horšime
 horšiť/EN po:verb
 horšite
@@ -32920,7 +32920,7 @@ hrubovacích
 hrubovaný/YN po:adjective
 Hrubovský/YN po:adjective
 hrubozrnný/YN po:adjective
-hrubší/PF po:adjective
+hrubší/PFx po:adjective
 hrubý/YN po:adjective
 hruď/D po:noun is:feminine
 hruda/zZ po:noun is:feminine
@@ -36649,7 +36649,7 @@ inovati
 inovatí
 inovatiach
 inovatiam
-inovatívnejší/PF po:adjective
+inovatívnejší/PFx po:adjective
 inovatívny/YN po:adjective
 inovatka/zZ po:noun is:feminine
 inovaťou
@@ -38630,7 +38630,7 @@ jednodňový/YN po:adjective
 jednodomý/YN po:adjective
 jednoducho	 po:adverb
 jednoduchosť/K po:noun is:feminine
-jednoduchší/PF po:adjective
+jednoduchší/PFx po:adjective
 jednoduchý/YN po:adjective
 jednodušené
 jednodušenie/V po:noun is:neuter
@@ -45995,7 +45995,7 @@ krajovský/YN po:adjective
 krajový/YN po:adjective
 krajsky
 krajský/YN po:adjective
-krajší/PF po:adjective
+krajší/PFx po:adjective
 krajta
 krákanie/V po:noun is:neuter
 krákať/XN po:verb
@@ -46166,7 +46166,7 @@ krátkozraký/YN po:adjective
 krátky/YN po:adjective
 kratogén
 kratochvíľa/U po:noun is:feminine
-kratší/PF po:adjective
+kratší/PFx po:adjective
 kratučko
 kratučký/YN po:adjective
 kratulinko
@@ -46686,7 +46686,7 @@ Krivorožanov/Y po:adjective
 krivorožský/YN po:adjective
 krivosť/K po:noun is:feminine
 krivskej
-krivší/PF po:adjective
+krivší/PFx po:adjective
 krivuľa/U po:noun is:feminine
 krivý/YN po:adjective
 kríz
@@ -46896,7 +46896,7 @@ krotko/N po:adverb
 krotkosť/K po:noun is:feminine
 krotký/YN po:adjective
 krotnúť/WN po:verb
-krotší/PF po:adjective
+krotší/PFx po:adjective
 krotý/YN po:adjective
 krov/B po:noun is:masculine
 krovie/V po:noun is:neuter
@@ -48887,7 +48887,7 @@ lahôdkárstvam
 lahôdkarstvo/M po:noun is:neuter
 lahôdkárstvo/M po:noun is:neuter
 lahôdkový/YN po:adjective
-ľahší/PF po:adjective
+ľahší/PFx po:adjective
 ľahšie/N po:adverb
 Lahti
 Lahtijčan/c po:noun is:masculine
@@ -50013,7 +50013,7 @@ leprosárium
 leprový/YN po:adjective
 lepšeniu
 lepši
-lepší/FP po:adjective
+lepší/FPx po:adjective
 lepší/I po:adjective
 lepšime
 lepšiť/EN po:verb
@@ -54749,7 +54749,7 @@ mäkkýš/J po:noun is:masculine
 mäkkýšovi
 mäknúť/WN po:verb
 mäknutie/V po:noun is:neuter
-mäkší/PF po:adjective
+mäkší/PFx po:adjective
 mäkučko
 mäkučký/YN po:adjective
 mäkulinko
@@ -55438,7 +55438,7 @@ mendíci
 mendícky/YN po:adjective
 mendík/B po:noun is:masculine
 mendíkovi
-menej/F
+menej/Fx
 menejcenne
 menejcennosť/K po:noun is:feminine
 menejcenný/YN po:adjective
@@ -55530,7 +55530,7 @@ menševik/C po:noun is:masculine
 menševikov/Y po:adjective
 menševizmus/B po:noun is:masculine
 menši
-menší/PF po:adjective
+menší/PFx po:adjective
 menšina/zZ po:noun is:feminine
 menšinovo
 menšinový/YN po:adjective
@@ -56502,7 +56502,7 @@ míľový/YN po:adjective
 milozvučný/YN po:adjective
 milôt
 Milpoš
-milší/PF po:adjective
+milší/PFx po:adjective
 Milu
 milučko
 milučký/YN po:adjective
@@ -57020,7 +57020,7 @@ mladoženáč/C po:noun is:masculine
 mladoženáčov/Y po:adjective
 mladoženích/C po:noun is:masculine
 mladoženíchov/Y po:adjective
-mladší/PF po:adjective
+mladší/PFx po:adjective
 mladučko
 mladučký/YN po:adjective
 mladucha/zZ po:noun is:feminine
@@ -67346,7 +67346,7 @@ neskorogotický/Y po:adjective
 neskororím
 neskororománsky/Y po:adjective
 neskorší/I po:adjective
-neskorší/PF po:adjective
+neskorší/PFx po:adjective
 neskórujúci
 neskrátenia
 neskrblí
@@ -70531,7 +70531,7 @@ nižniansky/YN po:adjective
 nižnoslanský/YN po:adjective
 nižný/YN po:adjective
 Nižovec
-nižší/PF po:adjective
+nižší/PFx po:adjective
 NK	 po:acronym
 NKÚ	 po:acronym
 NLG	 po:acronym
@@ -71129,7 +71129,7 @@ novozískaný/YN po:adjective
 novozriadený/YN po:adjective
 novozrodený/YN po:adjective
 novozvolený/YN po:adjective
-novší/PF po:adjective
+novší/PFx po:adjective
 novučičko
 novučičký/YN po:adjective
 novučko
@@ -84841,7 +84841,7 @@ plánovitosť/K po:noun is:feminine
 plánovitý/YN po:adjective
 plánovo
 plánový/YN po:adjective
-planší/PF po:adjective
+planší/PFx po:adjective
 plánt
 planta/zZ po:noun is:feminine
 plantalgia
@@ -85439,7 +85439,7 @@ plnotlakový/YN po:adjective
 plnotučný/YN po:adjective
 plnotvárny
 plnovýznamový/YN po:adjective
-plnší/PF po:adjective
+plnší/PFx po:adjective
 plnučký/YN po:adjective
 plnunký/YN po:adjective
 plný/YN po:adjective
@@ -85968,7 +85968,7 @@ počaté
 počatie/V po:noun is:neuter
 počatou
 počernastý/YN po:adjective
-počernejší/PF po:adjective
+počernejší/PFx po:adjective
 počerný/YN po:adjective
 počesť/K po:noun is:feminine
 počestne/N po:adverb
@@ -89394,7 +89394,7 @@ pomaľovane
 pomaľovanie/VN po:noun is:neuter
 pomaľovaný/YN po:adjective
 pomaľovať/WN po:verb
-pomalší/PF po:adjective
+pomalší/PFx po:adjective
 pomaly/N po:adverb
 pomalý/YN po:adjective
 pomapovaný/YN po:adjective
@@ -101682,7 +101682,7 @@ prúdnici
 prúdnicový/YN po:adjective
 prúdovo
 prúdový/YN po:adjective
-prudší/PF po:adjective
+prudší/PFx po:adjective
 pruh/B po:noun is:masculine
 pruhovane
 pruhovaný/YN po:adjective
@@ -101724,7 +101724,7 @@ pružne/N po:adverb
 pružnosť/K po:noun is:feminine
 pružný/YN po:adjective
 prúžok/O po:noun is:masculine
-prv/F po:adverb
+prv/Fx po:adverb
 prvácky/YN po:adjective
 prváča/A po:noun is:neuter
 prváčik/c po:noun is:masculine
@@ -103889,7 +103889,7 @@ reďkvový/YN po:adjective
 rednúť/WN po:verb
 rednutie/V po:noun is:neuter
 redopp
-redší/PF po:adjective
+redší/PFx po:adjective
 reducent
 redukcia/U po:noun is:feminine
 redukčne
@@ -113441,7 +113441,7 @@ skopský/YN po:adjective
 skorbut
 skordatúra
 skóre
-skorej/F po:adverb
+skorej/Fx po:adverb
 skorigovanie/VN po:noun is:neuter
 skorigovaný/YN po:adjective
 skorigovať/WN po:verb
@@ -113465,7 +113465,7 @@ skororománsky
 skórovanie/VN po:noun is:neuter
 skórovaný/YN po:adjective
 skórovať/WN po:verb
-skorší/PF po:adjective
+skorší/PFx po:adjective
 skoršie/N po:adverb
 skorumpovanie/VN po:noun is:neuter
 skorumpovaný/YN po:adjective
@@ -113491,7 +113491,7 @@ skotofóbia
 skotúľať/XN po:verb
 sková
 skovať/WN po:verb
-skôr/FN po:adverb
+skôr/FNx po:adverb
 skôrnatenie/V po:noun is:neuter
 skôrnatený/YN po:adjective
 skôrnatieť/XN po:verb
@@ -114049,7 +114049,7 @@ slabozrakosť/K po:noun is:feminine
 slabozraký/YN po:adjective
 slabožltý/YN po:adjective
 slabôstka/zZ po:noun is:feminine
-slabší/PF po:adjective
+slabší/PFx po:adjective
 slabučko
 slabučký/YN po:adjective
 slabulinko
@@ -114120,7 +114120,7 @@ sladovník/C po:noun is:masculine
 sladovníkov/Y po:adjective
 sladovo
 sladový/YN po:adjective
-sladší/PF po:adjective
+sladší/PFx po:adjective
 sladučko
 sladučký/YN po:adjective
 sladulinko
@@ -114183,7 +114183,7 @@ slaninka/zZ po:noun is:feminine
 slaninový/YN po:adjective
 slano/N po:adverb
 slanosť/K po:noun is:feminine
-slanší/PF po:adjective
+slanší/PFx po:adjective
 slaný/YN po:adjective
 slapový/YN po:adjective
 Slaská
@@ -114767,7 +114767,7 @@ smele
 smelec
 smelosť/K po:noun is:feminine
 smelší/I po:adjective
-smelší/PF po:adjective
+smelší/PFx po:adjective
 smelý/YN po:adjective
 smená
 smena/zZ po:noun is:feminine
@@ -118163,7 +118163,7 @@ starožitníkov/Y po:adjective
 starožitnosť/K po:noun is:feminine
 starožitný/YN po:adjective
 starôb
-starší/PF po:adjective
+starší/PFx po:adjective
 staršina/H po:noun is:masculine
 staršinov/Y po:adjective
 staršovstvo/M po:noun is:neuter
@@ -119881,7 +119881,7 @@ strminka/zZ po:noun is:feminine
 strmiť/EN po:verb
 strmo/N po:adverb
 strmosť/K po:noun is:feminine
-strmší/PF po:adjective
+strmší/PFx po:adjective
 strmý/YN po:adjective
 strnádka/zZ po:noun is:feminine
 strnísk
@@ -121119,7 +121119,7 @@ surovinovo
 surovinový/YN po:adjective
 surovo/N po:adverb
 surovosť/K po:noun is:feminine
-surovší/PF po:adjective
+surovší/PFx po:adjective
 surový/YN po:adjective
 surrealista/H po:noun is:masculine
 surrealisticky
@@ -123649,7 +123649,7 @@ SZTK	 po:acronym
 široký/YN po:adjective
 šírošíry/YN po:adjective
 šírovať/WN po:verb
-širší/FP po:adjective
+širší/FPx po:adjective
 širší/I po:adjective
 šírvánšáh/c po:noun is:masculine
 šírvánšáhov/Y po:adjective
@@ -123734,7 +123734,7 @@ SZTK	 po:acronym
 škarediť/EN po:verb
 škaredo/N po:adverb
 škaredosť/K po:noun is:feminine
-škaredší/IF po:adjective
+škaredší/PFx po:adjective
 škaredý/YN po:adjective
 škárička/zZ po:noun is:feminine
 škárka/zZ po:noun is:feminine
@@ -124704,7 +124704,7 @@ SZTK	 po:acronym
 špinavobiely/YN po:adjective
 špinavosť/K po:noun is:feminine
 špinavožltý/YN po:adjective
-špinavší/PF po:adjective
+špinavší/PFx po:adjective
 špinavý/YN po:adjective
 špinci
 špincime
@@ -127540,7 +127540,7 @@ táže
 ťažobne
 ťažobno
 ťažobný/YN po:adjective
-ťažší/PF po:adjective
+ťažší/PFx po:adjective
 Tb
 tbc
 TBC	 po:acronym
@@ -128039,7 +128039,7 @@ tenorový/YN po:adjective
 tenoru
 tenory
 tenotómia/U po:noun is:feminine
-tenší/PF po:adjective
+tenší/PFx po:adjective
 tent
 tentam
 tentamen
@@ -129339,7 +129339,7 @@ tmavovlasý/YN po:adjective
 tmavozelený/YN po:adjective
 tmavozraký/YN po:adjective
 tmavožltý/YN po:adjective
-tmavší/IF po:adjective
+tmavší/PFx po:adjective
 tmavý/YN po:adjective
 tmel/B po:noun is:masculine
 tmele
@@ -132535,7 +132535,7 @@ tvrdošínsky
 Tvrdošínskych
 Tvrdošínu
 tvrdošovskom
-tvrdší/PF po:adjective
+tvrdší/PFx po:adjective
 tvrdý/YN po:adjective
 Tvrdz
 tvrdza/U po:noun is:feminine
@@ -136588,7 +136588,7 @@ uživiť/EN po:verb
 úžľabie/V po:noun is:neuter
 úžľabina/zZ po:noun is:feminine
 užovka/zZ po:noun is:feminine
-užší/PF po:adjective
+užší/PFx po:adjective
 užuť/WN po:verb
 užuvať/WN po:verb
 v	 po:preposition is:accusative
@@ -137278,11 +137278,11 @@ vážnosť/K po:noun is:feminine
 vážny/YN po:adjective
 Važská
 vážsky/YN po:adjective
-väčší/PF po:adjective
+väčší/PFx po:adjective
 väčšina/zZ po:noun is:feminine
 väčšinovo
 väčšinový/YN po:adjective
-väčšmi/F
+väčšmi/Fx
 vädnúci/YN po:adjective
 vädnúť/WN po:verb
 vädnutie/V po:noun is:neuter
@@ -137359,7 +137359,7 @@ včasnokresťanský/YN po:adjective
 včasnosť/K po:noun is:feminine
 včasný/YN po:adjective
 včasráno
-včaššie/F po:adverb
+včaššie/Fx po:adverb
 včel
 včela/zZ po:noun is:feminine
 včelár/C po:noun is:masculine
@@ -138197,7 +138197,7 @@ veselohernosť/K po:noun is:feminine
 veseloherný/YN po:adjective
 veselohra/zZ po:noun is:feminine
 veselosť/K po:noun is:feminine
-veselší/PF po:adjective
+veselší/PFx po:adjective
 veselý/YN po:adjective
 vesiculitis
 vesielko/M po:noun is:neuter
@@ -138426,8 +138426,8 @@ vchodový/YN po:adjective
 vchrstnúť/WN po:verb
 VI	 po:acronym
 via
-viac/F po:adverb
-viac/F po:particle
+viac/Fx po:adverb
+viac/Fx po:particle
 viacatómový/YN po:adjective
 viacbalíkových
 viacbodový/YN po:adjective
@@ -138447,8 +138447,8 @@ viacdielny/YN po:adjective
 viacdielový/YN po:adjective
 viacdimenzionálny
 viacdňový/YN po:adjective
-viacej/F po:adverb
-viacej/F po:particle
+viacej/Fx po:adverb
+viacej/Fx po:particle
 viacejčlenný/YN po:adjective
 viacerako
 viaceraký/YN po:adjective
@@ -139583,7 +139583,7 @@ vlhnúť/WN po:verb
 vlhnutia
 vlhnutím
 Vlhová/Y po:noun is:feminine
-vlhší/PF po:adjective
+vlhší/PFx po:adjective
 vliať/XN po:verb
 vliecť/RN po:verb
 vlietať/XN po:verb
@@ -145563,7 +145563,7 @@ vyšrafovať/WN po:verb
 vyšraubovaný/YN po:adjective
 vyšraubovať/WN po:verb
 vyšší/I po:adjective
-vyšší/PF po:adjective
+vyšší/PFx po:adjective
 vyštafírovaný/YN po:adjective
 vyštafírovať/WN po:verb
 vyštartovaný/YN po:adjective
@@ -153066,7 +153066,7 @@ zdravoveda/z po:noun is:feminine
 zdravovedný/YN po:adjective
 zdravovied
 Zdravstvuj
-zdravší/PF po:adjective
+zdravší/PFx po:adjective
 zdravý/YN po:adjective
 zdražene
 zdraženie/V po:noun is:neuter
@@ -153330,7 +153330,7 @@ zelenomodrý/YN po:adjective
 zeleňov
 zeleňový/YN po:adjective
 zelenožltý/YN po:adjective
-zelenší/PF po:adjective
+zelenší/PFx po:adjective
 zeleňu
 zelený/YN po:adjective
 zeler/B po:noun is:masculine
@@ -154328,7 +154328,7 @@ zlatovský/YN po:adjective
 zlatozelene
 zlatozelený/YN po:adjective
 zlatožltý/YN po:adjective
-zlatší/PF po:adjective
+zlatší/PFx po:adjective
 zlatučký/YN po:adjective
 zlatulinký/YN po:adjective
 zlatunký/YN po:adjective
@@ -155097,7 +155097,7 @@ zmyslovosť/K po:noun is:feminine
 zmyslový/YN po:adjective
 zmysluplne/N po:adverb
 zmysluplnosť/K po:noun is:feminine
-zmysluplnší/PF po:adjective
+zmysluplnší/PFx po:adjective
 zmysluplný/Y po:adjective
 zmyšený/YN po:adjective
 zmyšiť/EN po:verb
@@ -156737,7 +156737,7 @@ zrelativizovať/WN po:verb
 zrelaxovať/WN po:verb
 zrele/N po:adverb
 zrelosť/KN po:noun is:feminine
-zrelší/PFN po:adjective
+zrelší/PFNx po:adjective
 zrelý/YN po:adjective
 zrenica/U po:noun is:feminine
 zrenička/zZ po:noun is:feminine
@@ -158887,7 +158887,7 @@ zžívať/XN po:verb
 životunebezpečne
 životunebezpečný/YN po:adjective
 živôtik/B po:noun is:masculine
-živší/FP po:adjective
+živší/FPx po:adjective
 Živy
 živý/YN po:adjective
 žízeň/D po:noun is:feminine
@@ -158995,7 +158995,7 @@ zžívať/XN po:verb
 žltovlasý/YN po:adjective
 žltozelený/YN po:adjective
 žltozlatý/YN po:adjective
-žltší/PF po:adjective
+žltší/PFx po:adjective
 žltučký/YN po:adjective
 žltulinký/YN po:adjective
 žltunký/YN po:adjective
