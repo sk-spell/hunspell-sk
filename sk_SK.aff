@@ -2542,24 +2542,36 @@ SFX Y   ý           šími/Fs    [dh]ý is:masculine is:instrumental is:plural
 SFX Y   ý           šími/Fs    [dh]ý is:feminine is:instrumental is:plural
 SFX Y   ý           šími/Fs    [dh]ý is:neuter is:instrumental is:plural
 
-SFX I Y 98				# 61+37
+SFX I Y 36
 SFX I   í           ia         í is:feminine is:nominative
+SFX I   í           ie         í is:neuter is:nominative
+SFX I   í           ie         í is:neuter is:accusative
+SFX I   í           ie         í is:masculine is:nominative is:plural
 SFX I   í           ie         í is:feminine is:nominative is:plural
+SFX I   í           ie         í is:neuter is:nominative is:plural
+SFX I   í           ie         í is:masculine is:accusative is:plural
+SFX I   í           ie         í is:feminine is:accusative is:plural
+SFX I   í           ie         í is:neuter is:accusative is:plural
 SFX I   í           ieho       í is:masculine is:genitive
 SFX I   í           ieho       í is:neuter is:genitive
 SFX I   í           ieho       í is:masculine is:accusative
-SFX I   í           ieho       í is:neuter is:accusative
 SFX I   í           ej         í is:feminine is:genitive
 SFX I   í           ej         í is:feminine is:dative
+SFX I   í           ej         í is:feminine is:locative
 SFX I   0           ch         í is:masculine is:genitive is:plural
 SFX I   0           ch         í is:feminine is:genitive is:plural
 SFX I   0           ch         í is:neuter is:genitive is:plural
 SFX I   0           ch         í is:masculine is:accusative is:plural
+SFX I   0           ch         í is:masculine is:locative is:plural
+SFX I   0           ch         í is:feminine is:locative is:plural
+SFX I   0           ch         í is:neuter is:locative is:plural
 SFX I   í           iemu       í is:masculine is:dative
 SFX I   í           iemu       í is:neuter is:dative
 SFX I   0           m          í is:masculine is:dative is:plural
 SFX I   0           m          í is:feminine is:dative is:plural
 SFX I   0           m          í is:neuter is:dative is:plural
+SFX I   0           m          í is:masculine is:instrumental
+SFX I   0           m          í is:neuter is:instrumental
 SFX I   í           iu         í is:feminine is:accusative
 SFX I   í           om         í is:masculine is:locative
 SFX I   í           om         í is:neuter is:locative
@@ -2567,80 +2579,6 @@ SFX I   í           ou         í is:feminine is:instrumental
 SFX I   0           mi         í is:masculine is:instrumental is:plural
 SFX I   0           mi         í is:feminine is:instrumental is:plural
 SFX I   0           mi         í is:neuter is:instrumental is:plural
-SFX I   í           o          í po:adverb
-SFX I   í           ejšie      í is:comparative is:feminine is:nominative is:plural
-SFX I   í           ejšie      í is:comparative is:neuter is:nominative is:plural
-SFX I   í           ejšie      í is:comparative is:feminine is:accusative is:plural
-SFX I   í           ejšie      í is:comparative is:neuter is:accusative is:plural
-SFX I   í           ejšia      í is:comparative is:feminine is:nominative
-SFX I   í           ejší       í is:comparative is:masculine is:nominative
-SFX I   í           ejšieho    í is:comparative is:masculine is:genitive
-SFX I   í           ejšieho    í is:comparative is:neuter is:genitive
-SFX I   í           ejšieho    í is:comparative is:masculine is:accusative
-SFX I   í           ejšieho    í is:comparative is:neuter is:accusative
-SFX I   í           ejšej      í is:comparative is:feminine is:genitive
-SFX I   í           ejších     í is:comparative is:masculine is:genitive is:plural
-SFX I   í           ejších     í is:comparative is:feminine is:genitive is:plural
-SFX I   í           ejších     í is:comparative is:neuter is:genitive is:plural
-SFX I   í           ejších     í is:comparative is:masculine is:accusative is:plural
-SFX I   í           ejších     í is:comparative is:feminine is:accusative is:plural
-SFX I   í           ejších     í is:comparative is:neuter is:accusative is:plural
-SFX I   í           ejšiemu    í is:comparative is:masculine is:dative
-SFX I   í           ejšiemu    í is:comparative is:neuter is:dative
-SFX I   í           ejšej      í is:comparative is:feminine is:dative
-SFX I   í           ejšej      í is:comparative is:feminine is:locative
-SFX I   í           ejším      í is:comparative is:masculine is:instrumental
-SFX I   í           ejším      í is:comparative is:neuter is:instrumental
-SFX I   í           ejším      í is:comparative is:masculine is:dative is:plural
-SFX I   í           ejším      í is:comparative is:feminine is:dative is:plural
-SFX I   í           ejším      í is:comparative is:neuter is:dative is:plural
-SFX I   í           ejšiu      í is:comparative is:feminine is:accusative
-SFX I   í           ejších     í is:comparative is:masculine is:locative is:plural
-SFX I   í           ejších     í is:comparative is:feminine is:locative is:plural
-SFX I   í           ejších     í is:comparative is:neuter is:locative is:plural
-SFX I   í           ejšom      í is:comparative is:masculine is:locative
-SFX I   í           ejšom      í is:comparative is:neuter is:locative
-SFX I   í           ejšou      í is:comparative is:feminine is:instrumental
-SFX I   í           ejšími     í is:comparative is:masculine is:instrumental is:plural
-SFX I   í           ejšími     í is:comparative is:feminine is:instrumental is:plural
-SFX I   í           ejšími     í is:comparative is:neuter is:instrumental is:plural
-SFX I   o           ejšie/Fs      o po:adverb
-SFX I   í           ejšie/Fs      í is:feminine is:nominative is:plural
-SFX I   í           ejšie/Fs      í is:neuter is:nominative is:plural
-SFX I   í           ejšie/Fs      í is:feminine is:accusative is:plural
-SFX I   í           ejšie/Fs      í is:neuter is:accusative is:plural
-SFX I   í           ejšia/Fs      í is:feminine is:nominative
-SFX I   í           ejší/Fs       í is:masculine is:nominative
-SFX I   í           ejšieho/Fs    í is:masculine is:genitive
-SFX I   í           ejšieho/Fs    í is:neuter is:genitive
-SFX I   í           ejšieho/Fs    í is:masculine is:accusative
-SFX I   í           ejšieho/Fs    í is:neuter is:accusative
-SFX I   í           ejšej/Fs      í is:feminine is:genitive
-SFX I   í           ejších/Fs     í is:masculine is:genitive is:plural
-SFX I   í           ejších/Fs     í is:feminine is:genitive is:plural
-SFX I   í           ejších/Fs     í is:neuter is:genitive is:plural
-SFX I   í           ejších/Fs     í is:masculine is:accusative is:plural
-SFX I   í           ejších/Fs     í is:feminine is:accusative is:plural
-SFX I   í           ejších/Fs     í is:neuter is:accusative is:plural
-SFX I   í           ejšiemu/Fs    í is:masculine is:dative
-SFX I   í           ejšiemu/Fs    í is:neuter is:dative
-SFX I   í           ejšej/Fs      í is:feminine is:dative
-SFX I   í           ejšej/Fs      í is:feminine is:locative
-SFX I   í           ejším/Fs      í is:masculine is:instrumental
-SFX I   í           ejším/Fs      í is:neuter is:instrumental
-SFX I   í           ejším/Fs      í is:masculine is:dative is:plural
-SFX I   í           ejším/Fs      í is:feminine is:dative is:plural
-SFX I   í           ejším/Fs      í is:neuter is:dative is:plural
-SFX I   í           ejšiu/Fs      í is:feminine is:accusative
-SFX I   í           ejších/Fs     í is:masculine is:locative is:plural
-SFX I   í           ejších/Fs     í is:feminine is:locative is:plural
-SFX I   í           ejších/Fs     í is:neuter is:locative is:plural
-SFX I   í           ejšom/Fs      í is:masculine is:locative
-SFX I   í           ejšom/Fs      í is:neuter is:locative
-SFX I   í           ejšou/Fs      í is:feminine is:instrumental
-SFX I   í           ejšími/Fs     í is:masculine is:instrumental is:plural
-SFX I   í           ejšími/Fs     í is:feminine is:instrumental is:plural
-SFX I   í           ejšími/Fs     í is:neuter is:instrumental is:plural
 
 SFX P Y 58				# 29+29
 SFX P   0           jšie       e po:adverb is:comparative
